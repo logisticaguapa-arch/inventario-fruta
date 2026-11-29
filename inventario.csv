@@ -1,7 +1,6 @@
 ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211291,canastas,2026-11-26,AD-PIND,AD-piña indstria,1.5 - 2.5,67
 211306,canastas,2026-11-27,PE2,piña special 2da,1.5 - 2.5,516
-211330,canastas,2026-11-27,PE2,piña special 2da,1.5 - 2.5,472
 211353,canastas,2026-11-27,PE1,piña special 1ra,1.5 - 2.5,535
 211443,canastas,2026-11-27,PE2,piña special 2da,1.5 - 2.5,436
 211449,canastas,2026-11-27,PE2,piña special 2da,3.0 - 4.0,384
@@ -9,8 +8,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211451,canastas,2026-11-27,PE3,piña special 3ra,3.0 - 4.0,562
 211452,canastas,2026-11-27,PE3,piña special 3ra,3.0 - 4.0,79
 211462,canastas,2026-11-27,PE2,piña special 2da,1.5 - 2.5,357
-211471,147,2026-11-27,AD-PIND,AD-piña indstria,1.5 - 2.5,1275
-211476,23,2026-11-27,PIND,piña indstria,1.5 - 2.5,978
 211489,canastas,2026-11-29,PEBAB,piña special baby,1.5 - 2.5,405
 211490,canastas,2026-11-29,PE2,piña special 2da,3.0 - 4.0,509
 211491,canastas,2026-11-29,PE1,piña special 1ra,3.0 - 4.0,541
@@ -31,15 +28,15 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211506,canastas,2026-11-29,PE1,piña special 1ra,0.0 - 1.0,566
 211507,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,455
 211508,canastas,2026-11-29,PE1,piña special 1ra,1.5,405
-211509,canastas,2026-11-29,PE1,piña special 1ra,1.5,401
+211509,canastas,2026-11-29,PE2,piña special 2da,1.5,401
 211510,canastas,2026-11-29,PE1,piña special 1ra,0.0 - 1.0,608
 211511,canastas,2026-11-29,PE2,piña special 2da,0.0 - 1.0,504
 211512,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,484
 211513,canastas,2026-11-29,PE1,piña special 1ra,1,607
-211514,canastas,2026-11-29,,,,0
-211515,canastas,2026-11-29,,,,0
-211516,canastas,2026-11-29,,,,0
-211517,canastas,2026-11-29,,,,0
+211514,canastas,2026-11-29,PE2,piña special 2da,1.5,412
+211515,canastas,2026-11-29,PE3,piña special 3ra,0.0 - 1.0,494
+211516,canastas,2026-11-29,PE1,piña special 1ra,0.0 - 1.0,578
+211517,canastas,2026-11-29,PE1,piña special 1ra,1.5 - 2.5,406
 211518,canastas,2026-11-29,,,,0
 211519,canastas,2026-11-29,,,,0
 211520,canastas,2026-11-29,,,,0
