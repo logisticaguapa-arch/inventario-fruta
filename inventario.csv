@@ -1,8 +1,4 @@
 ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
-211081,canastas,2026-11-25,PJUG,piña jugos,3.0 - 4.0,281
-211091,canastas,2026-11-25,AD-PJUG,AD-PJUG,3.0 - 4.0,261
-211092,canastas,2026-11-25,AD-PJUG,,3.0 - 4.0,633
-211093,canastas,2026-11-25,PJUG,piña jugos,3.0 - 4.0,115
 211291,canastas,2026-11-26,AD-PIND,AD-piña indstria,1.5 - 2.5,67
 211303,canastas,2026-11-27,PEGUA,piña special guapita,1.5 - 2.5,491
 211306,canastas,2026-11-27,PE2,piña special 2da,1.5 - 2.5,516
@@ -21,7 +17,7 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211363,canastas,2026-11-27,PEBAB,piña special baby,1.5 - 2.5,402
 211381,canastas,2026-11-27,AD2,Piña AD2,1.5,316
 211385,canastas,2026-11-27,PEBAB,piña special baby,1.5 - 2.5,442
-211394,canastas,2026-11-27,PEBAB,piña special baby,1.5 - 2.5,415
+211394,canastas,2026-11-27,PEBAB,piña special baby,1.5 - 2.5,388
 211399,canastas,2026-11-27,PEBAB,piña special baby,1.5 - 2.5,444
 211405,canastas,2026-11-27,PE3,piña special 3ra,1.5 - 2.5,510
 211409,canastas,2026-11-27,PEBAB,piña special baby,1.5 - 2.5,407
