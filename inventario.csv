@@ -35,7 +35,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211638,canastas,2026-11-29,AD-PJUG,,3.0 - 4.0,46
 211644,canastas,2026-11-29,PJUG,piña jugos,3.0 - 4.0,207
 211645,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,284
-211646,canastas,2026-11-30,PE2,piña special 2da,1.5,404
 211647,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,520
 211649,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,527
 211650,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,501
@@ -88,7 +87,7 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211723,canastas,2026-11-30,PE2,piña special 2da,1.5,415
 211728,canastas,2026-11-30,PE2,piña special 2da,1.5,406
 211729,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,552
-211730,canastas,2026-11-30,,,,0
+211730,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,528
 211731,canastas,2026-11-30,,,,0
 211732,canastas,2026-11-30,,,,0
 211733,canastas,2026-11-30,,,,0
