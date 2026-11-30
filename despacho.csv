@@ -28781,17 +28781,17 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-11-30,,,DREAN FOOD CARIBE,piña special baby,PEBAB,435,0,,0,211693,2026-11-30,1.5 - 2.5,,
 2026-11-30,,,DREAN FOOD CARIBE,piña indstria,PIND,466,0,,0,211660,2026-11-30,1.5 - 2.5,,
 2026-11-30,,,DREAN FOOD CARIBE,piña indstria,PIND,490,0,,0,211702,2026-11-30,1.5 - 2.5,,
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,572,0,,0,211537,2026-11-29,1,2926,55
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,572,0,,0,211530,2026-11-29,1,2926,55
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,565,0,,0,211522,2026-11-29,1,2926,55
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,581,0,,0,211518,2026-11-29,1,2926,55
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,579,0,,20,211513,2026-11-29,1,2926,55
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,134,0,,0,211548,2026-11-29,1,2926,55
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,341,0,,0,211559,2026-11-29,1,2926,55
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,548,108,,0,211648,2026-11-30,1,,
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,485,0,,0,211562,2026-11-29,0,2926,55
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,491,0,,0,211617,2026-11-29,0,3026,54
-2026-11-30,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,71,153,,0,211596,2026-11-29,0,2926,34
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,572,0,3000,0,211537,2026-11-29,1,2926,55
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,572,0,3000,0,211530,2026-11-29,1,2926,55
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,565,0,3000,0,211522,2026-11-29,1,2926,55
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,581,0,3000,0,211518,2026-11-29,1,2926,55
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,579,0,3000,20,211513,2026-11-29,1,2926,55
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,134,0,3000,0,211548,2026-11-29,1,2926,55
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,341,0,3000,0,211559,2026-11-29,1,2926,55
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,548,108,3000,0,211648,2026-11-30,1,,
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,485,0,3100,0,211562,2026-11-29,0,2926,55
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,491,0,3100,0,211617,2026-11-29,0,3026,54
+2026-11-30,47846,R-19964,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,71,153,3100,0,211596,2026-11-29,0,2926,34
 2026-11-30,,R-19963,reposicion éxito medellin,,PE1,0,100,,0,,,1,,
 2026-11-30,,,local sincelejo,piña special 2da,PE2,510,0,,0,211536,2026-11-29,0.0 - 1.0,2926,55
 2026-11-30,,,local sincelejo,piña special 2da,PE2,494,0,,0,211511,2026-11-29,0.0 - 1.0,2926,55
@@ -28807,6 +28807,8 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-11-30,,,local sincelejo,Piña AD1,AD1,15,0,,0,211600,2026-11-29,0.0 - 1.0,3026,54
 2026-11-30,,,local sincelejo,Piña AD1,AD1,41,0,,0,211635,2026-11-29,0.0 - 1.0,3026,54
 2026-11-30,,,local sincelejo,piña special 1ra,PE1,50,0,,0,211521,2026-11-29,0.0 - 1.0,2926,55
+2026-11-30,,,local sincelejo,piña special 3ra,PE3,130,0,,0,211606,2026-11-29,1.5 - 2.5,2926,34
+2026-11-30,,,local sincelejo,Piña AD3,AD3,36,0,,0,211626,2026-11-29,1.5 - 2.5,3026,54
 2026-11-30,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,557,0,,0,211506,2026-11-29,0.0 - 1.0,2826,34
 2026-11-30,,,COMERCIALIZADORA DE PIÑAS AR SAS,Piña AD1,AD1,517,0,,0,211608,2026-11-29,0.0 - 1.0,3026,54
 2026-11-30,,,COMERCIALIZADORA DE PIÑAS AR SAS,Piña AD1,AD1,529,0,,0,211616,2026-11-29,0.0 - 1.0,3026,54
