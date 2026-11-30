@@ -4529,3 +4529,7 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,48,noviembre,2026-11-29,2826,34,23,157.0,,157.0,157.0,Daño por reposo,PIND
 2026,49,noviembre,2026-11-30,2926,34,canastas,101.0,,101.0,101.0,ESTIBA DUPLICADA,PE1
 2026,49,noviembre,2026-11-30,2926,34,canastas,10.0,,10.0,10.0,Muestreo,PE1
+2026,49,noviembre,2026-11-30,2926,55,canastas,8.0,,8.0,8.0,Muestreo,PE1
+2026,49,noviembre,2026-11-30,3026,54,canastas,20.0,,20.0,20.0,Muestreo,AD1
+2026,49,noviembre,2026-11-30,2926,55,canastas,10.0,,10.0,10.0,Muestreo,PE1
+2026,49,noviembre,2026-11-30,2926,34,canastas,20.0,,20.0,20.0,Muestreo,PE1
