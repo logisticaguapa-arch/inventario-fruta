@@ -1,45 +1,10 @@
 ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
-211489,canastas,2026-11-29,PEBAB,piña special baby,1.5 - 2.5,405
-211490,canastas,2026-11-29,PE2,piña special 2da,3.0 - 4.0,509
-211493,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,476
-211494,canastas,2026-11-29,PE2,piña special 2da,3.0 - 4.0,512
-211495,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,454
 211502,canastas,2026-11-29,PEGUA,piña special guapita,1.5 - 2.5,480
-211504,canastas,2026-11-29,PE2,piña special 2da,3.0 - 4.0,513
-211507,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,455
-211515,canastas,2026-11-29,PE3,piña special 3ra,0.0 - 1.0,94
-211523,canastas,2026-11-29,PE2,piña special 2da,0.0 - 1.0,517
-211525,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,474
-211527,canastas,2026-11-29,PE3,piña special 3ra,0.0 - 1.0,398
-211538,canastas,2026-11-29,PE3,piña special 3ra,0.0 - 1.0,510
-211542,canastas,2026-11-29,PE2,piña special 2da,0.0 - 1.0,18
-211563,canastas,2026-11-29,PE3,piña special 3ra,0.0 - 1.0,515
-211577,canastas,2026-11-29,PE3,piña special 3ra,0.0 - 1.0,505
-211584,canastas,2026-11-29,PEBAB,piña special baby,1.5 - 2.5,278
-211590,canastas,2026-11-29,PEBAB,piña special baby,1.5 - 2.5,450
-211592,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,322
-211597,canastas,2026-11-29,PE2,piña special 2da,3.0 - 4.0,617
-211610,canastas,2026-11-29,PE2,piña special 2da,1.5,351
-211611,canastas,2026-11-29,PE3,piña special 3ra,0.0 - 1.0,114
-211613,canastas,2026-11-29,AD3,Piña AD3,0.0 - 1.0,499
-211618,canastas,2026-11-29,PEBAB,piña special baby,1.5 - 2.5,160
-211627,canastas,2026-11-29,AD3,Piña AD3,0.0 - 1.0,554
-211628,canastas,2026-11-29,ADBABY,Piña ADBABY,1.5 - 2.5,42
-211631,canastas,2026-11-29,AD2,Piña AD2,0.0 - 1.0,110
-211634,canastas,2026-11-29,AD-PIND,AD-piña indstria,1.5 - 2.5,329
-211636,canastas,2026-11-29,AD-PJUG,AD-PJUG,3.0 - 4.0,180
-211637,canastas,2026-11-29,AD-PIND,AD-piña indstria,1.5 - 2.5,366
-211638,canastas,2026-11-29,AD-PJUG,,3.0 - 4.0,46
-211644,canastas,2026-11-29,PJUG,piña jugos,3.0 - 4.0,207
-211645,canastas,2026-11-29,PIND,piña indstria,1.5 - 2.5,284
-211647,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,520
 211649,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,527
 211650,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,501
 211652,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,304
 211653,canastas,2026-11-30,PE2,piña special 2da,1.5,406
 211654,canastas,2026-11-30,PIND,piña indstria,1.5 - 2.5,490
-211658,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,526
-211659,canastas,2026-11-30,PE1,piña special 1ra,1,338
 211661,canastas,2026-11-30,PE2,piña special 2da,1.5,407
 211663,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,511
 211664,canastas,2026-11-30,PE2,piña special 2da,1.5,406
@@ -48,41 +13,33 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211672,canastas,2026-11-30,PE2,piña special 2da,1.5,405
 211673,canastas,2026-11-30,PIND,piña indstria,1.5 - 2.5,481
 211674,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,511
-211675,canastas,2026-11-30,PE1,piña special 1ra,0,99
 211676,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,535
-211677,canastas,2026-11-30,PE1,piña special 1ra,1.5,406
+211677,canastas,2026-11-30,PE1,piña special 1ra,1.5,183
 211678,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,524
 211679,canastas,2026-11-30,PE3,piña special 3ra,1.5 - 2.5,482
 211680,canastas,2026-11-30,PE2,piña special 2da,1.5,408
 211682,canastas,2026-11-30,PE1,piña special 1ra,1.5 - 2.5,541
-211684,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,549
+211684,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,20
 211688,canastas,2026-11-30,PIND,piña indstria,1.5 - 2.5,483
 211689,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,510
 211690,canastas,2026-11-30,PE2,piña special 2da,1.5,417
 211691,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,516
-211694,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,537
 211696,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,552
 211697,canastas,2026-11-30,PE2,piña special 2da,1.5,404
 211698,canastas,2026-11-30,PE2,piña special 2da,1.5 - 2.5,516
-211701,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,536
-211703,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,558
 211704,canastas,2026-11-30,PE1,piña special 1ra,1.5,398
 211706,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,516
 211707,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,547
 211709,canastas,2026-11-30,PE1,piña special 1ra,3.0 - 4.0,532
-211710,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,582
-211711,canastas,2026-11-30,PEGUA,piña special guapita,1.5 - 2.5,475
 211712,canastas,2026-11-30,PE2,piña special 2da,1.5,404
 211713,canastas,2026-11-30,PEBAB,piña special baby,1.5 - 2.5,440
 211714,canastas,2026-11-30,PE1,piña special 1ra,1.5,403
 211715,canastas,2026-11-30,PEBAB,piña special baby,1.5 - 2.5,444
 211718,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,485
 211719,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,536
-211720,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,553
 211721,canastas,2026-11-30,PE1,piña special 1ra,1.5 - 2.5,542
 211722,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,524
 211723,canastas,2026-11-30,PE2,piña special 2da,1.5,415
-211728,canastas,2026-11-30,PE2,piña special 2da,1.5,406
 211729,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,552
 211730,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,528
 211731,canastas,2026-11-30,PEBAB,piña special baby,1.5 - 2.5,424
@@ -91,56 +48,53 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211735,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,510
 211736,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,540
 211737,canastas,2026-11-30,PE1,piña special 1ra,1.5,406
-211738,canastas,2026-11-30,,,,0
-211739,canastas,2026-11-30,,,,0
-211740,canastas,2026-11-30,,,,0
-211741,canastas,2026-11-30,,,,0
-211742,canastas,2026-11-30,,,,0
-211743,canastas,2026-11-30,,,,0
-211744,canastas,2026-11-30,,,,0
-211745,canastas,2026-11-30,,,,0
-211746,canastas,2026-11-30,,,,0
-211747,canastas,2026-11-30,,,,0
-211748,canastas,2026-11-30,,,,0
-211749,canastas,2026-11-30,,,,0
-211750,canastas,2026-11-30,,,,0
-211751,canastas,2026-11-30,,,,0
-211752,canastas,2026-11-30,,,,0
-211753,canastas,2026-11-30,,,,0
-211754,canastas,2026-11-30,,,,0
-211755,canastas,2026-11-30,,,,0
-211756,canastas,2026-11-30,,,,0
-211757,canastas,2026-11-30,,,,0
-211758,canastas,2026-11-30,,,,0
-211759,canastas,2026-11-30,,,,0
-211760,canastas,2026-11-30,,,,0
-211761,canastas,2026-11-30,,,,0
-211762,canastas,2026-11-30,,,,0
-211763,canastas,2026-11-30,,,,0
-211764,canastas,2026-11-30,,,,0
-211765,canastas,2026-11-30,,,,0
-211766,canastas,2026-11-30,,,,0
-211767,canastas,2026-11-30,,,,0
-211768,canastas,2026-11-30,,,,0
-211769,canastas,2026-11-30,,,,0
-211770,canastas,2026-11-30,,,,0
-211771,canastas,2026-11-30,,,,0
-211772,canastas,2026-11-30,,,,0
-211773,canastas,2026-11-30,,,,0
-211774,canastas,2026-11-30,,,,0
-211775,canastas,2026-11-30,,,,0
-211776,canastas,2026-11-30,,,,0
-211777,canastas,2026-11-30,,,,0
-211778,canastas,2026-11-30,,,,0
-211779,canastas,2026-11-30,,,,0
-211780,canastas,2026-11-30,,,,0
-211781,canastas,2026-11-30,,,,0
-211782,canastas,2026-11-30,,,,0
-211783,canastas,2026-11-30,,,,0
-211784,canastas,2026-11-30,,,,0
-211785,canastas,2026-11-30,,,,0
-211786,canastas,2026-11-30,,,,0
-211787,canastas,2026-11-30,,,,0
+211738,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,510
+211739,canastas,2026-11-30,PEGUA,piña special guapita,1.5 - 2.5,473
+211740,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,508
+211741,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,526
+211742,canastas,2026-11-30,PE2,piña special 2da,1.5,406
+211744,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,526
+211745,canastas,2026-11-30,PEGUA,piña special guapita,1.5 - 2.5,484
+211746,canastas,2026-11-30,PIND,piña indstria,1.5 - 2.5,478
+211747,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,564
+211748,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,521
+211749,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,554
+211750,canastas,2026-11-30,PE2,piña special 2da,3.0 - 4.0,513
+211751,canastas,2026-11-30,PE1,piña special 1ra,1.5 - 2.5,549
+211752,canastas,2026-11-30,PIND,piña indstria,1.5 - 2.5,467
+211753,canastas,2026-11-30,PIND,piña indstria,1.5 - 2.5,481
+211754,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,517
+211755,canastas,2026-11-30,PE3,piña special 3ra,1.5 - 2.5,498
+211756,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,551
+211757,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,545
+211759,canastas,2026-11-30,AD-PJUG,AD-PJUG,3.0 - 4.0,68
+211760,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,387
+211761,canastas,2026-11-30,AD1,Piña AD1,1.5 - 2.5,31
+211762,canastas,2026-11-30,AD1,Piña AD1,0.0 - 1.0,112
+211763,canastas,2026-11-30,PEGUA,piña special guapita,1.5 - 2.5,443
+211764,canastas,2026-11-30,PE1,piña special 1ra,3.0 - 4.0,413
+211765,canastas,2026-11-30,AD-PIND,AD-piña indstria,1.5 - 2.5,153
+211766,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,248
+211767,canastas,2026-11-30,PEGUA,piña special guapita,1.5 - 2.5,204
+211768,canastas,2026-11-30,PE2,piña special 2da,1.5 - 2.5,239
+211769,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,444
+211770,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,533
+211771,canastas,2026-11-30,PE3,piña special 3ra,1.5 - 2.5,315
+211772,canastas,2026-11-30,PE1,piña special 1ra,1.5 - 2.5,231
+211773,canastas,2026-11-30,PEBAB,piña special baby,1.5 - 2.5,404
+211774,canastas,2026-11-30,PEGUA,piña special guapita,1.5 - 2.5,464
+211775,canastas,2026-11-30,PEBAB,piña special baby,1.5 - 2.5,261
+211776,canastas,2026-11-30,PIND,piña indstria,1.5 - 2.5,97
+211777,canastas,2026-11-30,PJUG,piña jugos,3.0 - 4.0,40
+211778,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,528
+211779,canastas,2026-11-30,PE2,piña special 2da,1.5 - 2.5,415
+211780,canastas,2026-11-30,PE3,piña special 3ra,1.5 - 2.5,538
+211781,canastas,2026-11-30,PE2,piña special 2da,3.0 - 4.0,212
+211782,canastas,2026-11-30,PE3,piña special 3ra,3.0 - 4.0,351
+211783,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,361
+211784,canastas,2026-11-30,PEBAB,piña special baby,1.5 - 2.5,265
+211785,canastas,2026-11-30,PE3,piña special 3ra,1.5 - 2.5,219
+211787,canastas,2026-11-30,PE3,piña special 3ra,3.0 - 4.0,437
 211788,canastas,2026-11-30,,,,0
 211789,canastas,2026-11-30,,,,0
 211790,canastas,2026-11-30,,,,0
