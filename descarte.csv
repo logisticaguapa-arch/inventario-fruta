@@ -4537,4 +4537,8 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,49,noviembre,2026-11-30,3026,54,canastas,27.0,,27.0,27.0,Daño por reposo,AD-PJUG
 2026,49,diciembre,2026-12-01,2926,55,canastas,2.0,,2.0,2.0,Muestreo,PE2
 2026,49,diciembre,2026-12-01,2926,55,canastas,1.0,,1.0,1.0,Muestreo,PE2
-2026,49,diciembre,2026-12-01,2926,55,canastas,6.0,,6.0,6.0,Muestreo,PE1
+2026,49,diciembre,2026-12-01,2926,79,canastas,6.0,,6.0,6.0,Muestreo,PE1
+2026,49,diciembre,2026-12-01,2926,55,canastas,3.0,,3.0,3.0,Muestreo,PE3
+2026,49,diciembre,2026-12-01,2926,79,canastas,4.0,,4.0,4.0,Muestreo,PEGUA
+2026,49,diciembre,2026-12-01,2926,55,canastas,20.0,,20.0,20.0,Golpe Despacho,PE3
+2026,49,diciembre,2026-12-01,2926,55,canastas,4.0,,4.0,4.0,Muestreo,PE3
