@@ -2,9 +2,7 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211652,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,304
 211663,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,511
 211667,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,529
-211670,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,531
 211674,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,511
-211676,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,535
 211677,canastas,2026-11-30,PE1,piña special 1ra,1.5,183
 211684,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,20
 211689,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,510
@@ -19,11 +17,9 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211730,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,528
 211731,canastas,2026-11-30,PEBAB,piña special baby,1.5 - 2.5,424
 211732,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,556
-211736,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,540
 211740,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,508
 211744,canastas,2026-11-30,PE3,piña special 3ra,0.0 - 1.0,67
 211748,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,521
-211749,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,554
 211754,canastas,2026-11-30,PE2,piña special 2da,0.0 - 1.0,42
 211760,canastas,2026-11-30,PE1,piña special 1ra,0.0 - 1.0,293
 211762,canastas,2026-11-30,AD1,Piña AD1,0.0 - 1.0,112
@@ -79,10 +75,10 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211833,canastas,2026-12-01,PEGUA,piña special guapita,1.5 - 2.5,485
 211834,canastas,2026-12-01,PEBAB,piña special baby,1.5 - 2.5,410
 211835,canastas,2026-12-01,PE1,piña special 1ra,1,523
-211836,canastas,2026-12-01,,,,0
-211837,canastas,2026-12-01,,,,0
-211838,canastas,2026-12-01,,,,0
-211839,canastas,2026-12-01,,,,0
+211836,canastas,2026-12-01,PE2,piña special 2da,1.5,406
+211837,canastas,2026-12-01,PE2,piña special 2da,1.5,401
+211838,canastas,2026-12-01,PIND,piña indstria,1.5 - 2.5,447
+211839,canastas,2026-12-01,PE1,piña special 1ra,1.5 - 2.5,521
 211840,canastas,2026-12-01,,,,0
 211841,canastas,2026-12-01,,,,0
 211842,canastas,2026-12-01,,,,0
