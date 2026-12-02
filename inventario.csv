@@ -1,10 +1,9 @@
 ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
-211790,canastas,2026-12-01,PE3,piña special 3ra,0.0 - 1.0,494
 211793,canastas,2026-12-01,PE2,piña special 2da,1.5,420
 211794,canastas,2026-12-01,PE2,piña special 2da,1.5,403
 211795,canastas,2026-12-01,PE1,piña special 1ra,0.0 - 1.0,522
 211799,canastas,2026-12-01,PIND,piña indstria,1.5 - 2.5,477
-211801,canastas,2026-12-01,PE3,piña special 3ra,0.0 - 1.0,39
+211801,canastas,2026-12-01,PE3,piña special 3ra,0.0 - 1.0,27
 211803,canastas,2026-12-01,PE1,piña special 1ra,0.0 - 1.0,515
 211808,canastas,2026-12-01,PE2,piña special 2da,1.5,402
 211815,canastas,2026-12-01,PIND,piña indstria,1.5 - 2.5,474
@@ -30,7 +29,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 211881,canastas,2026-12-01,PE1,piña special 1ra,0.0 - 1.0,34
 211892,canastas,2026-12-01,PE1,piña special 1ra,1,188
 211893,canastas,2026-12-01,PE1,piña special 1ra,0.0 - 1.0,522
-211897,canastas,2026-12-01,PE3,piña special 3ra,0.0 - 1.0,504
 211898,canastas,2026-12-01,PE2,piña special 2da,0.0 - 1.0,524
 211905,canastas,2026-12-01,PE1,piña special 1ra,0.0 - 1.0,47
 211911,canastas,2026-12-01,PIND,piña indstria,1.5 - 2.5,494
@@ -111,12 +109,12 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 212024,canastas,2026-12-02,PE1,piña special 1ra,0.0 - 1.0,521
 212025,canastas,2026-12-02,PE2,piña special 2da,0.0 - 1.0,487
 212026,canastas,2026-12-02,PE2,piña special 2da,0.0 - 1.0,519
-212027,canastas,2026-12-02,,,,0
-212028,canastas,2026-12-02,,,,0
-212029,canastas,2026-12-02,,,,0
-212030,canastas,2026-12-02,,,,0
-212031,canastas,2026-12-02,,,,0
-212032,canastas,2026-12-02,,,,0
+212027,canastas,2026-12-02,PE1,piña special 1ra,1.5 - 2.5,552
+212028,canastas,2026-12-02,PE2,piña special 2da,1.5,401
+212029,canastas,2026-12-02,PE3,piña special 3ra,3.0 - 4.0,532
+212030,canastas,2026-12-02,PE1,piña special 1ra,0.0 - 1.0,570
+212031,canastas,2026-12-02,PE1,piña special 1ra,0.0 - 1.0,546
+212032,canastas,2026-12-02,PE1,piña special 1ra,1.5,398
 212033,canastas,2026-12-02,,,,0
 212034,canastas,2026-12-02,,,,0
 212035,canastas,2026-12-02,,,,0
