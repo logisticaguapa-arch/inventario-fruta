@@ -29025,111 +29025,119 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-01,,R-19985,DREAN FOOD CARIBE,piña indstria,PIND,462,0,1300,0,211857,2026-12-01,1.5 - 2.5,2926,34
 2026-12-01,,R-19985,DREAN FOOD CARIBE,piña indstria,PIND,453,0,1300,0,211814,2026-12-01,1.5 - 2.5,2926,34
 2026-12-01,,R-19985,DREAN FOOD CARIBE,piña indstria,PIND,475,131,1300,0,211902,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,local apartado,piña special 1ra,PE1,520,480,,0,211918,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,local apartado,piña special 2da,PE2,513,187,,0,211916,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,506,0,,20,211811,2026-12-01,1,2926,34
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,520,0,,0,211869,2026-12-01,1,2926,34
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,543,0,,0,211847,2026-12-01,1,2926,55
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,537,0,,0,211791,2026-12-01,1,2926,55
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,548,0,,0,211788,2026-12-01,1,2926,55
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,539,0,,0,211841,2026-12-01,1,2926,34
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,520,0,,0,211835,2026-12-01,1,2926,34
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,515,0,,0,211819,2026-12-01,1,2926,55
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,533,239,,0,211802,2026-12-01,1,2926,34
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,528,0,,0,211875,2026-12-01,0,2926,55
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,533,0,,0,211899,2026-12-01,0,2926,55
-2026-12-02,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,541,198,,0,211843,2026-12-01,0,2926,34
-2026-12-02,,,local sincelejo,piña special 1ra,PE1,515,485,,0,211854,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local sincelejo,piña special 2da,PE2,509,0,,0,211908,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,local sincelejo,piña special 2da,PE2,492,0,,0,211871,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local sincelejo,piña special 2da,PE2,493,6,,0,211861,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,local sincelejo,piña special 3ra,PE3,495,0,,0,211874,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local sincelejo,piña special 3ra,PE3,482,0,,0,211888,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local sincelejo,piña special 3ra,PE3,510,0,,0,211889,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local sincelejo,piña special 3ra,PE3,484,0,,5,211934,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local sincelejo,piña special 3ra,PE3,512,17,,0,211809,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,local sincelejo,piña special guapita,PEGUA,476,0,,0,211797,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,local sincelejo,piña special guapita,PEGUA,464,0,,4,211798,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,local sincelejo,piña special guapita,PEGUA,469,0,,0,211887,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,local sincelejo,piña special guapita,PEGUA,378,213,,0,211967,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,local medellin,piña special 2da,PE2,431,0,,0,211895,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,local medellin,piña special 2da,PE2,423,0,,0,211958,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,local medellin,piña special 2da,PE2,459,0,,0,211940,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,local medellin,piña special 2da,PE2,494,0,,0,211856,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,local medellin,piña special 2da,PE2,410,0,,0,211834,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,local medellin,piña special 2da,PE2,85,0,,0,211975,2026-12-02,1.5 - 2.5,,
-2026-12-02,,,local medellin,piña special 2da,PE2,77,0,,0,211979,2026-12-02,1.5 - 2.5,,
-2026-12-02,,,local medellin,piña special 2da,PE2,501,0,,0,211885,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local medellin,piña special 2da,PE2,492,0,,0,211901,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local medellin,piña special 2da,PE2,498,0,,5,211891,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local medellin,piña special 2da,PE2,509,0,,0,211877,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,local medellin,piña special 1ra,PE1,517,0,,0,211910,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,local medellin,piña special 1ra,PE1,520,0,,0,211872,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,local medellin,piña special 1ra,PE1,519,0,,0,211839,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,local medellin,piña special 1ra,PE1,230,74,,0,211963,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,local medellin,piña special 1ra,PE1,434,0,,0,211961,2026-12-01,3.0 - 4.0,2926,34
-2026-12-02,,,local medellin,piña special 3ra,PE3,589,0,,0,211964,2026-12-01,3.0 - 4.0,2926,34
-2026-12-02,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,519,0,,0,211904,2026-12-01,1,2926,34
-2026-12-02,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,509,412,,0,211882,2026-12-01,1,2926,55
-2026-12-02,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,523,92,,0,211812,2026-12-01,0,2926,34
-2026-12-02,,,cartagena,Piña AD1,AD1,580,0,,0,211945,2026-12-01,0.0 - 1.0,3226,77
-2026-12-02,,,cartagena,piña special 1ra,PE1,620,0,,0,211941,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,cartagena,piña special 1ra,PE1,522,0,,0,211845,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,cartagena,piña special 1ra,PE1,505,0,,12,211789,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,cartagena,piña special 1ra,PE1,536,237,,0,211929,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,cartagena,piña special 1ra,PE1,515,0,,4,211939,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,cartagena,piña special 1ra,PE1,443,42,,0,211807,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,KARINA BORJA,piña special 3ra,PE3,530,0,,6,211816,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,KARINA BORJA,piña special 3ra,PE3,507,463,,0,211818,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,KARINA BORJA,piña special 3ra,PE3,492,0,,0,211980,2026-12-02,1.5 - 2.5,,
-2026-12-02,,,KARINA BORJA,piña special 3ra,PE3,500,508,,0,211862,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,389,0,,6,211806,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,436,0,,0,211942,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,399,0,,0,211914,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,410,0,,0,211907,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,432,0,,0,211968,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,382,0,,0,211919,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,463,0,,0,211923,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,380,0,,0,211926,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,381,0,,20,211917,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special baby,PEBAB,212,116,,0,211954,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,juan pablo cogollo,piña special 2da,PE2,519,481,,0,211896,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,470,0,,0,211842,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,497,0,,2,211880,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,504,0,,0,211826,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,506,0,,0,211813,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,509,0,,0,211796,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,483,31,,0,211828,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,carmen susana hoyos,Piña AD1,AD1,522,478,,0,211950,2026-12-01,0.0 - 1.0,3226,77
-2026-12-02,,,camilo quiñones,Piña ADGUA,ADGUA,175,0,,0,211965,2026-12-01,1.5 - 2.5,3226,77
-2026-12-02,,,camilo quiñones,piña special guapita,PEGUA,68,0,,0,211810,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,camilo quiñones,piña special guapita,PEGUA,35,0,,0,211957,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,camilo quiñones,piña special guapita,PEGUA,34,0,,0,212012,2026-12-02,1.5 - 2.5,,
-2026-12-02,,,camilo quiñones,piña special 3ra,PE3,495,0,,0,211860,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,camilo quiñones,piña special 3ra,PE3,495,0,,0,211920,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,camilo quiñones,piña special 3ra,PE3,494,0,,0,211909,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,camilo quiñones,piña special 3ra,PE3,494,22,,0,211906,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,hugo miguel jimenez,piña special baby,PEBAB,171,0,,0,211962,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,hugo miguel jimenez,piña special baby,PEBAB,47,0,,0,211936,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,hugo miguel jimenez,piña special baby,PEBAB,407,0,,0,211984,2026-12-02,1.5 - 2.5,,
-2026-12-02,,,hugo miguel jimenez,piña special baby,PEBAB,87,0,,0,212017,2026-12-02,1.5 - 2.5,,
-2026-12-02,,,hugo miguel jimenez,piña special 3ra,PE3,498,0,,0,211844,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,hugo miguel jimenez,piña special 3ra,PE3,505,0,,4,211884,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,hugo miguel jimenez,piña special 3ra,PE3,497,0,,0,211897,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,hugo miguel jimenez,piña special 3ra,PE3,488,12,,0,211790,2026-12-01,0.0 - 1.0,2926,55
-2026-12-02,,,hugo miguel jimenez,piña special 1ra,PE1,525,475,,0,211921,2026-12-01,0.0 - 1.0,2926,34
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,473,0,,0,211799,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,474,0,,0,211815,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,454,0,,0,211935,2026-12-01,1.5 - 2.5,2926,55
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,504,0,,0,211959,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,478,0,,0,211931,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,481,0,,0,211911,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,498,0,,0,211867,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,310,0,,0,211838,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,166,0,,0,211952,2026-12-01,1.5 - 2.5,2926,34
-2026-12-02,,,Aldinsen Gonzalez,piña indstria,PIND,47,0,,0,212067,2026-12-02,1.5 - 2.5,,
-2026-12-02,,,Aldinsen Gonzalez,piña jugos,PJUG,116,0,,0,211969,2026-12-01,3.0 - 4.0,2926,34
-2026-12-02,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,298,0,,0,211966,2026-12-01,3.0 - 4.0,3226,77
+2026-12-02,,R-19987,local apartado,piña special 1ra,PE1,520,480,3200,0,211918,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19987,local apartado,piña special 2da,PE2,513,187,3000,0,211916,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19987,local apartado,,PEGUA,0,400,2200,0,,,2,,
+2026-12-02,,R-19987,local apartado,,PE1,0,50,3200,0,,,2,,
+2026-12-02,,R-19987,local apartado,,PE2,0,50,3000,0,,,2,,
+2026-12-02,,R-19989,reposicion éxito medellin,,PE1,0,100,,0,,,1,,
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,506,0,3000,20,211811,2026-12-01,1,2926,34
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,520,0,3000,0,211869,2026-12-01,1,2926,34
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,543,0,3000,0,211847,2026-12-01,1,2926,55
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,537,0,3000,0,211791,2026-12-01,1,2926,55
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,548,0,3000,0,211788,2026-12-01,1,2926,55
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,539,0,3000,0,211841,2026-12-01,1,2926,34
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,520,0,3000,0,211835,2026-12-01,1,2926,34
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,515,0,3000,0,211819,2026-12-01,1,2926,55
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,533,239,3000,0,211802,2026-12-01,1,2926,34
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,528,0,3100,0,211875,2026-12-01,0,2926,55
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,533,0,3100,0,211899,2026-12-01,0,2926,55
+2026-12-02,47864,R-19988,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,541,198,3100,0,211843,2026-12-01,0,2926,34
+2026-12-02,,R-19990,local sincelejo,piña special 1ra,PE1,515,485,3000,0,211854,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special 2da,PE2,509,0,2800,0,211908,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19990,local sincelejo,piña special 2da,PE2,492,0,2800,0,211871,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special 2da,PE2,493,6,2800,0,211861,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19990,local sincelejo,piña special 3ra,PE3,495,0,2400,0,211874,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special 3ra,PE3,482,0,2400,0,211888,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special 3ra,PE3,510,0,2400,0,211889,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special 3ra,PE3,484,0,2400,5,211934,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special 3ra,PE3,512,17,2400,0,211809,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19990,local sincelejo,piña special guapita,PEGUA,476,0,2000,0,211797,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special guapita,PEGUA,464,0,2000,4,211798,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special guapita,PEGUA,469,0,2000,0,211887,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,,R-19990,local sincelejo,piña special guapita,PEGUA,378,213,2000,0,211967,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,431,0,2800,0,211895,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,423,0,2800,0,211958,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,459,0,2800,0,211940,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,494,0,2800,0,211856,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,410,0,2800,0,211834,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,85,0,2800,0,211975,2026-12-02,1.5 - 2.5,2926,55
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,77,0,2800,0,211979,2026-12-02,1.5 - 2.5,2926,55
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,501,0,2800,0,211885,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,492,0,2800,0,211901,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,498,0,2800,5,211891,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19992,local medellin,piña special 2da,PE2,509,0,2800,0,211877,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19992,local medellin,piña special 1ra,PE1,517,0,3000,0,211910,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19992,local medellin,piña special 1ra,PE1,520,0,3000,0,211872,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,,R-19992,local medellin,piña special 1ra,PE1,519,0,3000,0,211839,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19992,local medellin,piña special 1ra,PE1,230,74,3000,0,211963,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19992,local medellin,piña special 1ra,PE1,434,0,3000,0,211961,2026-12-01,3.0 - 4.0,2926,34
+2026-12-02,,R-19992,local medellin,,PE3,0,500,2600,0,,,1,,
+2026-12-02,,R-19992,local medellin,,PE3,0,500,2600,0,,,2,,
+2026-12-02,,R-19992,local medellin,piña special 3ra,PE3,589,0,2600,0,211964,2026-12-01,3.0 - 4.0,2926,34
+2026-12-02,,R-19992,local medellin,,PE1,0,500,3000,0,,,1,,
+2026-12-02,,R-19994,reposicion éxito barranquilla,,PE1,0,50,,0,,,1,,
+2026-12-02,47885,R-19996,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,519,0,3300,0,211904,2026-12-01,1,2926,34
+2026-12-02,47885,R-19996,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,509,412,3300,0,211882,2026-12-01,1,2926,55
+2026-12-02,47885,R-19996,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,523,92,3400,0,211812,2026-12-01,0,2926,34
+2026-12-02,,R-19993,cartagena,Piña AD1,AD1,580,0,3200,0,211945,2026-12-01,0.0 - 1.0,3226,77
+2026-12-02,,R-19993,cartagena,piña special 1ra,PE1,620,0,3200,0,211941,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19993,cartagena,piña special 1ra,PE1,522,0,3200,0,211845,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19993,cartagena,piña special 1ra,PE1,505,0,3200,12,211789,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19993,cartagena,piña special 1ra,PE1,536,237,3200,0,211929,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19993,cartagena,piña special 1ra,PE1,515,0,3200,4,211939,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19993,cartagena,piña special 1ra,PE1,443,42,3200,0,211807,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47891,R-19995,KARINA BORJA,piña special 3ra,PE3,530,0,900,6,211816,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,47891,R-19995,KARINA BORJA,piña special 3ra,PE3,507,463,900,0,211818,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,47891,R-19995,KARINA BORJA,piña special 3ra,PE3,492,0,900,0,211980,2026-12-02,1.5 - 2.5,2926,55
+2026-12-02,47891,R-19995,KARINA BORJA,piña special 3ra,PE3,500,508,900,0,211862,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,389,0,1200,6,211806,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,436,0,1200,0,211942,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,399,0,1200,0,211914,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,410,0,1200,0,211907,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,432,0,1200,0,211968,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,382,0,1200,0,211919,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,463,0,1200,0,211923,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,380,0,1200,0,211926,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,381,0,1200,20,211917,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special baby,PEBAB,212,116,1200,0,211954,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-19999,juan pablo cogollo,piña special 2da,PE2,519,481,2500,0,211896,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19997,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,470,0,2200,0,211842,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19997,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,497,0,2200,2,211880,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19997,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,504,0,2200,0,211826,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19997,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,506,0,2200,0,211813,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-19997,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,509,0,2200,0,211796,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19997,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,483,31,2200,0,211828,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,,R-19997,carmen susana hoyos,Piña AD1,AD1,522,478,2700,0,211950,2026-12-01,0.0 - 1.0,3226,77
+2026-12-02,,R-20000,camilo quiñones,Piña ADGUA,ADGUA,175,0,800,0,211965,2026-12-01,1.5 - 2.5,3226,77
+2026-12-02,,R-20000,camilo quiñones,piña special guapita,PEGUA,68,0,800,0,211810,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-20000,camilo quiñones,piña special guapita,PEGUA,35,0,800,0,211957,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,,R-20000,camilo quiñones,piña special guapita,PEGUA,34,0,800,0,212012,2026-12-02,1.5 - 2.5,2926,34
+2026-12-02,,R-20000,camilo quiñones,piña special 3ra,PE3,495,0,900,0,211860,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-20000,camilo quiñones,piña special 3ra,PE3,495,0,900,0,211920,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-20000,camilo quiñones,piña special 3ra,PE3,494,0,900,0,211909,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,,R-20000,camilo quiñones,piña special 3ra,PE3,494,22,900,0,211906,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special baby,PEBAB,171,0,1200,0,211962,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special baby,PEBAB,47,0,1200,0,211936,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special baby,PEBAB,407,0,1200,0,211984,2026-12-02,1.5 - 2.5,2926,34
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special baby,PEBAB,87,0,1200,0,212017,2026-12-02,1.5 - 2.5,2926,34
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special 3ra,PE3,498,0,2100,0,211844,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special 3ra,PE3,505,0,2100,4,211884,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special 3ra,PE3,497,0,2100,0,211897,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special 3ra,PE3,488,12,2100,0,211790,2026-12-01,0.0 - 1.0,2926,55
+2026-12-02,47892,R-20001,hugo miguel jimenez,piña special 1ra,PE1,525,475,2700,0,211921,2026-12-01,0.0 - 1.0,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,473,0,1700,0,211799,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,474,0,1700,0,211815,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,454,0,1700,0,211935,2026-12-01,1.5 - 2.5,2926,55
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,504,0,1700,0,211959,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,478,0,1700,0,211931,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,481,0,1700,0,211911,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,498,0,1700,0,211867,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,310,0,1700,0,211838,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,166,0,1700,0,211952,2026-12-01,1.5 - 2.5,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña indstria,PIND,47,0,1700,0,212067,2026-12-02,1.5 - 2.5,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,piña jugos,PJUG,116,0,1500,0,211969,2026-12-01,3.0 - 4.0,2926,34
+2026-12-02,47890,R-20002,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,298,0,1500,0,211966,2026-12-01,3.0 - 4.0,3226,77
 2026-12-02,47889,R-20003,jeronimo martins,piña special 2da,PE2,406,0,3200,0,211836,2026-12-01,1.5,2926,34
 2026-12-02,47889,R-20003,jeronimo martins,piña special 2da,PE2,471,0,3200,0,211858,2026-12-01,1.5,2926,34
 2026-12-02,47889,R-20003,jeronimo martins,piña special 2da,PE2,461,0,3200,0,211848,2026-12-01,1.5,2926,55
