@@ -29177,7 +29177,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-03,,,jeronimo martins,piña special 1ra,PE1,400,0,,0,211998,2026-12-02,1.5,2926,55
 2026-12-03,,,jeronimo martins,piña special 2da,PE2,402,0,,0,211997,2026-12-02,1.5,2926,55
 2026-12-03,,,jeronimo martins,piña special 2da,PE2,400,0,,0,212033,2026-12-02,1.5,2926,55
-2026-12-03,,,jeronimo martins,piña special 2da,PE2,399,233,,0,212007,2026-12-02,1.5,2926,55
+2026-12-03,,,jeronimo martins,piña special 2da,PE2,399,159,,0,212007,2026-12-02,1.5,2926,55
 2026-12-03,,,local sincelejo,piña special 3ra,PE3,451,0,,0,212143,2026-12-02,0.0 - 1.0,2926,55
 2026-12-03,,,local sincelejo,piña special 3ra,PE3,532,0,,0,212079,2026-12-02,0.0 - 1.0,2926,55
 2026-12-03,,,local sincelejo,piña special 3ra,PE3,504,513,,0,212124,2026-12-02,0.0 - 1.0,2926,55
@@ -29218,5 +29218,8 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-03,,,local sincelejo,piña special 1ra,PE1,27,0,,0,211881,2026-12-01,0.0 - 1.0,2926,55
 2026-12-03,,,local sincelejo,piña special 1ra,PE1,69,0,,0,211876,2026-12-01,1,2926,55
 2026-12-03,,,local sincelejo,piña special 1ra,PE1,70,0,,0,211795,2026-12-01,0.0 - 1.0,2926,55
+2026-12-03,,,local sincelejo,piña special 1ra,PE1,508,0,,0,211803,2026-12-01,0.0 - 1.0,2926,34
 2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 1ra,PE1,517,0,,0,212086,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 1ra,PE1,653,0,,0,212134,2026-12-02,0.0 - 1.0,2926,34
+2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 1ra,PE1,653,330,,0,212134,2026-12-02,0.0 - 1.0,2926,34
+2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,521,0,,0,212076,2026-12-02,0.0 - 1.0,2926,34
+2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,522,0,,0,211976,2026-12-02,0.0 - 1.0,2926,55
