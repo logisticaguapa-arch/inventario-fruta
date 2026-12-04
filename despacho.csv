@@ -29142,10 +29142,11 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-02,47889,R-20003,jeronimo martins,piña special 2da,PE2,471,0,3200,0,211858,2026-12-01,1.5,2926,34
 2026-12-02,47889,R-20003,jeronimo martins,piña special 2da,PE2,461,0,3200,0,211848,2026-12-01,1.5,2926,55
 2026-12-02,47889,R-20003,jeronimo martins,piña special 2da,PE2,420,2,3200,0,211793,2026-12-01,1.5,2926,55
-2026-12-02,,,jeronimo martins,piña special 2da,PE2,399,0,,0,211846,2026-12-01,1.5,2926,55
-2026-12-02,,,jeronimo martins,piña special 2da,PE2,401,0,,0,211837,2026-12-01,1.5,2926,34
-2026-12-02,,,jeronimo martins,piña special 2da,PE2,409,0,,0,211825,2026-12-01,1.5,2926,55
-2026-12-02,,,jeronimo martins,piña special 2da,PE2,403,365,,0,211794,2026-12-01,1.5,2926,55
+2026-12-02,47939,R-20028,jeronimo martins,piña special 2da,PE2,399,0,3200,0,211846,2026-12-01,1.5,2926,55
+2026-12-02,47939,R-20028,jeronimo martins,piña special 2da,PE2,401,0,3200,0,211837,2026-12-01,1.5,2926,34
+2026-12-02,47939,R-20028,jeronimo martins,piña special 2da,PE2,409,0,3200,0,211825,2026-12-01,1.5,2926,55
+2026-12-02,47939,R-20028,jeronimo martins,piña special 2da,PE2,403,148,3200,0,211794,2026-12-01,1.5,2926,55
+2026-12-02,,R-20029,reposicion jeronimo,,PE2,0,217,,0,,,1.5,,
 2026-12-02,47897,R-20004,venta empleados,piña special 1ra,PE1,181,0,2200,0,212152,2026-12-02,1.5 - 2.5,2926,55
 2026-12-02,47898,R-20005,venta empleados,piña special 1ra,PE1,4,0,2200,0,212153,2026-12-02,1.5 - 2.5,2926,55
 2026-12-02,47899,R-20006,venta empleados,piña special 1ra,PE1,9,0,2200,0,212154,2026-12-02,1.5 - 2.5,2926,55
@@ -29154,86 +29155,108 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-02,47902,R-20009,venta empleados,piña special 1ra,PE1,9,0,2200,0,212157,2026-12-02,1.5 - 2.5,2926,55
 2026-12-02,47903,R-20010,venta empleados,piña special 1ra,PE1,25,0,2200,0,212158,2026-12-02,1.5 - 2.5,2926,55
 2026-12-02,47904,R-20011,venta empleados,piña special 1ra,PE1,10,0,2200,0,212159,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local apartado,piña special 1ra,PE1,553,367,,12,212117,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,local apartado,piña special guapita,PEGUA,382,18,,0,212139,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local medellin,piña special 2da,PE2,505,0,,3,211932,2026-12-01,0.0 - 1.0,2926,34
-2026-12-03,,,local medellin,piña special 2da,PE2,515,480,,0,211898,2026-12-01,0.0 - 1.0,2926,55
-2026-12-03,,,local medellin,piña special 1ra,PE1,545,0,,10,212083,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local medellin,piña special 1ra,PE1,561,0,,0,212095,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local medellin,piña special 1ra,PE1,549,0,,0,212027,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local medellin,piña special 1ra,PE1,544,301,,0,212010,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local medellin,piña special 1ra,PE1,526,0,,4,212070,2026-12-02,3.0 - 4.0,2926,34
-2026-12-03,,,local medellin,piña special 1ra,PE1,548,0,,0,212142,2026-12-02,3.0 - 4.0,2926,55
-2026-12-03,,,local medellin,piña special 3ra,PE3,334,0,,1,211947,2026-12-01,1.5 - 2.5,2926,34
-2026-12-03,,,local medellin,piña special 3ra,PE3,456,0,,0,211970,2026-12-01,1.5 - 2.5,2926,34
-2026-12-03,,,local medellin,piña special 3ra,PE3,19,0,,0,211922,2026-12-01,1.5 - 2.5,2926,34
-2026-12-03,,,local medellin,piña special 3ra,PE3,18,0,,0,211823,2026-12-01,1.5 - 2.5,2926,55
-2026-12-03,,,local medellin,piña special 3ra,PE3,514,0,,0,212103,2026-12-02,3.0 - 4.0,2926,34
-2026-12-03,,,local medellin,piña special 3ra,PE3,111,0,,0,212130,2026-12-02,3.0 - 4.0,2926,55
-2026-12-03,,,local medellin,piña special 3ra,PE3,526,0,,1,212029,2026-12-02,3.0 - 4.0,2926,34
-2026-12-03,,,KARINA BORJA,piña special 3ra,PE3,531,0,,0,212009,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,KARINA BORJA,piña special 3ra,PE3,520,0,,4,212087,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,KARINA BORJA,piña special 3ra,PE3,524,425,,0,211991,2026-12-02,0.0 - 1.0,2926,34
-2026-12-03,,,jeronimo martins,piña special 1ra,PE1,400,0,,0,211998,2026-12-02,1.5,2926,55
-2026-12-03,,,jeronimo martins,piña special 2da,PE2,402,0,,0,211997,2026-12-02,1.5,2926,55
-2026-12-03,,,jeronimo martins,piña special 2da,PE2,400,0,,0,212033,2026-12-02,1.5,2926,55
-2026-12-03,,,jeronimo martins,piña special 2da,PE2,399,159,,0,212007,2026-12-02,1.5,2926,55
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,451,0,,0,212143,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,532,0,,0,212079,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,504,513,,0,212124,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,463,0,,0,211981,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,477,0,,0,212004,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,457,0,,5,212078,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,475,0,,0,212096,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,493,135,,0,212049,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special baby,PEBAB,422,0,,4,212135,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special baby,PEBAB,426,0,,0,212060,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special baby,PEBAB,404,0,,0,212068,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special baby,PEBAB,424,0,,0,212121,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special baby,PEBAB,402,0,,0,212013,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special baby,PEBAB,288,134,,0,212034,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special baby,PEBAB,438,0,,0,212056,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special baby,PEBAB,419,143,,0,212102,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,481,19,,0,212074,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,523,0,,0,211866,2026-12-01,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,495,0,,0,211822,2026-12-01,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,537,445,,0,211832,2026-12-01,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special 2da,PE2,500,0,,0,211913,2026-12-01,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,417,0,,0,212144,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,482,101,,0,212011,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,Piña AD2,AD2,10,490,,0,211946,2026-12-01,1.5 - 2.5,3226,77
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,479,0,,4,212055,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,512,0,,0,212038,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,467,0,,0,212107,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,481,0,,0,212043,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,51,0,,0,212136,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special guapita,PEGUA,10,0,,0,212180,2026-12-03,1.5 - 2.5,,
-2026-12-03,,,local sincelejo,piña special 2da,PE2,498,0,,0,211994,2026-12-02,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special 2da,PE2,502,0,,0,211973,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,489,0,,0,212150,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,513,0,,0,212104,2026-12-02,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,555,443,,0,212057,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,183,0,,0,211892,2026-12-01,1,2926,55
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,147,0,,0,211937,2026-12-01,0,2926,55
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,27,0,,0,211881,2026-12-01,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,69,0,,0,211876,2026-12-01,1,2926,55
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,70,0,,0,211795,2026-12-01,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 1ra,PE1,508,0,,0,211803,2026-12-01,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,486,0,,0,212059,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,481,33,,0,212092,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,38,0,,0,211949,2026-12-01,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,68,0,,0,211944,2026-12-01,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,22,0,,0,211801,2026-12-01,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,503,0,,0,211827,2026-12-01,0.0 - 1.0,2926,55
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,279,0,,0,211960,2026-12-01,0.0 - 1.0,2926,34
-2026-12-03,,,local sincelejo,piña special 3ra,PE3,24,0,,0,212115,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 1ra,PE1,517,0,,0,212086,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 1ra,PE1,653,330,,0,212134,2026-12-02,0.0 - 1.0,2926,34
-2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,521,0,,0,212076,2026-12-02,0.0 - 1.0,2926,34
-2026-12-03,,,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,522,457,,0,211976,2026-12-02,0.0 - 1.0,2926,55
-2026-12-03,,,Aldinsen Gonzalez,piña indstria,PIND,486,0,,0,212062,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,Aldinsen Gonzalez,piña indstria,PIND,447,0,,0,212101,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,Aldinsen Gonzalez,piña indstria,PIND,497,0,,0,212129,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,Aldinsen Gonzalez,piña indstria,PIND,487,0,,0,212041,2026-12-02,1.5 - 2.5,2926,55
-2026-12-03,,,Aldinsen Gonzalez,piña indstria,PIND,485,0,,0,211989,2026-12-02,1.5 - 2.5,2926,34
-2026-12-03,,,Aldinsen Gonzalez,piña indstria,PIND,485,113,,0,211978,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20012,local apartado,piña special 1ra,PE1,553,367,3200,12,212117,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,,R-20012,local apartado,,PE2,0,390,3000,0,,,1,,
+2026-12-03,,R-20012,local apartado,piña special guapita,PEGUA,382,18,2200,0,212139,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20012,local apartado,,PE1,0,145,3200,0,,,2,,
+2026-12-03,,R-20014,local medellin,piña special 2da,PE2,505,0,2800,3,211932,2026-12-01,0.0 - 1.0,2926,34
+2026-12-03,,R-20014,local medellin,piña special 2da,PE2,515,480,2800,0,211898,2026-12-01,0.0 - 1.0,2926,55
+2026-12-03,,R-20014,local medellin,piña special 1ra,PE1,545,0,3000,10,212083,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20014,local medellin,piña special 1ra,PE1,561,0,3000,0,212095,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20014,local medellin,piña special 1ra,PE1,549,0,3000,0,212027,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20014,local medellin,piña special 1ra,PE1,544,301,3000,0,212010,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20014,local medellin,piña special 1ra,PE1,526,0,3000,4,212070,2026-12-02,3.0 - 4.0,2926,34
+2026-12-03,,R-20014,local medellin,piña special 1ra,PE1,548,0,3000,0,212142,2026-12-02,3.0 - 4.0,2926,55
+2026-12-03,,R-20014,local medellin,,PE2,0,200,2800,0,,,1,,
+2026-12-03,,R-20014,local medellin,,PE2,0,200,2800,0,,,3,,
+2026-12-03,,R-20014,local medellin,piña special 3ra,PE3,334,0,2600,1,211947,2026-12-01,1.5 - 2.5,2926,34
+2026-12-03,,R-20014,local medellin,piña special 3ra,PE3,456,0,2600,0,211970,2026-12-01,1.5 - 2.5,2926,34
+2026-12-03,,R-20014,local medellin,piña special 3ra,PE3,19,0,2600,0,211922,2026-12-01,1.5 - 2.5,2926,34
+2026-12-03,,R-20014,local medellin,piña special 3ra,PE3,18,0,2600,0,211823,2026-12-01,1.5 - 2.5,2926,55
+2026-12-03,,R-20014,local medellin,piña special 3ra,PE3,514,0,2600,0,212103,2026-12-02,3.0 - 4.0,2926,34
+2026-12-03,,R-20014,local medellin,piña special 3ra,PE3,111,0,2600,0,212130,2026-12-02,3.0 - 4.0,2926,55
+2026-12-03,,R-20014,local medellin,piña special 3ra,PE3,526,0,2600,1,212029,2026-12-02,3.0 - 4.0,2926,34
+2026-12-03,47932,R-20013,KARINA BORJA,piña special 3ra,PE3,531,0,900,0,212009,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,47932,R-20013,KARINA BORJA,piña special 3ra,PE3,520,0,900,4,212087,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,47932,R-20013,KARINA BORJA,piña special 3ra,PE3,524,425,900,0,211991,2026-12-02,0.0 - 1.0,2926,34
+2026-12-03,47933,R-20020,jeronimo martins,piña special 1ra,PE1,400,0,3800,0,211998,2026-12-02,1.5,2926,55
+2026-12-03,47933,R-20020,jeronimo martins,piña special 2da,PE2,402,0,3800,0,211997,2026-12-02,1.5,2926,55
+2026-12-03,47933,R-20020,jeronimo martins,piña special 2da,PE2,400,0,3800,0,212033,2026-12-02,1.5,2926,55
+2026-12-03,47933,R-20020,jeronimo martins,piña special 2da,PE2,399,159,3800,0,212007,2026-12-02,1.5,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special 3ra,PE3,451,0,2800,0,212143,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special 3ra,PE3,532,0,2800,0,212079,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special 3ra,PE3,504,513,2800,0,212124,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special guapita,PEGUA,463,0,2400,0,211981,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20015,local sincelejo,piña special guapita,PEGUA,477,0,2400,0,212004,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special guapita,PEGUA,457,0,2400,5,212078,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special guapita,PEGUA,475,0,2400,0,212096,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20015,local sincelejo,piña special guapita,PEGUA,493,135,2400,0,212049,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special baby,PEBAB,422,0,1700,4,212135,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20015,local sincelejo,piña special baby,PEBAB,426,0,1700,0,212060,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special baby,PEBAB,404,0,1700,0,212068,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20015,local sincelejo,piña special baby,PEBAB,424,0,1700,0,212121,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20015,local sincelejo,piña special baby,PEBAB,402,0,1700,0,212013,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20015,local sincelejo,piña special baby,PEBAB,288,134,1700,0,212034,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20016,local sincelejo,piña special baby,PEBAB,438,0,1500,0,212056,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20016,local sincelejo,piña special baby,PEBAB,419,143,1500,0,212102,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20016,local sincelejo,piña special guapita,PEGUA,481,19,2000,0,212074,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20016,local sincelejo,piña special 1ra,PE1,523,0,3000,0,211866,2026-12-01,0.0 - 1.0,2926,34
+2026-12-03,,R-20016,local sincelejo,piña special 1ra,PE1,495,0,3000,0,211822,2026-12-01,0.0 - 1.0,2926,55
+2026-12-03,,R-20016,local sincelejo,piña special 1ra,PE1,537,445,3000,0,211832,2026-12-01,0.0 - 1.0,2926,34
+2026-12-03,,R-20016,local sincelejo,piña special 2da,PE2,500,0,2800,0,211913,2026-12-01,0.0 - 1.0,2926,34
+2026-12-03,,R-20016,local sincelejo,,PE1,0,500,3000,0,,,1,,
+2026-12-03,,R-20016,local sincelejo,piña special guapita,PEGUA,417,0,2000,0,212144,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20016,local sincelejo,piña special guapita,PEGUA,482,101,2000,0,212011,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20016,local sincelejo,Piña AD2,AD2,10,490,2800,0,211946,2026-12-01,1.5 - 2.5,3226,77
+2026-12-03,,R-20021,local sincelejo,piña special guapita,PEGUA,479,0,2000,4,212055,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special guapita,PEGUA,512,0,2000,0,212038,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special guapita,PEGUA,467,0,2000,0,212107,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20021,local sincelejo,piña special guapita,PEGUA,481,0,2000,0,212043,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special guapita,PEGUA,51,0,2000,0,212136,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20021,local sincelejo,piña special guapita,PEGUA,10,0,2000,0,212180,2026-12-03,1.5 - 2.5,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 2da,PE2,498,0,2800,0,211994,2026-12-02,0.0 - 1.0,2926,34
+2026-12-03,,R-20021,local sincelejo,piña special 2da,PE2,502,0,2800,0,211973,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,489,0,2400,0,212150,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,513,0,2400,0,212104,2026-12-02,0.0 - 1.0,2926,34
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,555,443,2400,0,212057,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 1ra,PE1,183,0,3000,0,211892,2026-12-01,1,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 1ra,PE1,147,0,3000,0,211937,2026-12-01,0,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 1ra,PE1,27,0,3000,0,211881,2026-12-01,0.0 - 1.0,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 1ra,PE1,69,0,3000,0,211876,2026-12-01,1,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 1ra,PE1,70,0,3000,0,211795,2026-12-01,0.0 - 1.0,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 1ra,PE1,508,0,3000,0,211803,2026-12-01,0.0 - 1.0,2926,34
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,486,0,2400,0,212059,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,481,33,2400,0,212092,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,,R-20021,local sincelejo,,PE3,0,66,2400,0,,,1,,
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,38,0,2400,0,211949,2026-12-01,0.0 - 1.0,2926,34
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,68,0,2400,0,211944,2026-12-01,0.0 - 1.0,2926,34
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,22,0,2400,0,211801,2026-12-01,0.0 - 1.0,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,503,0,2400,0,211827,2026-12-01,0.0 - 1.0,2926,55
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,279,0,2400,0,211960,2026-12-01,0.0 - 1.0,2926,34
+2026-12-03,,R-20021,local sincelejo,piña special 3ra,PE3,24,0,2400,0,212115,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,47934,R-20022,OSCAR JULIAN CUESTA ROJAS,piña special 1ra,PE1,517,0,2700,0,212086,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,47934,R-20022,OSCAR JULIAN CUESTA ROJAS,piña special 1ra,PE1,653,330,2700,0,212134,2026-12-02,0.0 - 1.0,2926,34
+2026-12-03,47934,R-20022,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,521,0,1700,0,212076,2026-12-02,0.0 - 1.0,2926,34
+2026-12-03,47934,R-20022,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,522,457,1700,0,211976,2026-12-02,0.0 - 1.0,2926,55
+2026-12-03,47935,R-20023,Aldinsen Gonzalez,piña indstria,PIND,486,0,1700,0,212062,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,47935,R-20023,Aldinsen Gonzalez,piña indstria,PIND,447,0,1700,0,212101,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,47935,R-20023,Aldinsen Gonzalez,piña indstria,PIND,497,0,1700,0,212129,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,47935,R-20023,Aldinsen Gonzalez,piña indstria,PIND,487,0,1700,0,212041,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,47935,R-20023,Aldinsen Gonzalez,piña indstria,PIND,485,0,1700,0,211989,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,47935,R-20023,Aldinsen Gonzalez,piña indstria,PIND,485,113,1700,0,211978,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,47936,R-20024,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,558,0,2600,0,211972,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,47936,R-20024,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,392,0,2600,0,212120,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,47936,R-20024,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,550,0,2600,0,211992,2026-12-02,1.5 - 2.5,2926,34
+2026-12-03,47936,R-20024,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,588,0,2600,0,212050,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,47936,R-20024,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,544,0,2600,0,212051,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,47936,R-20024,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,30,0,2600,0,212131,2026-12-02,1.5 - 2.5,2926,55
+2026-12-03,47936,R-20024,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,57,0,2600,0,212255,2026-12-03,1.5 - 2.5,2926,55
+2026-12-03,47937,R-20025,jeronimo martins,piña special 2da,PE2,406,0,3100,0,212008,2026-12-02,1.5,2926,55
+2026-12-03,47937,R-20025,jeronimo martins,piña special 2da,PE2,406,0,3100,0,211996,2026-12-02,1.5,2926,55
+2026-12-03,47937,R-20025,jeronimo martins,piña special 2da,PE2,406,0,3100,0,212053,2026-12-02,1.5,2926,55
+2026-12-03,47937,R-20025,jeronimo martins,piña special 2da,PE2,401,0,3100,0,212028,2026-12-02,1.5,2926,34
+2026-12-03,47937,R-20025,jeronimo martins,piña special 2da,PE2,401,0,3100,0,212054,2026-12-02,1.5,2926,55
+2026-12-03,47937,R-20025,jeronimo martins,piña special 1ra,PE1,399,276,3100,0,212058,2026-12-02,1.5,2926,55
+2026-12-03,,R-20026,reposicion jeronimo,piña special 1ra,PE1,122,0,,0,212032,2026-12-02,1.5,2926,55
+2026-12-03,,R-20026,reposicion jeronimo,,PE2,0,74,,0,,,1.5,,
+2026-12-03,47938,R-20027,venta empleados,piña special 1ra,PE1,15,0,2200,0,212272,2026-12-03,1.5 - 2.5,2926,55
