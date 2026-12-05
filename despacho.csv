@@ -29488,13 +29488,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-05,47995,R-20059,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,509,0,2000,0,212182,2026-12-03,0.0 - 1.0,2926,55
 2026-12-05,47995,R-20059,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,515,0,2000,0,212219,2026-12-03,0.0 - 1.0,2926,34
 2026-12-05,47995,R-20059,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,503,94,2000,0,212224,2026-12-03,0.0 - 1.0,2926,34
-2026-12-05,,R-20060,rubiela castro,piña special 1ra,PE1,553,0,2400,0,212337,2026-12-04,1.5 - 2.5,2926,55
-2026-12-05,,R-20060,rubiela castro,piña special 1ra,PE1,555,0,2400,0,212354,2026-12-04,1.5 - 2.5,2926,55
-2026-12-05,,R-20060,rubiela castro,piña special 1ra,PE1,547,0,2400,0,212349,2026-12-04,1.5 - 2.5,2926,55
-2026-12-05,,R-20060,rubiela castro,piña special 1ra,PE1,517,0,2400,0,212395,2026-12-04,1.5 - 2.5,2926,34
-2026-12-05,,R-20060,rubiela castro,piña special 1ra,PE1,538,148,2400,0,212365,2026-12-04,1.5 - 2.5,2926,55
-2026-12-05,,R-20060,rubiela castro,piña special 2da,PE2,516,0,2200,0,212199,2026-12-03,0.0 - 1.0,2926,34
-2026-12-05,,R-20060,rubiela castro,piña special 2da,PE2,1461,1165,2200,0,212310,2026-12-03,0.0 - 1.0,2926,55
+2026-12-05,47996,R-20060,rubiela castro,piña special 1ra,PE1,553,0,2400,0,212337,2026-12-04,1.5 - 2.5,2926,55
+2026-12-05,47996,R-20060,rubiela castro,piña special 1ra,PE1,555,0,2400,0,212354,2026-12-04,1.5 - 2.5,2926,55
+2026-12-05,47996,R-20060,rubiela castro,piña special 1ra,PE1,547,0,2400,0,212349,2026-12-04,1.5 - 2.5,2926,55
+2026-12-05,47996,R-20060,rubiela castro,piña special 1ra,PE1,517,0,2400,0,212395,2026-12-04,1.5 - 2.5,2926,34
+2026-12-05,47996,R-20060,rubiela castro,piña special 1ra,PE1,538,148,2400,0,212365,2026-12-04,1.5 - 2.5,2926,55
+2026-12-05,47996,R-20060,rubiela castro,piña special 2da,PE2,516,0,2200,0,212199,2026-12-03,0.0 - 1.0,2926,34
+2026-12-05,47996,R-20060,rubiela castro,piña special 2da,PE2,1461,1165,2200,0,212310,2026-12-03,0.0 - 1.0,2926,55
 2026-12-05,,R-20061,dario alberto,piña special 1ra,PE1,556,0,,0,212371,2026-12-04,1.5 - 2.5,2926,34
 2026-12-05,,R-20061,dario alberto,piña special 1ra,PE1,351,0,,0,212434,2026-12-04,1.5 - 2.5,2926,55
 2026-12-05,,R-20061,dario alberto,piña special 1ra,PE1,557,72,,0,212394,2026-12-04,1.5 - 2.5,2926,34
@@ -29534,7 +29534,9 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-05,,,Andres Garcia,piña special 3ra,PE3,496,0,,0,212410,2026-12-04,1.5 - 2.5,2926,34
 2026-12-05,,,Andres Garcia,piña special 3ra,PE3,486,0,,0,212324,2026-12-04,1.5 - 2.5,2926,55
 2026-12-05,,,Andres Garcia,piña special 3ra,PE3,493,0,,0,212417,2026-12-04,1.5 - 2.5,2926,34
+2026-12-05,,,Andres Garcia,piña special 3ra,PE3,495,0,,0,212346,2026-12-04,1.5 - 2.5,2926,55
 2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,539,0,,0,212082,2026-12-02,0.0 - 1.0,2926,55
 2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,546,0,,0,211974,2026-12-02,0.0 - 1.0,2926,55
 2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,576,0,,0,212035,2026-12-02,0.0 - 1.0,2926,55
 2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,532,0,,0,212031,2026-12-02,0.0 - 1.0,2926,34
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,536,0,,0,212125,2026-12-02,0.0 - 1.0,2926,55
