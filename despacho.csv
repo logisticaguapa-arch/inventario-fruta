@@ -29514,18 +29514,18 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-05,47998,R-20063,jeronimo martins,piña special 2da,PE2,408,309,3200,0,212363,2026-12-04,1.5,2926,55
 2026-12-05,,R-20065,jeronimo martins,piña special 2da,PE2,112,0,,0,212378,2026-12-04,1.5,2926,34
 2026-12-05,,R-20065,jeronimo martins,piña special 2da,PE2,116,12,,13,212433,2026-12-04,1.5,2926,55
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,457,0,,0,212259,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,445,0,,0,212253,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,191,0,,0,212303,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,472,0,,0,212249,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,447,0,,0,212215,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,298,0,,0,212222,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,474,0,,0,212192,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,446,0,,0,212213,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,428,0,,0,212193,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,459,0,,0,212177,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,450,0,,0,212236,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,Aldinsen Gonzalez,piña indstria,PIND,433,0,,56,212289,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,457,0,1600,0,212259,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,445,0,1600,0,212253,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,191,0,1600,0,212303,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,472,0,1600,0,212249,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,447,0,1600,0,212215,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,298,0,1600,0,212222,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,474,0,1600,0,212192,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,446,0,1600,0,212213,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,428,0,1600,0,212193,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,459,0,1600,0,212177,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,450,0,1600,0,212236,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48002,R-20066,Aldinsen Gonzalez,piña indstria,PIND,433,0,1600,56,212289,2026-12-03,1.5 - 2.5,2926,55
 2026-12-05,,,Andres Garcia,piña special 2da,PE2,509,0,,0,212385,2026-12-04,3.0 - 4.0,2926,34
 2026-12-05,,,Andres Garcia,piña special 2da,PE2,509,0,,0,212347,2026-12-04,3.0 - 4.0,2926,55
 2026-12-05,,,Andres Garcia,piña special 2da,PE2,506,0,,0,212388,2026-12-04,3.0 - 4.0,2926,34
@@ -29559,3 +29559,16 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,536,0,,0,211993,2026-12-02,0.0 - 1.0,,
 2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,539,0,,0,212063,2026-12-02,0.0 - 1.0,,
 2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,255,0,,0,212085,2026-12-02,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,194,0,,0,212030,2026-12-02,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,171,0,,0,212110,2026-12-02,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,Piña AD1,AD1,58,0,,0,211943,2026-12-01,0,,
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,24,0,,0,211868,2026-12-01,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,38,0,,0,211905,2026-12-01,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,27,0,,0,211873,2026-12-01,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,196,0,,0,211955,2026-12-01,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,38,0,,0,211893,2026-12-01,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,piña special 1ra,PE1,14,0,,0,211840,2026-12-01,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,Piña AD1,AD1,0,0,,0,211948,2026-12-01,1.5 - 2.5,,
+2026-12-05,,,Alimentos S.A.S,piña special 2da,PE2,4,0,,0,212146,2026-12-02,0.0 - 1.0,,
+2026-12-05,,,Alimentos S.A.S,piña special 2da,PE2,377,0,,0,212052,2026-12-02,1.5,,
+2026-12-05,,,Alimentos S.A.S,piña special 2da,PE2,77,0,,0,212066,2026-12-02,1.5,,
