@@ -29472,16 +29472,16 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-05,,R-20058,local sincelejo,piña special 1ra,PE1,203,0,3000,4,212355,2026-12-04,0.0 - 1.0,2926,55
 2026-12-05,,R-20058,local sincelejo,piña special 1ra,PE1,540,0,3000,0,212401,2026-12-04,0.0 - 1.0,2926,34
 2026-12-05,,R-20058,local sincelejo,piña special 1ra,PE1,549,0,3000,0,212335,2026-12-04,0.0 - 1.0,2926,55
-2026-12-05,,,andres ruben oquendo,piña special 3ra,PE3,503,0,,0,212196,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,andres ruben oquendo,piña special 3ra,PE3,493,0,,0,212185,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,andres ruben oquendo,piña special 3ra,PE3,487,0,,0,212206,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,andres ruben oquendo,piña special 3ra,PE3,418,0,,0,212282,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,andres ruben oquendo,piña special 3ra,PE3,340,0,,0,212286,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,andres ruben oquendo,piña special 3ra,PE3,726,33,,0,212313,2026-12-03,1.5 - 2.5,2926,34
-2026-12-05,,,andres ruben oquendo,piña special 1ra,PE1,1282,978,,0,212309,2026-12-03,1.5 - 2.5,2926,55
-2026-12-05,,,andres ruben oquendo,piña special 1ra,PE1,1270,0,,0,212456,2026-12-04,3.0 - 4.0,2926,55
-2026-12-05,,,andres ruben oquendo,piña special 1ra,PE1,57,0,,0,212409,2026-12-04,3.0 - 4.0,2926,34
-2026-12-05,,,andres ruben oquendo,piña special 1ra,PE1,359,0,,0,212455,2026-12-04,3.0 - 4.0,2926,55
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 3ra,PE3,503,0,900,0,212196,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 3ra,PE3,493,0,900,0,212185,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 3ra,PE3,487,0,900,0,212206,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 3ra,PE3,418,0,900,0,212282,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 3ra,PE3,340,0,900,0,212286,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 3ra,PE3,726,33,900,0,212313,2026-12-03,1.5 - 2.5,2926,34
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 1ra,PE1,1282,978,2400,0,212309,2026-12-03,1.5 - 2.5,2926,55
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 1ra,PE1,1270,0,2400,0,212456,2026-12-04,3.0 - 4.0,2926,55
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 1ra,PE1,57,0,2400,0,212409,2026-12-04,3.0 - 4.0,2926,34
+2026-12-05,48007,R-20069,andres ruben oquendo,piña special 1ra,PE1,359,0,2400,0,212455,2026-12-04,3.0 - 4.0,2926,55
 2026-12-05,47995,R-20059,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,504,0,2000,0,212160,2026-12-03,0.0 - 1.0,2926,55
 2026-12-05,47995,R-20059,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,361,0,2000,0,212298,2026-12-03,0.0 - 1.0,2926,34
 2026-12-05,47995,R-20059,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,514,0,2000,0,212181,2026-12-03,0.0 - 1.0,2926,55
@@ -29568,7 +29568,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-05,48005,R-20068,Alimentos S.A.S,piña special 1ra,PE1,196,0,1300,0,211955,2026-12-01,0.0 - 1.0,2926,34
 2026-12-05,48005,R-20068,Alimentos S.A.S,piña special 1ra,PE1,38,0,1300,0,211893,2026-12-01,0.0 - 1.0,2926,55
 2026-12-05,48005,R-20068,Alimentos S.A.S,piña special 1ra,PE1,14,0,1300,0,211840,2026-12-01,0.0 - 1.0,2926,34
-2026-12-05,48005,R-20068,Alimentos S.A.S,Piña AD1,AD1,0,0,1300,39,211948,2026-12-01,1.5 - 2.5,3226,77
+2026-12-05,48005,R-20068,,Piña AD1,AD1,0,0,1300,39,211948,2026-12-01,1.5 - 2.5,3226,77
 2026-12-05,48005,R-20068,Alimentos S.A.S,piña special 2da,PE2,4,0,1300,0,212146,2026-12-02,0.0 - 1.0,2926,55
 2026-12-05,48005,R-20068,Alimentos S.A.S,piña special 2da,PE2,377,0,1300,0,212052,2026-12-02,1.5,2926,55
 2026-12-05,48005,R-20068,Alimentos S.A.S,piña special 2da,PE2,77,0,1300,0,212066,2026-12-02,1.5,2926,34
@@ -29580,3 +29580,4 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-05,,,descarte,piña special 1ra,PE1,0,0,,102,212132,2026-12-02,4,2926,55
 2026-12-05,,,descarte,piña special 2da,PE2,0,0,,48,212137,2026-12-02,4,2926,34
 2026-12-05,,,descarte,piña jugos,PJUG,0,0,,134,212304,2026-12-03,3.0 - 4.0,2926,34
+2026-12-06,,,jeronimo martins,piña special 2da,PE2,423,0,,0,212476,2026-12-06,1.5,,
