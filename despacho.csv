@@ -29648,15 +29648,16 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,490,0,1300,0,212325,2026-12-04,1.5 - 2.5,2926,55
 2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,453,0,1300,0,212425,2026-12-04,1.5 - 2.5,2926,55
 2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,340,341,1300,110,212357,2026-12-04,1.5 - 2.5,2926,55
-2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,466,74,,0,212214,2026-12-03,0.0 - 1.0,2926,34
-2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,472,0,,0,212405,2026-12-04,0.0 - 1.0,2926,34
-2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,11,0,,0,212647,2026-12-07,0.0 - 1.0,,
-2026-12-07,,,OSCAR JULIAN CUESTA ROJAS,piña special guapita,PEGUA,463,0,,0,212478,2026-12-06,1.5 - 2.5,2926,34
-2026-12-07,,,OSCAR JULIAN CUESTA ROJAS,piña special guapita,PEGUA,487,50,,0,212493,2026-12-06,1.5 - 2.5,2926,34
-2026-12-07,,,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,503,0,,0,212519,2026-12-06,0.0 - 1.0,2926,34
-2026-12-07,,,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,488,0,,0,212520,2026-12-06,0.0 - 1.0,2926,34
-2026-12-07,,,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,494,0,,0,212555,2026-12-06,0.0 - 1.0,2926,34
-2026-12-07,,,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,497,18,,0,212557,2026-12-06,0.0 - 1.0,2926,34
+2026-12-07,48033,R-20080,Aldinsen Gonzalez,,PEGUA,0,1000,700,0,,,2,,
+2026-12-07,48033,R-20080,Aldinsen Gonzalez,piña special 3ra,PE3,466,74,800,0,212214,2026-12-03,0.0 - 1.0,2926,34
+2026-12-07,48033,R-20080,Aldinsen Gonzalez,piña special 3ra,PE3,472,0,800,0,212405,2026-12-04,0.0 - 1.0,2926,34
+2026-12-07,48033,R-20080,Aldinsen Gonzalez,piña special 3ra,PE3,11,0,800,0,212647,2026-12-07,0.0 - 1.0,,
+2026-12-07,,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special guapita,PEGUA,463,0,1400,0,212478,2026-12-06,1.5 - 2.5,2926,34
+2026-12-07,,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special guapita,PEGUA,487,50,1400,0,212493,2026-12-06,1.5 - 2.5,2926,34
+2026-12-07,,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,503,0,1600,0,212519,2026-12-06,0.0 - 1.0,2926,34
+2026-12-07,,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,488,0,1600,0,212520,2026-12-06,0.0 - 1.0,2926,34
+2026-12-07,,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,494,0,1600,0,212555,2026-12-06,0.0 - 1.0,2926,34
+2026-12-07,,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,497,18,1600,0,212557,2026-12-06,0.0 - 1.0,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,348,0,,0,212290,2026-12-03,0.0 - 1.0,2926,55
 2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,502,0,,0,212451,2026-12-04,0.0 - 1.0,2926,55
 2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,641,0,,0,212311,2026-12-03,0.0 - 1.0,2926,55
@@ -29677,11 +29678,12 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,1339,0,,0,212458,2026-12-04,1.5 - 2.5,2926,55
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,105,0,,0,212301,2026-12-03,1.5 - 2.5,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,0,0,,61,212317,2026-12-03,1.5 - 2.5,2926,55
-2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,381,0,,0,212314,2026-12-03,1.5 - 2.5,2926,34
+2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,360,0,,0,212314,2026-12-03,1.5 - 2.5,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,351,0,,31,212305,2026-12-03,1.5 - 2.5,2926,55
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,495,0,,0,212350,2026-12-04,1.5 - 2.5,2926,55
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,486,0,,0,212372,2026-12-04,1.5 - 2.5,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,492,0,,0,212423,2026-12-04,1.5 - 2.5,2926,34
+2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,466,0,,0,212407,2026-12-04,1.5 - 2.5,2926,34
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,548,0,,0,212521,2026-12-06,1,2926,34
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,561,0,,0,212569,2026-12-06,1,3026,54
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,561,0,,0,212626,2026-12-07,1,,
