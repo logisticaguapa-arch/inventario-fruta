@@ -29658,15 +29658,15 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-07,48034,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,488,0,1600,0,212520,2026-12-06,0.0 - 1.0,2926,34
 2026-12-07,48034,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,494,0,1600,0,212555,2026-12-06,0.0 - 1.0,2926,34
 2026-12-07,48034,R-20081,OSCAR JULIAN CUESTA ROJAS,piña special 3ra,PE3,497,18,1600,0,212557,2026-12-06,0.0 - 1.0,2926,34
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 3ra,PE3,348,0,800,0,212290,2026-12-03,0.0 - 1.0,2926,55
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 3ra,PE3,502,0,800,0,212451,2026-12-04,0.0 - 1.0,2926,55
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 3ra,PE3,641,0,800,0,212311,2026-12-03,0.0 - 1.0,2926,55
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 3ra,PE3,430,79,800,0,212307,2026-12-03,0.0 - 1.0,2926,55
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,499,0,1700,0,212279,2026-12-03,1.5 - 2.5,2926,55
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,485,419,1700,0,212189,2026-12-03,1.5 - 2.5,2926,34
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,422,0,1700,0,212097,2026-12-02,1.5 - 2.5,2926,34
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,496,0,1700,0,212247,2026-12-03,0.0 - 1.0,2926,55
-2026-12-07,,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,408,261,1700,0,212221,2026-12-03,0.0 - 1.0,2926,34
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 3ra,PE3,348,0,800,0,212290,2026-12-03,0.0 - 1.0,2926,55
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 3ra,PE3,502,0,800,0,212451,2026-12-04,0.0 - 1.0,2926,55
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 3ra,PE3,641,0,800,0,212311,2026-12-03,0.0 - 1.0,2926,55
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 3ra,PE3,430,79,800,0,212307,2026-12-03,0.0 - 1.0,2926,55
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,499,0,1700,0,212279,2026-12-03,1.5 - 2.5,2926,55
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,485,419,1700,0,212189,2026-12-03,1.5 - 2.5,2926,34
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,422,0,1700,0,212097,2026-12-02,1.5 - 2.5,2926,34
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,496,0,1700,0,212247,2026-12-03,0.0 - 1.0,2926,55
+2026-12-07,48035,R-20082,Aldinsen Gonzalez,piña special 2da,PE2,408,261,1700,0,212221,2026-12-03,0.0 - 1.0,2926,34
 2026-12-07,,,Aldinsen Gonzalez,Piña AD2,AD2,546,0,,0,212607,2026-12-06,0.0 - 1.0,3126,32
 2026-12-07,,,Aldinsen Gonzalez,piña special 2da,PE2,37,0,,0,212549,2026-12-06,0.0 - 1.0,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special 2da,PE2,200,0,,0,212595,2026-12-06,0.0 - 1.0,2926,34
@@ -29683,7 +29683,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,495,0,,0,212350,2026-12-04,1.5 - 2.5,2926,55
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,486,0,,0,212372,2026-12-04,1.5 - 2.5,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,492,0,,0,212423,2026-12-04,1.5 - 2.5,2926,34
-2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,466,245,,0,212407,2026-12-04,1.5 - 2.5,2926,34
+2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,437,274,,29,212407,2026-12-04,1.5 - 2.5,2926,34
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,548,0,,0,212521,2026-12-06,1,2926,34
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,561,0,,0,212569,2026-12-06,1,3026,54
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,561,0,,0,212626,2026-12-07,1,,
