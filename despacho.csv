@@ -29640,14 +29640,14 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-07,48031,R-20077,KARINA BORJA,piña special 3ra,PE3,535,0,900,0,212586,2026-12-06,1.5 - 2.5,2926,34
 2026-12-07,48031,R-20077,KARINA BORJA,piña special 3ra,PE3,492,0,900,0,212467,2026-12-06,1.5 - 2.5,2926,55
 2026-12-07,48031,R-20077,KARINA BORJA,piña special 3ra,PE3,488,18,900,0,212480,2026-12-06,1.5 - 2.5,2926,34
-2026-12-07,,,ramiro parada,piña indstria,PIND,471,0,,0,212364,2026-12-04,1.5 - 2.5,2926,55
-2026-12-07,,,ramiro parada,piña indstria,PIND,498,0,,0,212436,2026-12-04,1.5 - 2.5,2926,55
-2026-12-07,,,ramiro parada,piña indstria,PIND,468,0,,0,212345,2026-12-04,1.5 - 2.5,2926,55
-2026-12-07,,,ramiro parada,piña indstria,PIND,471,0,,0,212400,2026-12-04,1.5 - 2.5,2926,34
-2026-12-07,,,ramiro parada,piña indstria,PIND,468,0,,0,212379,2026-12-04,1.5 - 2.5,2926,34
-2026-12-07,,,ramiro parada,piña indstria,PIND,490,0,,0,212325,2026-12-04,1.5 - 2.5,2926,55
-2026-12-07,,,ramiro parada,piña indstria,PIND,453,0,,0,212425,2026-12-04,1.5 - 2.5,2926,55
-2026-12-07,,,ramiro parada,piña indstria,PIND,340,341,,110,212357,2026-12-04,1.5 - 2.5,2926,55
+2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,471,0,1300,0,212364,2026-12-04,1.5 - 2.5,2926,55
+2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,498,0,1300,0,212436,2026-12-04,1.5 - 2.5,2926,55
+2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,468,0,1300,0,212345,2026-12-04,1.5 - 2.5,2926,55
+2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,471,0,1300,0,212400,2026-12-04,1.5 - 2.5,2926,34
+2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,468,0,1300,0,212379,2026-12-04,1.5 - 2.5,2926,34
+2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,490,0,1300,0,212325,2026-12-04,1.5 - 2.5,2926,55
+2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,453,0,1300,0,212425,2026-12-04,1.5 - 2.5,2926,55
+2026-12-07,48032,R-20078,ramiro parada,piña indstria,PIND,340,341,1300,110,212357,2026-12-04,1.5 - 2.5,2926,55
 2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,466,74,,0,212214,2026-12-03,0.0 - 1.0,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,472,0,,0,212405,2026-12-04,0.0 - 1.0,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special 3ra,PE3,11,0,,0,212647,2026-12-07,0.0 - 1.0,,
@@ -29680,6 +29680,8 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,381,0,,0,212314,2026-12-03,1.5 - 2.5,2926,34
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,351,0,,31,212305,2026-12-03,1.5 - 2.5,2926,55
 2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,495,0,,0,212350,2026-12-04,1.5 - 2.5,2926,55
+2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,486,0,,0,212372,2026-12-04,1.5 - 2.5,2926,34
+2026-12-07,,,Aldinsen Gonzalez,piña special guapita,PEGUA,492,0,,0,212423,2026-12-04,1.5 - 2.5,2926,34
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,548,0,,0,212521,2026-12-06,1,2926,34
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,561,0,,0,212569,2026-12-06,1,3026,54
 2026-12-07,48030,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,561,0,,0,212626,2026-12-07,1,,
