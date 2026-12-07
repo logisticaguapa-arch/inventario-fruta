@@ -66,7 +66,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 212427,canastas,2026-12-04,PE1,piña special 1ra,1.5 - 2.5,527
 212428,canastas,2026-12-04,PE1,piña special 1ra,1.5 - 2.5,498
 212435,canastas,2026-12-04,PE2,piña special 2da,1.5 - 2.5,126
-212438,canastas,2026-12-04,PE3,piña special 3ra,3.0 - 4.0,468
 212439,canastas,2026-12-04,PE1,piña special 1ra,1.5 - 2.5,266
 212440,canastas,2026-12-04,PE1,piña special 1ra,1.5,302
 212441,canastas,2026-12-04,PEGUA,piña special guapita,1.5 - 2.5,381
@@ -134,7 +133,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 212554,canastas,2026-12-06,PEGUA,piña special guapita,1.5 - 2.5,507
 212559,canastas,2026-12-06,PIND,piña indstria,1.5 - 2.5,521
 212563,canastas,2026-12-06,PE2,piña special 2da,3.0 - 4.0,517
-212564,canastas,2026-12-06,PE1,piña special 1ra,0,542
 212565,canastas,2026-12-06,PE3,piña special 3ra,3.0 - 4.0,488
 212570,canastas,2026-12-06,PEBAB,piña special baby,1.5 - 2.5,423
 212571,canastas,2026-12-06,PEGUA,piña special guapita,1.5 - 2.5,260
@@ -238,9 +236,9 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 212686,canastas,2026-12-07,PIND,piña indstria,1.5 - 2.5,530
 212687,canastas,2026-12-07,PE3,piña special 3ra,0.0 - 1.0,517
 212688,canastas,2026-12-07,PE1,piña special 1ra,0.0 - 1.0,544
-212689,canastas,2026-12-07,,,,0
-212690,canastas,2026-12-07,,,,0
-212691,canastas,2026-12-07,,,,0
+212689,canastas,2026-12-07,PE1,piña special 1ra,1,570
+212690,canastas,2026-12-07,PIND,piña indstria,1.5 - 2.5,520
+212691,canastas,2026-12-07,PE2,piña special 2da,0.0 - 1.0,530
 212692,canastas,2026-12-07,,,,0
 212693,canastas,2026-12-07,,,,0
 212694,canastas,2026-12-07,,,,0
