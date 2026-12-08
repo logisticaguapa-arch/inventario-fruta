@@ -29744,13 +29744,28 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-08,,R-20090,jeronimo martins,piña special 2da,PE2,421,0,3800,0,212683,2026-12-07,1.5,3026,78
 2026-12-08,,R-20090,jeronimo martins,piña special 2da,PE2,402,0,3800,11,212681,2026-12-07,1.5,3026,78
 2026-12-08,,R-20090,jeronimo martins,piña special 2da,PE2,284,24,3800,0,212639,2026-12-07,1.5,3026,54
-2026-12-08,,,Andres Garcia,piña special 3ra,PE3,494,0,800,0,212502,2026-12-06,3.0 - 4.0,2926,34
-2026-12-08,,,Andres Garcia,piña special 3ra,PE3,289,368,,0,212592,2026-12-06,3.0 - 4.0,2926,34
-2026-12-08,,,Andres Garcia,piña special 2da,PE2,493,468,,0,212426,2026-12-04,1.5 - 2.5,2926,55
-2026-12-08,,,Andres Garcia,piña special 2da,PE2,515,0,,6,212479,2026-12-06,1.5 - 2.5,2926,34
-2026-12-08,,,Andres Garcia,piña special 2da,PE2,484,0,,0,212516,2026-12-06,1.5 - 2.5,2926,34
-2026-12-08,,,camilo quiñones,piña special 3ra,PE3,1143,0,,0,212463,2026-12-04,1.5 - 2.5,2926,34
-2026-12-08,,,camilo quiñones,piña special 3ra,PE3,300,0,,0,212597,2026-12-06,0.0 - 1.0,2926,34
-2026-12-08,,,camilo quiñones,Piña AD3,AD3,96,0,,0,212610,2026-12-06,0.0 - 1.0,3126,32
-2026-12-08,,,camilo quiñones,Piña AD3,AD3,31,0,,0,212617,2026-12-06,1.5 - 2.5,3126,32
-2026-12-08,,,camilo quiñones,piña special guapita,PEGUA,1468,532,,0,212464,2026-12-04,1.5 - 2.5,2926,55
+2026-12-08,,R-20093,Andres Garcia,piña special 3ra,PE3,494,0,800,0,212502,2026-12-06,3.0 - 4.0,2926,34
+2026-12-08,,R-20093,Andres Garcia,piña special 3ra,PE3,289,368,800,0,212592,2026-12-06,3.0 - 4.0,2926,34
+2026-12-08,,R-20093,Andres Garcia,piña special 2da,PE2,493,468,1700,0,212426,2026-12-04,1.5 - 2.5,2926,55
+2026-12-08,,R-20093,Andres Garcia,piña special 2da,PE2,515,0,1700,6,212479,2026-12-06,1.5 - 2.5,2926,34
+2026-12-08,,R-20093,Andres Garcia,piña special 2da,PE2,484,0,1700,0,212516,2026-12-06,1.5 - 2.5,2926,34
+2026-12-08,,R-20093,Andres Garcia,piña special 2da,PE2,308,0,1700,0,212591,2026-12-06,1.5 - 2.5,2926,34
+2026-12-08,,R-20093,Andres Garcia,piña special 2da,PE2,492,0,1700,0,212572,2026-12-06,1.5 - 2.5,3026,54
+2026-12-08,,R-20093,Andres Garcia,piña special 2da,PE2,10,0,1700,0,212552,2026-12-06,1.5 - 2.5,2926,34
+2026-12-08,,R-20093,Andres Garcia,piña special 2da,PE2,493,0,1700,0,212495,2026-12-06,1.5 - 2.5,2926,34
+2026-12-08,,R-20093,Andres Garcia,Piña AD2,AD2,69,0,1700,16,212613,2026-12-06,1.5 - 2.5,3126,32
+2026-12-08,,R-20093,Andres Garcia,piña special 2da,PE2,504,0,1700,0,212488,2026-12-06,1.5 - 2.5,2926,34
+2026-12-08,,R-20094,camilo quiñones,piña special 3ra,PE3,1143,0,800,0,212463,2026-12-04,1.5 - 2.5,2926,34
+2026-12-08,,R-20094,camilo quiñones,piña special 3ra,PE3,300,0,800,0,212597,2026-12-06,0.0 - 1.0,2926,34
+2026-12-08,,R-20094,camilo quiñones,Piña AD3,AD3,96,0,800,0,212610,2026-12-06,0.0 - 1.0,3126,32
+2026-12-08,,R-20094,camilo quiñones,Piña AD3,AD3,31,0,800,0,212617,2026-12-06,1.5 - 2.5,3126,32
+2026-12-08,,R-20094,camilo quiñones,piña special guapita,PEGUA,1468,532,700,0,212464,2026-12-04,1.5 - 2.5,2926,55
+2026-12-08,,R-20094,camilo quiñones,piña special 2da,PE2,510,0,1600,0,212452,2026-12-04,1.5 - 2.5,2926,55
+2026-12-08,,R-20094,camilo quiñones,piña special 2da,PE2,511,479,1600,0,212380,2026-12-04,1.5 - 2.5,2926,34
+2026-12-08,,,jeronimo martins,piña special 2da,PE2,417,0,,0,212753,2026-12-07,1.5,3026,54
+2026-12-08,,,jeronimo martins,piña special 2da,PE2,400,0,,0,212729,2026-12-07,1.5,3026,54
+2026-12-08,,,jeronimo martins,piña special 2da,PE2,413,0,,0,212652,2026-12-07,1.5,3026,54
+2026-12-08,,,jeronimo martins,piña special 2da,PE2,415,0,,0,212658,2026-12-07,1.5,3026,78
+2026-12-08,,,jeronimo martins,piña special 1ra,PE1,416,0,,0,212717,2026-12-07,1.5,3026,54
+2026-12-08,,,jeronimo martins,piña special 1ra,PE1,412,0,,0,212698,2026-12-07,1.5,3026,78
+2026-12-08,,,jeronimo martins,piña special 1ra,PE1,414,0,,0,212668,2026-12-07,1.5,3026,78
