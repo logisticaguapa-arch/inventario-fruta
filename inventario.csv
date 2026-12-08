@@ -315,8 +315,8 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 212793,canastas,2026-12-07,AD1,Piña AD1,0.0 - 1.0,458
 212794,canastas,2026-12-07,AD-PIND,AD-piña indstria,1.5 - 2.5,360
 212795,canastas,2026-12-07,AD-PJUG,,3.0 - 4.0,526
-212796,canastas,2026-12-07,,,,0
-212797,canastas,2026-12-07,,,,0
+212796,40,2026-12-07,AD-PJUG,,3.0 - 4.0,0
+212797,43,2026-12-07,AD1,Piña AD1,1.5 - 2.5,0
 212798,canastas,2026-12-07,,,,0
 212799,canastas,2026-12-07,,,,0
 212800,canastas,2026-12-07,,,,0
