@@ -29803,11 +29803,11 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-08,,R-20096,local medellin,piña special 3ra,PE3,480,0,2600,3,212473,2026-12-06,3.0 - 4.0,2926,55
 2026-12-08,,R-20096,local medellin,piña special 3ra,PE3,48,0,2600,0,212565,2026-12-06,3.0 - 4.0,3026,54
 2026-12-08,,R-20096,local medellin,piña special 3ra,PE3,261,0,2600,0,212575,2026-12-06,3.0 - 4.0,2926,34
-2026-12-08,,,dario alberto,Piña AD1,AD1,576,0,,0,212761,2026-12-07,0.0 - 1.0,3126,78
-2026-12-08,,,dario alberto,Piña AD1,AD1,557,0,,0,212759,2026-12-07,0.0 - 1.0,3726,78
-2026-12-08,,,dario alberto,piña special 1ra,PE1,548,0,,0,212732,2026-12-07,0.0 - 1.0,3026,54
-2026-12-08,,,dario alberto,Piña AD1,AD1,614,0,,0,212760,2026-12-07,0.0 - 1.0,3726,78
-2026-12-08,,,dario alberto,piña special 1ra,PE1,541,164,,0,212723,2026-12-07,0.0 - 1.0,3026,54
+2026-12-08,,R-20098,dario alberto,Piña AD1,AD1,576,0,2400,0,212761,2026-12-07,0.0 - 1.0,3126,78
+2026-12-08,,R-20098,dario alberto,Piña AD1,AD1,557,0,2400,0,212759,2026-12-07,0.0 - 1.0,3726,78
+2026-12-08,,R-20098,dario alberto,piña special 1ra,PE1,548,0,2400,0,212732,2026-12-07,0.0 - 1.0,3026,54
+2026-12-08,,R-20098,dario alberto,Piña AD1,AD1,614,0,2400,0,212760,2026-12-07,0.0 - 1.0,3726,78
+2026-12-08,,R-20098,dario alberto,piña special 1ra,PE1,541,164,2400,0,212723,2026-12-07,0.0 - 1.0,3026,54
 2026-12-08,,,local sincelejo,piña special guapita,PEGUA,491,0,,0,212554,2026-12-06,1.5 - 2.5,2926,34
 2026-12-08,,,local sincelejo,piña special guapita,PEGUA,449,0,,0,212534,2026-12-06,1.5 - 2.5,3026,54
 2026-12-08,,,local sincelejo,piña special guapita,PEGUA,449,111,,6,212501,2026-12-06,1.5 - 2.5,2926,34
@@ -29817,7 +29817,14 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-08,,,local sincelejo,piña special 3ra,PE3,519,81,,0,212712,2026-12-07,0.0 - 1.0,3026,54
 2026-12-08,,,local sincelejo,piña special guapita,PEGUA,465,35,,0,212466,2026-12-06,1.5 - 2.5,2926,55
 2026-12-08,,,local sincelejo,piña special 1ra,PE1,156,0,,0,212528,2026-12-06,0.0 - 1.0,2926,55
+2026-12-08,,,local sincelejo,piña special 1ra,PE1,52,0,,6,212529,2026-12-06,0.0 - 1.0,3026,54
+2026-12-08,,,local sincelejo,piña special 1ra,PE1,126,0,,0,212603,2026-12-06,0.0 - 1.0,2926,34
+2026-12-08,,,local sincelejo,piña special 2da,PE2,518,0,,4,212733,2026-12-07,0.0 - 1.0,3026,54
 2026-12-08,,,Afrucol S.A.S.,piña special 2da,PE2,183,0,,0,212338,2026-12-04,1.5 - 2.5,2926,55
 2026-12-08,,,Afrucol S.A.S.,piña special 2da,PE2,118,0,,0,212435,2026-12-04,1.5 - 2.5,2926,55
 2026-12-08,,,Afrucol S.A.S.,piña special 2da,PE2,48,0,,0,212408,2026-12-04,1.5 - 2.5,2926,34
+2026-12-08,,,Afrucol S.A.S.,piña special 2da,PE2,0,0,,32,212330,2026-12-04,1.5 - 2.5,2926,55
 2026-12-08,,,Afrucol S.A.S.,piña special 2da,PE2,17,0,,0,212447,2026-12-04,0.0 - 1.0,2926,55
+2026-12-08,,,Afrucol S.A.S.,piña special 2da,PE2,393,0,,0,212331,2026-12-04,1.5,2926,55
+2026-12-08,,,Afrucol S.A.S.,piña special 2da,PE2,395,0,,0,212352,2026-12-04,1.5,2926,55
+2026-12-08,,,Afrucol S.A.S.,piña special 2da,PE2,441,0,,0,212232,2026-12-03,1.5 - 2.5,2926,34
