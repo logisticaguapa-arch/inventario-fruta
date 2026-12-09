@@ -131,14 +131,12 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 212811,canastas,2026-12-09,PE1,piña special 1ra,0.0 - 1.0,583
 212812,canastas,2026-12-09,PE3,piña special 3ra,0.0 - 1.0,475
 212813,canastas,2026-12-09,PE2,piña special 2da,1.5,418
-212814,canastas,2026-12-09,PE1,piña special 1ra,1.5,421
 212816,canastas,2026-12-09,PIND,piña indstria,1.5 - 2.5,509
 212817,canastas,2026-12-09,PE1,piña special 1ra,1,581
 212818,canastas,2026-12-09,PEGUA,piña special guapita,1.5 - 2.5,507
 212819,canastas,2026-12-09,PE1,piña special 1ra,1.5,422
 212820,canastas,2026-12-09,PE2,piña special 2da,0.0 - 1.0,502
 212821,canastas,2026-12-09,PE3,piña special 3ra,0.0 - 1.0,496
-212822,canastas,2026-12-09,PE2,piña special 2da,1.5,419
 212823,canastas,2026-12-09,PE1,piña special 1ra,1,512
 212825,canastas,2026-12-09,PE3,piña special 3ra,0.0 - 1.0,506
 212826,canastas,2026-12-09,PE1,piña special 1ra,0.0 - 1.0,593
@@ -218,15 +216,15 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 212912,canastas,2026-12-09,PE1,piña special 1ra,0.0 - 1.0,579
 212913,canastas,2026-12-09,PE3,piña special 3ra,0.0 - 1.0,500
 212914,canastas,2026-12-09,PEGUA,piña special guapita,1.5 - 2.5,524
-212916,canastas,2026-12-09,,,,0
-212917,canastas,2026-12-09,,,,0
-212918,canastas,2026-12-09,,,,0
-212919,canastas,2026-12-09,,,,0
-212920,canastas,2026-12-09,,,,0
-212921,canastas,2026-12-09,,,,0
-212922,canastas,2026-12-09,,,,0
-212923,canastas,2026-12-09,,,,0
-212924,canastas,2026-12-09,,,,0
+212916,canastas,2026-12-09,PE1,piña special 1ra,1.5 - 2.5,558
+212917,canastas,2026-12-09,PE3,piña special 3ra,0.0 - 1.0,502
+212918,canastas,2026-12-09,PE1,piña special 1ra,0.0 - 1.0,591
+212919,canastas,2026-12-09,PE1,piña special 1ra,0.0 - 1.0,567
+212920,canastas,2026-12-09,PE1,piña special 1ra,1.5 - 2.5,620
+212921,canastas,2026-12-09,PE1,piña special 1ra,0.0 - 1.0,592
+212922,canastas,2026-12-09,PE3,piña special 3ra,3.0 - 4.0,115
+212923,canastas,2026-12-09,PE1,piña special 1ra,0.0 - 1.0,593
+212924,canastas,2026-12-09,PE2,piña special 2da,0.0 - 1.0,544
 212925,canastas,2026-12-09,,,,0
 212926,canastas,2026-12-09,,,,0
 212927,canastas,2026-12-09,,,,0
