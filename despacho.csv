@@ -29912,7 +29912,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-09,,R-20113,local medellin,Piña AD3,AD3,156,0,2600,0,212789,2026-12-07,1.5 - 2.5,3126,78
 2026-12-09,,R-20113,local medellin,piña special 1ra,PE1,605,0,3000,6,212824,2026-12-09,1.5 - 2.5,,
 2026-12-09,,R-20113,local medellin,piña special 1ra,PE1,557,0,3000,0,212864,2026-12-09,1.5 - 2.5,,
-2026-12-09,,,local medellin,piña special 1ra,PE1,176,0,,0,212915,2026-12-09,1.5 - 2.5,,
+2026-12-09,,R-20113,local medellin,piña special 1ra,PE1,176,0,3000,0,212915,2026-12-09,1.5 - 2.5,,
 2026-12-09,48065,R-20111,venta empleados,piña special 1ra,PE1,23,0,2200,0,212873,2026-12-09,1.5 - 2.5,,
 2026-12-09,48066,R-20112,venta empleados,piña special 1ra,PE1,6,0,2200,0,212884,2026-12-09,1.5 - 2.5,,
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,558,0,3000,0,212622,2026-12-07,1,3026,54
@@ -29935,6 +29935,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-09,,,jeronimo martins,piña special 2da,PE2,418,0,,0,212830,2026-12-09,1.5,,
 2026-12-09,,,jeronimo martins,piña special 2da,PE2,419,0,,0,212822,2026-12-09,1.5,,
 2026-12-09,,,jeronimo martins,piña special 2da,PE2,415,0,,0,212805,2026-12-09,1.5,,
+2026-12-09,,,jeronimo martins,piña special 2da,PE2,408,0,,0,212875,2026-12-09,1.5,,
 2026-12-09,,,jeronimo martins,piña special 1ra,PE1,414,0,,0,212893,2026-12-09,1.5,,
 2026-12-09,,,jeronimo martins,piña special 1ra,PE1,410,0,,0,212835,2026-12-09,1.5,,
 2026-12-09,,,jeronimo martins,piña special 1ra,PE1,421,0,,0,212814,2026-12-09,1.5,,
