@@ -29894,15 +29894,15 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-09,,R-20109,local sincelejo,piña special 2da,PE2,406,0,2800,0,212699,2026-12-07,1.5,3026,78
 2026-12-09,,R-20109,local sincelejo,Piña AD2,AD2,97,0,2800,4,212762,2026-12-07,1.5,3126,78
 2026-12-09,,R-20109,local sincelejo,piña special 2da,PE2,410,0,2800,0,212724,2026-12-07,1.5,3026,54
-2026-12-09,,R-20109,local sincelejo,piña special 2da,PE2,23,0,2800,0,212801,2026-12-09,1.5 - 2.5,,
-2026-12-09,,R-20108,local sincelejo,piña special 1ra,PE1,13,0,3400,0,212804,2026-12-09,0.0 - 1.0,,
+2026-12-09,,R-20109,local sincelejo,piña special 2da,PE2,23,0,2800,0,212801,2026-12-09,1.5 - 2.5,3026,78
+2026-12-09,,R-20108,local sincelejo,piña special 1ra,PE1,13,0,3400,0,212804,2026-12-09,0.0 - 1.0,3026,78
 2026-12-09,48060,R-20110,KARINA BORJA,piña special 3ra,PE3,488,0,800,4,212655,2026-12-07,0.0 - 1.0,3026,78
 2026-12-09,48060,R-20110,KARINA BORJA,piña special 3ra,PE3,484,0,800,0,212722,2026-12-07,0.0 - 1.0,3026,54
 2026-12-09,48060,R-20110,KARINA BORJA,piña special 3ra,PE3,481,0,800,0,212623,2026-12-07,0.0 - 1.0,3026,54
 2026-12-09,48060,R-20110,KARINA BORJA,piña special 3ra,PE3,507,40,800,0,212748,2026-12-07,0.0 - 1.0,3026,54
-2026-12-09,,R-20113,local medellin,piña special 2da,PE2,505,0,2800,4,212837,2026-12-09,0.0 - 1.0,,
-2026-12-09,,R-20113,local medellin,piña special 2da,PE2,510,0,2800,0,212841,2026-12-09,0.0 - 1.0,,
-2026-12-09,,R-20113,local medellin,piña special 2da,PE2,485,0,2800,0,212833,2026-12-09,0.0 - 1.0,,
+2026-12-09,,R-20113,local medellin,piña special 2da,PE2,505,0,2800,4,212837,2026-12-09,0.0 - 1.0,3026,54
+2026-12-09,,R-20113,local medellin,piña special 2da,PE2,510,0,2800,0,212841,2026-12-09,0.0 - 1.0,3026,54
+2026-12-09,,R-20113,local medellin,piña special 2da,PE2,485,0,2800,0,212833,2026-12-09,0.0 - 1.0,3026,54
 2026-12-09,,R-20113,local medellin,,pe3,0,319,2600,0,,,1,,
 2026-12-09,,R-20113,local medellin,Piña AD2,AD2,284,0,2800,0,212781,2026-12-07,0.0 - 1.0,3126,78
 2026-12-09,,R-20113,local medellin,piña special 2da,PE2,24,0,2800,0,212694,2026-12-07,0.0 - 1.0,3026,78
@@ -29910,11 +29910,11 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-09,,R-20113,local medellin,piña special 3ra,PE3,477,0,2600,0,212674,2026-12-07,0.0 - 1.0,3026,78
 2026-12-09,,R-20113,local medellin,piña special 3ra,PE3,320,203,2600,0,212779,2026-12-07,0.0 - 1.0,3026,78
 2026-12-09,,R-20113,local medellin,Piña AD3,AD3,156,0,2600,0,212789,2026-12-07,1.5 - 2.5,3126,78
-2026-12-09,,R-20113,local medellin,piña special 1ra,PE1,605,0,3000,6,212824,2026-12-09,1.5 - 2.5,,
-2026-12-09,,R-20113,local medellin,piña special 1ra,PE1,557,0,3000,0,212864,2026-12-09,1.5 - 2.5,,
+2026-12-09,,R-20113,local medellin,piña special 1ra,PE1,605,0,3000,6,212824,2026-12-09,1.5 - 2.5,3026,54
+2026-12-09,,R-20113,local medellin,piña special 1ra,PE1,557,0,3000,0,212864,2026-12-09,1.5 - 2.5,3026,54
 2026-12-09,,R-20113,local medellin,piña special 1ra,PE1,176,0,3000,0,212915,2026-12-09,1.5 - 2.5,,
-2026-12-09,48065,R-20111,venta empleados,piña special 1ra,PE1,23,0,2200,0,212873,2026-12-09,1.5 - 2.5,,
-2026-12-09,48066,R-20112,venta empleados,piña special 1ra,PE1,6,0,2200,0,212884,2026-12-09,1.5 - 2.5,,
+2026-12-09,48065,R-20111,venta empleados,piña special 1ra,PE1,23,0,2200,0,212873,2026-12-09,1.5 - 2.5,3026,54
+2026-12-09,48066,R-20112,venta empleados,piña special 1ra,PE1,6,0,2200,0,212884,2026-12-09,1.5 - 2.5,3026,78
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,558,0,3000,0,212622,2026-12-07,1,3026,54
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,664,0,3000,0,212649,2026-12-07,1,3026,54
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,298,0,3000,0,212743,2026-12-07,1,3026,54
@@ -29924,23 +29924,23 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,203,0,3000,0,212659,2026-12-07,1,3026,78
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,430,0,3000,0,212787,2026-12-07,1,3526,78
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,541,0,3000,20,212719,2026-12-07,1,3026,54
-2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,552,0,3000,0,212840,2026-12-09,1,,
-2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,555,502,3000,0,212852,2026-12-09,1,,
+2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,552,0,3000,0,212840,2026-12-09,1,3026,54
+2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,555,502,3000,0,212852,2026-12-09,1,3026,54
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,593,0,3100,0,212720,2026-12-07,0,3026,54
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,653,0,3100,0,212653,2026-12-07,0,3026,54
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,631,0,3100,0,212625,2026-12-07,0,3026,54
 2026-12-09,48067,R-20115,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,599,524,3100,10,212635,2026-12-07,0,3026,54
-2026-12-09,,R-20114,reposicion éxito medellin,piña special 1ra,PE1,49,51,,0,212867,2026-12-09,1,,
-2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,415,0,3200,0,212815,2026-12-09,1.5,,
-2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,418,0,3200,0,212830,2026-12-09,1.5,,
-2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,419,0,3200,0,212822,2026-12-09,1.5,,
-2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,415,0,3200,0,212805,2026-12-09,1.5,,
-2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,408,125,3200,0,212875,2026-12-09,1.5,,
-2026-12-09,48069,R-20117,jeronimo martins,piña special 2da,PE2,290,0,3200,0,212860,2026-12-09,1.5,,
-2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,418,0,3200,0,212854,2026-12-09,1.5,,
-2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,414,0,3200,0,212893,2026-12-09,1.5,,
-2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,410,228,3200,0,212835,2026-12-09,1.5,,
-2026-12-09,,R-20118,reposicion jeronimo,piña special 1ra,PE1,193,0,,0,212814,2026-12-09,1.5,,
+2026-12-09,,R-20114,reposicion éxito medellin,piña special 1ra,PE1,49,51,,0,212867,2026-12-09,1,3026,54
+2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,415,0,3200,0,212815,2026-12-09,1.5,3026,78
+2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,418,0,3200,0,212830,2026-12-09,1.5,3026,54
+2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,419,0,3200,0,212822,2026-12-09,1.5,3026,54
+2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,415,0,3200,0,212805,2026-12-09,1.5,3026,78
+2026-12-09,48068,R-20116,jeronimo martins,piña special 2da,PE2,408,125,3200,0,212875,2026-12-09,1.5,3026,54
+2026-12-09,48069,R-20117,jeronimo martins,piña special 2da,PE2,290,0,3200,0,212860,2026-12-09,1.5,3026,54
+2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,418,0,3200,0,212854,2026-12-09,1.5,3026,54
+2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,414,0,3200,0,212893,2026-12-09,1.5,3026,78
+2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,410,228,3200,0,212835,2026-12-09,1.5,3026,54
+2026-12-09,,R-20118,reposicion jeronimo,piña special 1ra,PE1,193,0,,0,212814,2026-12-09,1.5,3026,78
 2026-12-09,,R-20118,reposicion jeronimo,,PE2,0,160,,0,,,1.5,,
 2026-12-09,,,descarte,AD-piña jugos,AD-PJUG,0,0,,1224,212796,2026-12-07,3.0 - 4.0,3126,78
 2026-12-09,,,descarte,AD-piña jugos,AD-PJUG,0,0,,456,212799,2026-12-07,3.0 - 4.0,3526,78
@@ -29951,4 +29951,8 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-09,,,descarte,AD-piña jugos,AD-PJUG,0,0,,526,212795,2026-12-07,3.0 - 4.0,3126,78
 2026-12-09,,,descarte,piña jugos,PJUG,0,0,,251,212785,2026-12-07,3.0 - 4.0,3026,78
 2026-12-09,,,descarte,piña indstria,PIND,0,0,,123,212414,2026-12-04,1.5 - 2.5,2926,34
-2026-12-09,,,venta empleados,piña special 1ra,PE1,201,0,,0,212976,2026-12-09,1.5 - 2.5,,
+2026-12-09,48070,R-20119,venta empleados,piña special 1ra,PE1,134,0,2200,0,212976,2026-12-09,1.5 - 2.5,3026,78
+2026-12-09,48071,R-20120,venta empleados,piña special 1ra,PE1,7,0,2200,0,212978,2026-12-09,1.5 - 2.5,3026,78
+2026-12-09,48072,R-20121,venta empleados,piña special 1ra,PE1,25,0,2200,0,212979,2026-12-09,1.5 - 2.5,3026,78
+2026-12-09,48073,R-20122,venta empleados,piña special 1ra,PE1,25,0,2200,0,212980,2026-12-09,1.5 - 2.5,3026,78
+2026-12-09,48074,R-20123,venta empleados,piña special 1ra,PE1,10,0,2200,0,212981,2026-12-09,1.5 - 2.5,3026,78
