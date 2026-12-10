@@ -29940,9 +29940,11 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,418,0,3200,0,212854,2026-12-09,1.5,,
 2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,414,0,3200,0,212893,2026-12-09,1.5,,
 2026-12-09,48069,R-20117,jeronimo martins,piña special 1ra,PE1,410,228,3200,0,212835,2026-12-09,1.5,,
-2026-12-09,,,reposicion jeronimo,piña special 1ra,PE1,193,0,,0,212814,2026-12-09,1.5,,
+2026-12-09,,R-20118,reposicion jeronimo,piña special 1ra,PE1,193,0,,0,212814,2026-12-09,1.5,,
+2026-12-09,,R-20118,reposicion jeronimo,,PE2,0,160,,0,,,1.5,,
 2026-12-09,,,descarte,AD-piña jugos,AD-PJUG,0,0,,1224,212796,2026-12-07,3.0 - 4.0,3126,78
 2026-12-09,,,descarte,AD-piña jugos,AD-PJUG,0,0,,456,212799,2026-12-07,3.0 - 4.0,3526,78
 2026-12-09,,,descarte,piña indstria,PIND,0,0,,418,212276,2026-12-03,1.5 - 2.5,2926,55
 2026-12-09,,,descarte,piña indstria,PIND,0,0,,447,212377,2026-12-04,1.5 - 2.5,2926,34
 2026-12-09,,,descarte,piña indstria,PIND,0,0,,82,212281,2026-12-03,1.5 - 2.5,2926,55
+2026-12-09,,,descarte,piña indstria,PIND,0,0,,464,212336,2026-12-04,1.5 - 2.5,2926,55
