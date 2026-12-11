@@ -4660,3 +4660,7 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,50,diciembre,2026-12-10,3026,54,canastas,6.0,,6.0,6.0,Golpe Despacho,PEGUA
 2026,50,diciembre,2026-12-10,2926,34,canastas,99.0,,99.0,99.0,Daño por reposo,PEBAB
 2026,50,diciembre,2026-12-10,3026,78,canastas,60.0,,60.0,60.0,Daño por reposo,PIND
+2026,50,diciembre,2026-12-11,2926,34,canastas,400.0,,400.0,400.0,Daño por reposo,PEBAB
+2026,50,diciembre,2026-12-11,2926,55,canastas,505.0,,505.0,505.0,Daño por reposo,PEGUA
+2026,50,diciembre,2026-12-11,2926,34,canastas,532.0,,532.0,532.0,Daño por reposo,PE2
+2026,50,diciembre,2026-12-11,,,canastas,15.0,,15.0,15.0,Muestreo,AD1
