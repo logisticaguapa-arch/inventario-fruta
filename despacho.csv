@@ -30292,17 +30292,24 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,48121,R-20159,KARINA BORJA,piña special 3ra,PE3,521,0,900,0,213030,2026-12-11,0.0 - 1.0,3026,54
 2026-12-11,48121,R-20159,KARINA BORJA,piña special 3ra,PE3,67,345,900,0,212932,2026-12-09,0.0 - 1.0,3026,78
 2026-12-11,48121,R-20159,KARINA BORJA,piña special 3ra,PE3,182,369,900,0,213165,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,venta empleados,piña special 1ra,PE1,289,0,,0,213207,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,494,0,,0,213094,2026-12-11,1.5 - 2.5,3026,78
-2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,529,0,,0,212994,2026-12-11,1.5 - 2.5,3126,78
-2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,482,32,,0,213134,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,372,0,,0,213199,2026-12-11,3.0 - 4.0,3226,77
-2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,548,0,,0,213003,2026-12-11,3.0 - 4.0,3826,35
-2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,570,0,,0,212990,2026-12-11,3.0 - 4.0,3126,78
-2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,216,0,,0,213206,2026-12-11,3.0 - 4.0,3226,32
-2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,536,0,,0,213176,2026-12-11,3.0 - 4.0,3226,32
-2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,543,0,,0,213000,2026-12-11,3.0 - 4.0,3126,78
-2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,227,0,,0,213022,2026-12-11,3.0 - 4.0,3326,78
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,piña indstria,PIND,494,0,1200,0,213094,2026-12-11,1.5 - 2.5,3026,78
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,529,0,1200,0,212994,2026-12-11,1.5 - 2.5,3126,78
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,piña indstria,PIND,482,32,1200,0,213134,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,372,0,1000,0,213199,2026-12-11,3.0 - 4.0,3226,77
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,548,0,1000,0,213003,2026-12-11,3.0 - 4.0,3826,35
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,570,0,1000,0,212990,2026-12-11,3.0 - 4.0,3126,78
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,216,0,1000,0,213206,2026-12-11,3.0 - 4.0,3226,32
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,536,0,1000,0,213176,2026-12-11,3.0 - 4.0,3226,32
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,543,0,1000,0,213000,2026-12-11,3.0 - 4.0,3126,78
+2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,187,491,1000,40,213022,2026-12-11,3.0 - 4.0,3326,78
+2026-12-11,48122,R-20160,venta empleados,piña special 1ra,PE1,194,0,2200,0,213207,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48124,R-20162,venta empleados,piña special 1ra,PE1,30,0,2200,0,213209,2026-12-11,1.5 - 2.5,,
+2026-12-11,48125,R-20163,venta empleados,piña special 1ra,PE1,20,0,2200,0,213210,2026-12-11,1.5 - 2.5,,
+2026-12-11,48126,R-20164,venta empleados,piña special 1ra,PE1,20,0,2200,0,213211,2026-12-11,1.5 - 2.5,,
+2026-12-11,48127,R-20165,venta empleados,piña special 1ra,PE1,10,0,2200,0,213212,2026-12-11,1.5 - 2.5,,
+2026-12-11,48128,R-20166,venta empleados,piña special 1ra,PE1,15,0,2200,0,213213,2026-12-11,1.5 - 2.5,,
+2026-12-11,48129,R-20167,venta empleados,piña special 1ra,PE1,10,0,2200,0,213214,2026-12-11,1.5 - 2.5,,
+2026-12-11,48130,R-20168,venta empleados,piña special 1ra,PE1,10,0,2200,0,213215,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,449,212982,2026-12-09,3.0 - 4.0,4026,82
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,337,212970,2026-12-09,3.0 - 4.0,4026,82
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,530,212957,2026-12-09,3.0 - 4.0,4026,82
