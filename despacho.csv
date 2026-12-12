@@ -30374,6 +30374,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-12,,,jeronimo martins,piña special 2da,PE2,409,147,,0,213095,2026-12-11,1.5,3026,54
 2026-12-12,,,jeronimo martins,piña special 1ra,PE1,415,86,,0,213064,2026-12-11,1.5,3026,78
 2026-12-12,,,reposicion jeronimo,piña special 1ra,PE1,326,0,,0,213070,2026-12-11,1.5,3026,78
+2026-12-12,,,reposicion jeronimo,piña special 2da,PE2,55,58,,0,213128,2026-12-11,1.5,3026,54
 2026-12-12,,,cartagena,piña special 1ra,PE1,598,0,,15,213152,2026-12-11,0.0 - 1.0,3026,54
 2026-12-12,,,cartagena,piña special 1ra,PE1,573,0,,0,213127,2026-12-11,0.0 - 1.0,3026,54
 2026-12-12,,,cartagena,piña special 1ra,PE1,545,0,,0,213031,2026-12-11,0.0 - 1.0,3026,54
@@ -30391,8 +30392,58 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-12,,,jeronimo martins,piña special 1ra,PE1,410,0,,0,213119,2026-12-11,1.5,3026,54
 2026-12-12,,,jeronimo martins,piña special 1ra,PE1,407,0,,0,213087,2026-12-11,1.5,3026,78
 2026-12-12,,,jeronimo martins,piña special 2da,PE2,415,363,,0,213105,2026-12-11,1.5,3026,54
-2026-12-12,,,jeronimo martins,piña special 2da,PE2,55,58,,0,213128,2026-12-11,1.5,3026,54
 2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,559,0,,0,213148,2026-12-11,1.5 - 2.5,3026,78
 2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,572,0,,0,213080,2026-12-11,1.5 - 2.5,3026,78
 2026-12-12,,,Alimentos S.A.S,Piña AD1,AD1,404,0,,0,213201,2026-12-11,1.5 - 2.5,3226,32
 2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,481,0,,0,213158,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña indstria,PIND,470,0,,0,213037,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,AD-piña indstria,AD-PIND,434,0,,0,213180,2026-12-11,1.5 - 2.5,3826,35
+2026-12-12,,,Alimentos S.A.S,AD-piña indstria,AD-PIND,586,0,,0,213005,2026-12-11,1.5 - 2.5,3826,35
+2026-12-12,,,Alimentos S.A.S,piña indstria,PIND,429,0,,0,213172,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña indstria,PIND,464,0,,0,213145,2026-12-11,1.5 - 2.5,3026,78
+2026-12-12,,,Alimentos S.A.S,AD-piña indstria,AD-PIND,272,0,,0,213203,2026-12-11,1.5 - 2.5,3226,32
+2026-12-12,,,Alimentos S.A.S,piña indstria,PIND,215,0,,0,213166,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special guapita,PEGUA,502,0,,0,213149,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special guapita,PEGUA,406,0,,0,213170,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special guapita,PEGUA,238,0,,0,213174,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,Piña ADGUA,ADGUA,77,0,,0,213197,2026-12-11,1.5 - 2.5,3226,77
+2026-12-12,,,Alimentos S.A.S,piña special guapita,PEGUA,295,0,,0,213169,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special baby,PEBAB,431,0,,0,213138,2026-12-11,1.5 - 2.5,3026,78
+2026-12-12,,,Alimentos S.A.S,piña special baby,PEBAB,416,0,,0,213050,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special baby,PEBAB,161,0,,0,213186,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,99,0,,0,213049,2026-12-11,1,3026,54
+2026-12-12,,,Alimentos S.A.S,Piña AD1,AD1,124,0,,0,212988,2026-12-11,0,3126,78
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,509,0,,0,213102,2026-12-11,0.0 - 1.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,501,0,,0,213035,2026-12-11,0.0 - 1.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,526,0,,0,213113,2026-12-11,0.0 - 1.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,496,0,,0,213096,2026-12-11,0.0 - 1.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,514,0,,0,213147,2026-12-11,0.0 - 1.0,3026,78
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,506,0,,0,213155,2026-12-11,0.0 - 1.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,475,0,,0,213109,2026-12-11,0.0 - 1.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,491,347,,0,213154,2026-12-11,0.0 - 1.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,574,0,,0,213153,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,586,0,,0,213130,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,572,0,,0,213117,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,561,0,,0,213028,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,409,0,,0,213161,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,214,0,,0,213012,2026-12-11,1.5 - 2.5,3126,78
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,149,0,,0,213001,2026-12-11,1.5 - 2.5,3826,35
+2026-12-12,,,Alimentos S.A.S,Piña AD1,AD1,35,0,,0,213017,2026-12-11,1.5 - 2.5,3226,77
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,177,0,,8,213091,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,AL-PE2,AL-PE2,86,0,,150,212512,2026-12-06,0.0 - 1.0,2926,34
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,554,0,,0,213098,2026-12-11,3.0 - 4.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,543,0,,0,213124,2026-12-11,3.0 - 4.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,312,0,,8,213159,2026-12-11,3.0 - 4.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 1ra,PE1,333,0,,0,213187,2026-12-11,3.0 - 4.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 2da,PE2,157,0,,0,213200,2026-12-11,3.0 - 4.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 2da,PE2,134,0,,0,213190,2026-12-11,3.0 - 4.0,3026,54
+2026-12-12,,,Alimentos S.A.S,piña special 2da,PE2,512,0,,0,213142,2026-12-11,1.5 - 2.5,3026,78
+2026-12-12,,,Alimentos S.A.S,piña special 2da,PE2,384,0,,0,213168,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,Piña AD2,AD2,101,0,,0,213193,2026-12-11,1.5 - 2.5,3226,77
+2026-12-12,,,Alimentos S.A.S,Piña AD2,AD2,83,0,,0,213013,2026-12-11,1.5 - 2.5,3126,78
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,145,0,,0,213173,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,Piña AD3,AD3,45,0,,0,213015,2026-12-11,1.5 - 2.5,3226,77
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,499,0,,0,213092,2026-12-11,1.5 - 2.5,3026,54
+2026-12-12,,,Alimentos S.A.S,Piña AD3,AD3,18,0,,0,213192,2026-12-11,1.5 - 2.5,3226,77
+2026-12-12,,,Alimentos S.A.S,piña special 3ra,PE3,255,0,,0,213178,2026-12-11,0.0 - 1.0,3026,54
+2026-12-12,,,Alimentos S.A.S,Piña AD3,AD3,165,397,,0,213006,2026-12-11,0.0 - 1.0,3826,35
