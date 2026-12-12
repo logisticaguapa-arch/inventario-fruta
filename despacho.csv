@@ -30217,10 +30217,10 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,,,ramiro parada,piña indstria,PIND,464,0,,0,213120,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,ramiro parada,AD-piña indstria,AD-PIND,468,0,,0,213019,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,ramiro parada,piña indstria,PIND,200,0,,0,213123,2026-12-11,1.5 - 2.5,,
-2026-12-11,,,ramiro parada,piña special 3ra,PE3,185,134,,0,212839,2026-12-09,0.0 - 1.0,,
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,31,0,,8,212859,2026-12-09,1.5 - 2.5,,
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,24,0,,0,212931,2026-12-09,1.5 - 2.5,,
-2026-12-11,,,Afrucol S.A.S.,Piña ADGUA,ADGUA,94,0,,0,212964,2026-12-09,1.5 - 2.5,,
+2026-12-11,,,ramiro parada,piña special 3ra,PE3,185,134,,0,212839,2026-12-09,0.0 - 1.0,3026,54
+2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,31,0,,8,212859,2026-12-09,1.5 - 2.5,3026,54
+2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,24,0,,0,212931,2026-12-09,1.5 - 2.5,3026,78
+2026-12-11,,,Afrucol S.A.S.,Piña ADGUA,ADGUA,94,0,,0,212964,2026-12-09,1.5 - 2.5,4026,82
 2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,518,0,,0,213090,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,504,0,,0,213072,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,492,0,,0,213045,2026-12-11,1.5 - 2.5,,
@@ -30231,20 +30231,20 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,,,Afrucol S.A.S.,Piña ADGUA,ADGUA,80,0,,0,213024,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,Afrucol S.A.S.,Piña ADGUA,ADGUA,123,0,,0,213021,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,36,0,,0,213126,2026-12-11,1.5 - 2.5,,
-2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,1470,212461,2026-12-04,1.5 - 2.5,,
-2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,553,212457,2026-12-04,1.5 - 2.5,,
-2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,107,212441,2026-12-04,1.5 - 2.5,,
-2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,124,212446,2026-12-04,1.5 - 2.5,,
-2026-12-11,,,descarte,piña indstria,PIND,0,0,,95,212443,2026-12-04,1.5 - 2.5,,
-2026-12-11,,,descarte,piña indstria,PIND,0,0,,453,212602,2026-12-06,1.5 - 2.5,,
-2026-12-11,,,descarte,piña indstria,PIND,0,0,,415,212588,2026-12-06,1.5 - 2.5,,
-2026-12-11,,,descarte,AL-PE3,AL-PE3,0,0,,319,212511,2026-12-06,1.5 - 2.5,,
-2026-12-11,,,descarte,piña indstria,PIND,0,0,,97,212584,2026-12-06,1.5 - 2.5,,
-2026-12-11,,,descarte,piña indstria,PIND,0,0,,509,212546,2026-12-06,1.5 - 2.5,,
-2026-12-11,,,descarte,piña indstria,PIND,0,0,,500,212475,2026-12-06,1.5 - 2.5,,
-2026-12-11,,,descarte,AD-piña indstria,AD-PIND,0,0,,230,212614,2026-12-06,1.5 - 2.5,,
-2026-12-11,,,descarte,AD-piña indstria,AD-PIND,0,0,,494,212606,2026-12-06,1.5 - 2.5,,
-2026-12-11,,,descarte,piña jugos,PJUG,0,0,,383,212798,2026-12-07,3.0 - 4.0,,
+2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,1470,212461,2026-12-04,1.5 - 2.5,2926,34
+2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,553,212457,2026-12-04,1.5 - 2.5,2926,55
+2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,107,212441,2026-12-04,1.5 - 2.5,2926,55
+2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,124,212446,2026-12-04,1.5 - 2.5,2926,55
+2026-12-11,,,descarte,piña indstria,PIND,0,0,,95,212443,2026-12-04,1.5 - 2.5,2926,55
+2026-12-11,,,descarte,piña indstria,PIND,0,0,,453,212602,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,,,descarte,piña indstria,PIND,0,0,,415,212588,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,,,descarte,AL-PE3,AL-PE3,0,0,,319,212511,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,,,descarte,piña indstria,PIND,0,0,,97,212584,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,,,descarte,piña indstria,PIND,0,0,,509,212546,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,,,descarte,piña indstria,PIND,0,0,,500,212475,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,,,descarte,AD-piña indstria,AD-PIND,0,0,,230,212614,2026-12-06,1.5 - 2.5,3126,32
+2026-12-11,,,descarte,AD-piña indstria,AD-PIND,0,0,,494,212606,2026-12-06,1.5 - 2.5,3126,77
+2026-12-11,,,descarte,piña jugos,PJUG,0,0,,383,212798,2026-12-07,3.0 - 4.0,3026,78
 2026-12-11,,,local medellin,piña special 2da,PE2,511,0,,0,213103,2026-12-11,0.0 - 1.0,,
 2026-12-11,,,local medellin,piña special 2da,PE2,489,0,,0,213112,2026-12-11,0.0 - 1.0,,
 2026-12-11,,,local medellin,piña special 1ra,PE1,579,421,,0,213057,2026-12-11,0.0 - 1.0,,
@@ -30255,7 +30255,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,,,local medellin,piña special 1ra,PE1,561,389,,0,213053,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,local medellin,piña special 2da,PE2,518,0,,0,213115,2026-12-11,1.5 - 2.5,,
 2026-12-11,,,local medellin,piña special 2da,PE2,155,0,,0,213144,2026-12-11,1.5 - 2.5,,
-2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,532,0,,0,212856,2026-12-09,0.0 - 1.0,,
-2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,214,0,,12,212817,2026-12-09,1,,
-2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,Piña AD1,AD1,618,0,,0,212939,2026-12-09,0.0 - 1.0,,
-2026-12-11,,,hugo miguel jimenez,piña special baby,PEBAB,429,0,,0,212846,2026-12-09,0.0 - 1.0,,
+2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,532,0,,0,212856,2026-12-09,0.0 - 1.0,3026,54
+2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,214,0,,12,212817,2026-12-09,1,3026,78
+2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,Piña AD1,AD1,618,0,,0,212939,2026-12-09,0.0 - 1.0,3726,78
+2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,Piña AD1,AD1,166,0,,0,212962,2026-12-09,0.0 - 1.0,4026,82
+2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,58,0,,0,212800,2026-12-09,0.0 - 1.0,3026,78
+2026-12-11,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,57,0,,0,212871,2026-12-09,0.0 - 1.0,3026,54
+2026-12-11,,,hugo miguel jimenez,piña special baby,PEBAB,429,0,,0,212846,2026-12-09,0.0 - 1.0,3026,54
+2026-12-11,,,hugo miguel jimenez,piña special baby,PEBAB,432,0,,0,212874,2026-12-09,1.5 - 2.5,3026,54
+2026-12-11,,,hugo miguel jimenez,piña special baby,PEBAB,12,0,,0,212934,2026-12-09,1.5 - 2.5,3026,78
+2026-12-11,,,hugo miguel jimenez,piña special baby,PEBAB,127,0,,0,213162,2026-12-11,1.5 - 2.5,,
