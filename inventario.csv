@@ -20,7 +20,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 212990,canastas,2026-12-11,AD-PJUG,,3.0 - 4.0,573
 212991,canastas,2026-12-11,AD1,Piña AD1,0.0 - 1.0,582
 212993,canastas,2026-12-11,AD1,Piña AD1,0.0 - 1.0,578
-212994,canastas,2026-12-11,AD-PIND,AD-piña indstria,1.5 - 2.5,533
 213000,canastas,2026-12-11,AD-PJUG,,3.0 - 4.0,549
 213001,canastas,2026-12-11,PE1,piña special 1ra,1.5 - 2.5,153
 213003,canastas,2026-12-11,AD-PJUG,,3.0 - 4.0,550
@@ -73,7 +72,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213089,canastas,2026-12-11,PE2,piña special 2da,0.0 - 1.0,506
 213091,canastas,2026-12-11,PE1,piña special 1ra,1.5 - 2.5,197
 213092,canastas,2026-12-11,PE3,piña special 3ra,1.5 - 2.5,506
-213094,canastas,2026-12-11,PIND,piña indstria,1.5 - 2.5,496
 213095,canastas,2026-12-11,PE2,piña special 2da,1.5,409
 213096,canastas,2026-12-11,PE3,piña special 3ra,0.0 - 1.0,504
 213097,canastas,2026-12-11,PE2,piña special 2da,1.5,417

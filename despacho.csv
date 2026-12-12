@@ -30165,14 +30165,14 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,,R-20147,reposicion éxito barranquilla,Piña AD1,AD1,45,0,,0,213004,2026-12-11,1,3826,35
 2026-12-11,48105,R-20146,Almacenes Éxito S.A. - Barranquilla,Piña AD1,AD1,548,547,3300,0,212998,2026-12-11,1,3126,78
 2026-12-11,48105,R-20146,Almacenes Éxito S.A. - Barranquilla,Piña AD1,AD1,560,10,3400,0,212997,2026-12-11,0,3126,78
-2026-12-11,,,cartagena,Piña AD1,AD1,547,0,,15,212996,2026-12-11,0.0 - 1.0,3126,78
-2026-12-11,,,cartagena,Piña AD1,AD1,568,0,,0,212995,2026-12-11,0.0 - 1.0,3126,78
-2026-12-11,,,cartagena,Piña AD1,AD1,588,297,,0,213002,2026-12-11,0.0 - 1.0,3826,35
-2026-12-11,,,cartagena,piña special 1ra,PE1,549,451,,0,213014,2026-12-11,1.5 - 2.5,3226,77
-2026-12-11,,,cartagena,Piña AD2,AD2,535,0,,0,212999,2026-12-11,0.0 - 1.0,3126,78
-2026-12-11,,,cartagena,Piña AD2,AD2,444,0,,0,213020,2026-12-11,0.0 - 1.0,3226,77
-2026-12-11,,,cartagena,Piña AD2,AD2,524,0,,0,212992,2026-12-11,0.0 - 1.0,3126,78
-2026-12-11,,,cartagena,piña special 2da,PE2,497,0,,0,213027,2026-12-11,0.0 - 1.0,3026,54
+2026-12-11,,R-20145,cartagena,Piña AD1,AD1,547,0,,15,212996,2026-12-11,0.0 - 1.0,3126,78
+2026-12-11,,R-20145,cartagena,Piña AD1,AD1,568,0,,0,212995,2026-12-11,0.0 - 1.0,3126,78
+2026-12-11,,R-20145,cartagena,Piña AD1,AD1,588,297,,0,213002,2026-12-11,0.0 - 1.0,3826,35
+2026-12-11,,R-20145,cartagena,piña special 1ra,PE1,549,451,,0,213014,2026-12-11,1.5 - 2.5,3226,77
+2026-12-11,,R-20145,cartagena,Piña AD2,AD2,535,0,,0,212999,2026-12-11,0.0 - 1.0,3126,78
+2026-12-11,,R-20145,cartagena,Piña AD2,AD2,444,0,,0,213020,2026-12-11,0.0 - 1.0,3226,77
+2026-12-11,,R-20145,cartagena,Piña AD2,AD2,524,0,,0,212992,2026-12-11,0.0 - 1.0,3126,78
+2026-12-11,,R-20145,cartagena,piña special 2da,PE2,497,0,,0,213027,2026-12-11,0.0 - 1.0,3026,54
 2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,622,0,,0,212951,2026-12-09,1.5 - 2.5,3126,78
 2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,433,0,,0,212971,2026-12-09,1.5 - 2.5,4026,82
 2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,618,0,,0,212920,2026-12-09,1.5 - 2.5,3026,78
@@ -30292,3 +30292,5 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,,,KARINA BORJA,piña special 3ra,PE3,67,345,,0,212932,2026-12-09,0.0 - 1.0,3026,78
 2026-12-11,,,KARINA BORJA,piña special 3ra,PE3,182,369,,0,213165,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,,,venta empleados,piña special 1ra,PE1,289,0,,0,213207,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,494,0,,0,213094,2026-12-11,1.5 - 2.5,3026,78
+2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,529,0,,0,212994,2026-12-11,1.5 - 2.5,3126,78
