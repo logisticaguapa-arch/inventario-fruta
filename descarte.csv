@@ -4704,10 +4704,10 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,50,diciembre,2026-12-11,3026,54,canastas,511.0,,511.0,511.0,Daño por reposo,PE2
 2026,50,diciembre,2026-12-11,2926,34,canastas,532.0,,532.0,532.0,Daño por reposo,PE2
 2026,50,diciembre,2026-12-11,2926,55,canastas,29.0,,29.0,29.0,Daño por reposo,PE2
-2026,50,diciembre,2026-12-11,,,canastas,15.0,,15.0,15.0,Muestreo,AD1
+2026,50,diciembre,2026-12-11,3126,78,canastas,15.0,,15.0,15.0,Muestreo,AD1
 2026,50,diciembre,2026-12-11,3026,78,canastas,47.0,,47.0,47.0,Daño por reposo,PJUG
 2026,50,diciembre,2026-12-11,3126,78,canastas,326.0,,326.0,326.0,Daño por reposo,AD-PJUG
-2026,50,diciembre,2026-12-11,,,canastas,16.0,,16.0,16.0,Muestreo,PE1
+2026,50,diciembre,2026-12-11,3026,78,canastas,16.0,,16.0,16.0,Muestreo,PE1
 2026,50,diciembre,2026-12-11,2926,34,canastas,58.0,,58.0,58.0,Daño por reposo,PIND
 2026,50,diciembre,2026-12-11,3026,54,canastas,8.0,,8.0,8.0,Muestreo,PEGUA
 2026,50,diciembre,2026-12-11,2926,34,48,1470.0,,1470.0,1470.0,Daño por reposo,PEGUA
@@ -4724,5 +4724,5 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,50,diciembre,2026-12-11,3126,32,canastas,230.0,,230.0,230.0,Daño por reposo,AD-PIND
 2026,50,diciembre,2026-12-11,3126,77,canastas,494.0,,494.0,494.0,Daño por reposo,AD-PIND
 2026,50,diciembre,2026-12-11,3026,78,canastas,383.0,,383.0,383.0,Daño por reposo,PJUG
-2026,50,diciembre,2026-12-11,,,canastas,12.0,,12.0,12.0,Muestreo,PE1
+2026,50,diciembre,2026-12-11,3026,54,canastas,12.0,,12.0,12.0,Muestreo,PE1
 2026,50,diciembre,2026-12-11,3026,78,canastas,12.0,,12.0,12.0,Muestreo,PE1
