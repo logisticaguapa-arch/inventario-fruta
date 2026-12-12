@@ -30219,19 +30219,19 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,48115,R-20152,ramiro parada,AD-piña indstria,AD-PIND,468,0,1200,0,213019,2026-12-11,1.5 - 2.5,3226,77
 2026-12-11,48115,R-20152,ramiro parada,piña indstria,PIND,200,0,1200,0,213123,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48115,R-20152,ramiro parada,piña special 3ra,PE3,185,134,700,0,212839,2026-12-09,0.0 - 1.0,3026,54
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,31,0,,8,212859,2026-12-09,1.5 - 2.5,3026,54
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,24,0,,0,212931,2026-12-09,1.5 - 2.5,3026,78
-2026-12-11,,,Afrucol S.A.S.,Piña ADGUA,ADGUA,94,0,,0,212964,2026-12-09,1.5 - 2.5,4026,82
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,518,0,,0,213090,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,504,0,,0,213072,2026-12-11,1.5 - 2.5,3026,78
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,492,0,,0,213045,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,484,0,,0,213108,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,513,0,,0,213101,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,512,0,,0,213114,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,504,0,,0,213060,2026-12-11,1.5 - 2.5,3026,78
-2026-12-11,,,Afrucol S.A.S.,Piña ADGUA,ADGUA,80,0,,0,213024,2026-12-11,1.5 - 2.5,3126,78
-2026-12-11,,,Afrucol S.A.S.,Piña ADGUA,ADGUA,123,0,,0,213021,2026-12-11,1.5 - 2.5,3326,78
-2026-12-11,,,Afrucol S.A.S.,piña special guapita,PEGUA,36,0,,0,213126,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,31,0,700,8,212859,2026-12-09,1.5 - 2.5,3026,54
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,24,0,700,0,212931,2026-12-09,1.5 - 2.5,3026,78
+2026-12-11,48116,R-20153,Afrucol S.A.S.,Piña ADGUA,ADGUA,94,0,700,0,212964,2026-12-09,1.5 - 2.5,4026,82
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,518,0,700,0,213090,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,504,0,700,0,213072,2026-12-11,1.5 - 2.5,3026,78
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,492,0,700,0,213045,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,484,0,700,0,213108,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,513,0,700,0,213101,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,512,0,700,0,213114,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,504,0,700,0,213060,2026-12-11,1.5 - 2.5,3026,78
+2026-12-11,48116,R-20153,Afrucol S.A.S.,Piña ADGUA,ADGUA,80,0,700,0,213024,2026-12-11,1.5 - 2.5,3126,78
+2026-12-11,48116,R-20153,Afrucol S.A.S.,Piña ADGUA,ADGUA,123,0,700,0,213021,2026-12-11,1.5 - 2.5,3326,78
+2026-12-11,48116,R-20153,Afrucol S.A.S.,piña special guapita,PEGUA,36,0,700,0,213126,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,1470,212461,2026-12-04,1.5 - 2.5,2926,34
 2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,553,212457,2026-12-04,1.5 - 2.5,2926,55
 2026-12-11,,,descarte,piña special guapita,PEGUA,0,0,,107,212441,2026-12-04,1.5 - 2.5,2926,55
@@ -30299,6 +30299,8 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,372,0,,0,213199,2026-12-11,3.0 - 4.0,3226,77
 2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,548,0,,0,213003,2026-12-11,3.0 - 4.0,3826,35
 2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,570,0,,0,212990,2026-12-11,3.0 - 4.0,3126,78
+2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,216,0,,0,213206,2026-12-11,3.0 - 4.0,3226,32
+2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,536,0,,0,213176,2026-12-11,3.0 - 4.0,3226,32
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,449,212982,2026-12-09,3.0 - 4.0,4026,82
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,337,212970,2026-12-09,3.0 - 4.0,4026,82
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,530,212957,2026-12-09,3.0 - 4.0,4026,82
