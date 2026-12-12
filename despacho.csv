@@ -30165,25 +30165,25 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,,R-20147,reposicion éxito barranquilla,Piña AD1,AD1,45,0,,0,213004,2026-12-11,1,3826,35
 2026-12-11,48105,R-20146,Almacenes Éxito S.A. - Barranquilla,Piña AD1,AD1,548,547,3300,0,212998,2026-12-11,1,3126,78
 2026-12-11,48105,R-20146,Almacenes Éxito S.A. - Barranquilla,Piña AD1,AD1,560,10,3400,0,212997,2026-12-11,0,3126,78
-2026-12-11,,R-20145,cartagena,Piña AD1,AD1,547,0,,15,212996,2026-12-11,0.0 - 1.0,3126,78
-2026-12-11,,R-20145,cartagena,Piña AD1,AD1,568,0,,0,212995,2026-12-11,0.0 - 1.0,3126,78
-2026-12-11,,R-20145,cartagena,Piña AD1,AD1,588,297,,0,213002,2026-12-11,0.0 - 1.0,3826,35
-2026-12-11,,R-20145,cartagena,piña special 1ra,PE1,549,451,,0,213014,2026-12-11,1.5 - 2.5,3226,77
-2026-12-11,,R-20145,cartagena,Piña AD2,AD2,535,0,,0,212999,2026-12-11,0.0 - 1.0,3126,78
-2026-12-11,,R-20145,cartagena,Piña AD2,AD2,444,0,,0,213020,2026-12-11,0.0 - 1.0,3226,77
-2026-12-11,,R-20145,cartagena,Piña AD2,AD2,524,0,,0,212992,2026-12-11,0.0 - 1.0,3126,78
-2026-12-11,,R-20145,cartagena,piña special 2da,PE2,497,0,,0,213027,2026-12-11,0.0 - 1.0,3026,54
-2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,622,0,,0,212951,2026-12-09,1.5 - 2.5,3126,78
-2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,433,0,,0,212971,2026-12-09,1.5 - 2.5,4026,82
-2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,618,0,,0,212920,2026-12-09,1.5 - 2.5,3026,78
-2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,466,0,,0,212827,2026-12-09,1.5 - 2.5,3026,54
-2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,572,0,,0,212955,2026-12-09,1.5 - 2.5,4126,82
-2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,507,0,,0,212950,2026-12-09,1.5 - 2.5,3326,78
-2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,460,0,,0,212872,2026-12-09,1.5 - 2.5,3026,54
-2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,446,0,,0,212929,2026-12-09,1.5 - 2.5,3026,78
-2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,468,0,,0,212903,2026-12-09,1.5 - 2.5,3026,78
-2026-12-11,,,Aldinsen Gonzalez,piña jugos,PJUG,263,0,,47,212977,2026-12-09,3.0 - 4.0,3026,78
-2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,265,72,,326,212942,2026-12-09,3.0 - 4.0,3126,78
+2026-12-11,,R-20145,cartagena,Piña AD1,AD1,547,0,3200,15,212996,2026-12-11,0.0 - 1.0,3126,78
+2026-12-11,,R-20145,cartagena,Piña AD1,AD1,568,0,3200,0,212995,2026-12-11,0.0 - 1.0,3126,78
+2026-12-11,,R-20145,cartagena,Piña AD1,AD1,588,297,3200,0,213002,2026-12-11,0.0 - 1.0,3826,35
+2026-12-11,,R-20145,cartagena,piña special 1ra,PE1,549,451,3200,0,213014,2026-12-11,1.5 - 2.5,3226,77
+2026-12-11,,R-20145,cartagena,Piña AD2,AD2,535,0,3000,0,212999,2026-12-11,0.0 - 1.0,3126,78
+2026-12-11,,R-20145,cartagena,Piña AD2,AD2,444,0,3000,0,213020,2026-12-11,0.0 - 1.0,3226,77
+2026-12-11,,R-20145,cartagena,Piña AD2,AD2,524,0,3000,0,212992,2026-12-11,0.0 - 1.0,3126,78
+2026-12-11,,R-20145,cartagena,piña special 2da,PE2,497,0,3000,0,213027,2026-12-11,0.0 - 1.0,3026,54
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,622,0,1200,0,212951,2026-12-09,1.5 - 2.5,3126,78
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,433,0,1200,0,212971,2026-12-09,1.5 - 2.5,4026,82
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,piña indstria,PIND,618,0,1200,0,212920,2026-12-09,1.5 - 2.5,3026,78
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,piña indstria,PIND,466,0,1200,0,212827,2026-12-09,1.5 - 2.5,3026,54
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,572,0,1200,0,212955,2026-12-09,1.5 - 2.5,4126,82
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,507,0,1200,0,212950,2026-12-09,1.5 - 2.5,3326,78
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,piña indstria,PIND,460,0,1200,0,212872,2026-12-09,1.5 - 2.5,3026,54
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,piña indstria,PIND,446,0,1200,0,212929,2026-12-09,1.5 - 2.5,3026,78
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,piña indstria,PIND,468,0,1200,0,212903,2026-12-09,1.5 - 2.5,3026,78
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,piña jugos,PJUG,263,0,1000,47,212977,2026-12-09,3.0 - 4.0,3026,78
+2026-12-11,48113,R-20148,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,265,72,1000,326,212942,2026-12-09,3.0 - 4.0,3126,78
 2026-12-11,48112,R-20150,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,609,0,3000,0,213066,2026-12-11,1,3026,78
 2026-12-11,48112,R-20150,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,546,0,3000,0,213042,2026-12-11,1,3026,54
 2026-12-11,48112,R-20150,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,580,0,3000,0,213069,2026-12-11,1,3026,78
@@ -30197,19 +30197,20 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,48112,R-20150,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,371,363,3000,0,213008,2026-12-11,1,3126,78
 2026-12-11,48112,R-20150,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,748,0,3100,0,213039,2026-12-11,0,3026,54
 2026-12-11,48112,R-20150,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,387,365,3100,0,213010,2026-12-11,0,3126,78
-2026-12-11,,,camilo quiñones,piña indstria,PIND,498,0,,0,212559,2026-12-06,1.5 - 2.5,2926,34
-2026-12-11,,,camilo quiñones,piña indstria,PIND,506,0,,0,212527,2026-12-06,1.5 - 2.5,2926,55
-2026-12-11,,,camilo quiñones,piña indstria,PIND,440,0,,0,212499,2026-12-06,1.5 - 2.5,2926,34
-2026-12-11,,,camilo quiñones,piña indstria,PIND,365,0,,58,212522,2026-12-06,1.5 - 2.5,2926,34
-2026-12-11,,,camilo quiñones,piña indstria,PIND,499,0,,0,212816,2026-12-09,1.5 - 2.5,3026,78
-2026-12-11,,,camilo quiñones,piña indstria,PIND,492,0,,0,212862,2026-12-09,1.5 - 2.5,3026,54
-2026-12-11,,,camilo quiñones,piña indstria,PIND,447,0,,0,212838,2026-12-09,1.5 - 2.5,3026,54
-2026-12-11,,,camilo quiñones,piña indstria,PIND,456,0,,0,212855,2026-12-09,1.5 - 2.5,3026,54
-2026-12-11,,,camilo quiñones,AD-piña indstria,AD-PIND,534,0,,0,212973,2026-12-09,1.5 - 2.5,3126,78
-2026-12-11,,,camilo quiñones,AD-piña indstria,AD-PIND,401,0,,0,212965,2026-12-09,1.5 - 2.5,4026,82
-2026-12-11,,,camilo quiñones,piña indstria,PIND,499,0,,0,213036,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,camilo quiñones,piña indstria,PIND,447,0,,0,213047,2026-12-11,1.5 - 2.5,3026,54
-2026-12-11,,,camilo quiñones,piña indstria,PIND,67,0,,0,213116,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,,R-20149,reposicion éxito medellin,,PE1,0,100,,0,,,1,,
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,498,0,1200,0,212559,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,506,0,1200,0,212527,2026-12-06,1.5 - 2.5,2926,55
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,440,0,1200,0,212499,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,365,0,1200,58,212522,2026-12-06,1.5 - 2.5,2926,34
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,499,0,1200,0,212816,2026-12-09,1.5 - 2.5,3026,78
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,492,0,1200,0,212862,2026-12-09,1.5 - 2.5,3026,54
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,447,0,1200,0,212838,2026-12-09,1.5 - 2.5,3026,54
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,456,0,1200,0,212855,2026-12-09,1.5 - 2.5,3026,54
+2026-12-11,48114,R-20151,camilo quiñones,AD-piña indstria,AD-PIND,534,0,1200,0,212973,2026-12-09,1.5 - 2.5,3126,78
+2026-12-11,48114,R-20151,camilo quiñones,AD-piña indstria,AD-PIND,401,0,1200,0,212965,2026-12-09,1.5 - 2.5,4026,82
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,499,0,1200,0,213036,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,447,0,1200,0,213047,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48114,R-20151,camilo quiñones,piña indstria,PIND,67,0,1200,0,213116,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,,,ramiro parada,piña indstria,PIND,460,0,,0,213106,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,,,ramiro parada,piña indstria,PIND,507,0,,0,213083,2026-12-11,1.5 - 2.5,3026,78
 2026-12-11,,,ramiro parada,piña indstria,PIND,493,0,,0,213059,2026-12-11,1.5 - 2.5,3026,78
@@ -30295,7 +30296,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,494,0,,0,213094,2026-12-11,1.5 - 2.5,3026,78
 2026-12-11,,,Aldinsen Gonzalez,AD-piña indstria,AD-PIND,529,0,,0,212994,2026-12-11,1.5 - 2.5,3126,78
 2026-12-11,,,Aldinsen Gonzalez,piña indstria,PIND,482,32,,0,213134,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,372,0,,0,213199,2026-12-11,3.0 - 4.0,3226,77
+2026-12-11,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,548,0,,0,213003,2026-12-11,3.0 - 4.0,3826,35
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,449,212982,2026-12-09,3.0 - 4.0,4026,82
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,337,212970,2026-12-09,3.0 - 4.0,4026,82
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,530,212957,2026-12-09,3.0 - 4.0,4026,82
 2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,530,212966,2026-12-09,3.0 - 4.0,4626,82
+2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,564,212956,2026-12-09,3.0 - 4.0,4126,82
+2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,497,212954,2026-12-09,3.0 - 4.0,3526,78
+2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,566,212952,2026-12-09,3.0 - 4.0,3126,78
+2026-12-11,,,descarte,AD-piña jugos,AD-PJUG,0,0,,535,212944,2026-12-09,3.0 - 4.0,3126,78
