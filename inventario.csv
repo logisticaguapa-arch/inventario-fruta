@@ -61,9 +61,9 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213299,canastas,2026-12-13,PE1,piña special 1ra,3.0 - 4.0,546
 213300,canastas,2026-12-13,PE2,piña special 2da,1.5,414
 213301,canastas,2026-12-13,PIND,piña indstria,1.5 - 2.5,454
-213302,canastas,2026-12-13,,,,0
-213303,canastas,2026-12-13,,,,0
-213304,canastas,2026-12-13,,,,0
+213302,canastas,2026-12-13,PEGUA,piña special guapita,1.5 - 2.5,509
+213303,canastas,2026-12-13,PE1,piña special 1ra,1.5 - 2.5,552
+213304,canastas,2026-12-13,PE1,piña special 1ra,1,542
 213305,canastas,2026-12-13,,,,0
 213306,canastas,2026-12-13,,,,0
 213307,canastas,2026-12-13,,,,0
@@ -72,3 +72,20 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213310,canastas,2026-12-13,,,,0
 213311,canastas,2026-12-13,,,,0
 213312,canastas,2026-12-13,,,,0
+213313,canastas,2026-12-13,,,,0
+213314,canastas,2026-12-13,,,,0
+213315,canastas,2026-12-13,,,,0
+213316,canastas,2026-12-13,,,,0
+213317,canastas,2026-12-13,,,,0
+213318,canastas,2026-12-13,,,,0
+213319,canastas,2026-12-13,,,,0
+213320,canastas,2026-12-13,,,,0
+213321,canastas,2026-12-13,,,,0
+213322,canastas,2026-12-13,,,,0
+213323,canastas,2026-12-13,,,,0
+213324,canastas,2026-12-13,,,,0
+213325,canastas,2026-12-13,,,,0
+213326,canastas,2026-12-13,,,,0
+213327,canastas,2026-12-13,,,,0
+213328,canastas,2026-12-13,,,,0
+213329,canastas,2026-12-13,,,,0
