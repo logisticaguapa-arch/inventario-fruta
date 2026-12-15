@@ -30302,7 +30302,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,536,0,1000,0,213176,2026-12-11,3.0 - 4.0,3226,32
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,543,0,1000,0,213000,2026-12-11,3.0 - 4.0,3126,78
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,187,491,1000,40,213022,2026-12-11,3.0 - 4.0,3326,78
-2026-12-11,48122,R-20160,venta empleados,piña special 1ra,PE1,194,0,2200,0,213207,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48178,R-20201,venta empleados,piña special 1ra,PE1,179,0,2200,0,213207,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48124,R-20162,venta empleados,piña special 1ra,PE1,30,0,2200,0,213209,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48125,R-20163,venta empleados,piña special 1ra,PE1,20,0,2200,0,213210,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48126,R-20164,venta empleados,piña special 1ra,PE1,20,0,2200,0,213211,2026-12-11,1.5 - 2.5,3026,54
@@ -30617,15 +30617,15 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,48173,R-20192,andres ruben oquendo,piña special 2da,PE2,492,0,2200,0,213290,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,48173,R-20192,andres ruben oquendo,piña special 2da,PE2,78,0,2200,0,213355,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,48173,R-20192,andres ruben oquendo,piña special 2da,PE2,211,0,2200,0,213465,2026-12-14,3.0 - 4.0,3026,54
-2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,391,0,3200,13,213295,2026-12-13,1.5,3026,54
-2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,407,0,3200,0,213282,2026-12-13,1.5,3026,54
-2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,421,0,3200,0,213281,2026-12-13,1.5,3026,54
-2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,428,0,3200,0,213266,2026-12-13,1.5,3026,54
-2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,435,118,3200,0,213237,2026-12-13,1.5,3026,54
-2026-12-14,,R-20194,jeronimo martins,piña special 2da,PE2,290,0,3200,0,213228,2026-12-13,1.5,3026,54
-2026-12-14,,R-20194,jeronimo martins,piña special 2da,PE2,410,0,3200,0,213316,2026-12-13,1.5,3026,54
-2026-12-14,,R-20194,jeronimo martins,piña special 2da,PE2,405,0,3200,0,213315,2026-12-13,1.5,3026,54
-2026-12-14,,R-20194,jeronimo martins,piña special 2da,PE2,414,241,3200,0,213313,2026-12-13,1.5,3026,54
+2026-12-14,48174,R-20193,jeronimo martins,piña special 2da,PE2,391,0,3200,13,213295,2026-12-13,1.5,3026,54
+2026-12-14,48174,R-20193,jeronimo martins,piña special 2da,PE2,407,0,3200,0,213282,2026-12-13,1.5,3026,54
+2026-12-14,48174,R-20193,jeronimo martins,piña special 2da,PE2,421,0,3200,0,213281,2026-12-13,1.5,3026,54
+2026-12-14,48174,R-20193,jeronimo martins,piña special 2da,PE2,428,0,3200,0,213266,2026-12-13,1.5,3026,54
+2026-12-14,48174,R-20193,jeronimo martins,piña special 2da,PE2,435,118,3200,0,213237,2026-12-13,1.5,3026,54
+2026-12-14,48175,R-20194,jeronimo martins,piña special 2da,PE2,290,0,3200,0,213228,2026-12-13,1.5,3026,54
+2026-12-14,48175,R-20194,jeronimo martins,piña special 2da,PE2,410,0,3200,0,213316,2026-12-13,1.5,3026,54
+2026-12-14,48175,R-20194,jeronimo martins,piña special 2da,PE2,405,0,3200,0,213315,2026-12-13,1.5,3026,54
+2026-12-14,48175,R-20194,jeronimo martins,piña special 2da,PE2,414,241,3200,0,213313,2026-12-13,1.5,3026,54
 2026-12-14,,R-20197,reposicion jeronimo,piña special 2da,PE2,164,144,,0,213305,2026-12-13,1.5,3026,54
 2026-12-14,,R-20196,DREAN FOOD CARIBE,piña special guapita,PEGUA,500,0,1300,0,213476,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,R-20196,DREAN FOOD CARIBE,piña special guapita,PEGUA,481,0,1300,0,213438,2026-12-14,1.5 - 2.5,3026,54
@@ -30679,3 +30679,5 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,R-20198,DREAN FOOD CARIBE,piña special 3ra,PE3,489,0,1300,0,213517,2026-12-14,0.0 - 1.0,3026,54
 2026-12-14,,R-20198,DREAN FOOD CARIBE,Piña AD3,AD3,373,0,1300,0,213571,2026-12-14,0.0 - 1.0,3226,77
 2026-12-14,,R-20198,DREAN FOOD CARIBE,piña special 3ra,PE3,518,128,1300,0,213404,2026-12-14,0.0 - 1.0,3026,54
+2026-12-11,48176,R-20199,venta empleados,,PE1,0,10,2200,0,,,2,,
+2026-12-11,48177,R-20200,venta empleados,,PE1,0,5,2200,0,,,2,,
