@@ -30496,36 +30496,39 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,R-20181,local medellin,piña special 1ra,PE1,546,343,3000,0,213309,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,R-20181,local medellin,piña special 2da,PE2,507,0,2800,3,213345,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,R-20181,local medellin,piña special 2da,PE2,509,184,2800,0,213331,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,516,0,,12,213242,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,551,0,,0,213320,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,538,0,,0,213273,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,545,0,,0,213285,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,552,298,,0,213231,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 2da,PE2,509,0,,1,213292,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,local medellin,piña special 2da,PE2,71,20,,0,213265,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,local medellin,piña special 2da,PE2,501,199,,1,213367,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 3ra,PE3,520,0,,0,213344,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 3ra,PE3,504,0,,0,213288,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 3ra,PE3,440,0,,0,213369,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 3ra,PE3,245,0,,0,213360,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,536,0,,0,213275,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local sincelejo,piña special 2da,PE2,492,0,,2,213261,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local sincelejo,piña special 2da,PE2,498,10,,0,213241,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local sincelejo,piña special 2da,PE2,521,479,,0,213229,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local sincelejo,piña special 3ra,PE3,507,0,,2,213336,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local sincelejo,piña special 3ra,PE3,493,0,,0,213324,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local sincelejo,piña special 3ra,PE3,502,0,,2,213328,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,local sincelejo,piña special 3ra,PE3,505,0,,0,213307,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,local sincelejo,piña special guapita,PEGUA,527,0,,2,213333,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local sincelejo,piña special guapita,PEGUA,491,340,,0,213312,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,565,0,,0,213268,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,526,0,,10,213235,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,546,0,,0,213255,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,535,207,,0,213311,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,526,0,,0,213338,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,507,0,,4,213329,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,281,0,,0,213354,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,276,476,,0,213363,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 1ra,PE1,516,0,3000,12,213242,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 1ra,PE1,551,0,3000,0,213320,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 1ra,PE1,538,0,3000,0,213273,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 1ra,PE1,545,0,3000,0,213285,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 1ra,PE1,552,298,3000,0,213231,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 2da,PE2,509,0,1300,1,213292,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 2da,PE2,71,20,1300,0,213265,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 2da,PE2,501,199,1300,1,213367,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 3ra,PE3,520,0,2600,0,213344,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 3ra,PE3,504,0,2600,0,213288,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 3ra,PE3,440,0,2600,0,213369,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 3ra,PE3,245,0,2600,0,213360,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20182,local medellin,piña special 1ra,PE1,536,0,2600,0,213275,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20184,local sincelejo,piña special 2da,PE2,492,0,2800,2,213261,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20184,local sincelejo,piña special 2da,PE2,498,10,2800,0,213241,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20184,local sincelejo,piña special 2da,PE2,521,479,2800,0,213229,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20184,local sincelejo,,PE2,0,500,2800,0,,,2,,
+2026-12-14,,R-20184,local sincelejo,,PE1,0,500,3000,0,,,2,,
+2026-12-14,,R-20184,local sincelejo,piña special 3ra,PE3,507,0,2400,2,213336,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20184,local sincelejo,piña special 3ra,PE3,493,0,2400,0,213324,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20184,local sincelejo,piña special 3ra,PE3,502,0,2400,2,213328,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20184,local sincelejo,piña special 3ra,PE3,505,0,2400,0,213307,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20184,local sincelejo,piña special guapita,PEGUA,527,0,2000,2,213333,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20184,local sincelejo,piña special guapita,PEGUA,491,340,2000,0,213312,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,565,0,2600,0,213268,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,526,0,2600,10,213235,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,546,0,2600,0,213255,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,535,207,2600,0,213311,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,526,0,2400,0,213338,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,507,0,2400,4,213329,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,,pe1,0,481,2400,0,,,1,,
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,281,0,2200,0,213354,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,276,476,2200,0,213363,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,,reposicion éxito barranquilla,piña special 1ra,PE1,60,0,,0,213247,2026-12-13,1,3026,54
 2026-12-14,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,539,461,,0,213272,2026-12-13,1,3026,54
 2026-12-14,,,cartagena,piña special 1ra,PE1,508,0,,10,213306,2026-12-13,0.0 - 1.0,3026,54
@@ -30567,6 +30570,10 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,,local sincelejo,piña special 2da,PE2,13,0,,0,213341,2026-12-13,1.5 - 2.5,3026,54
 2026-12-14,,,local sincelejo,piña special 2da,PE2,24,0,,0,213274,2026-12-13,1.5 - 2.5,3026,54
 2026-12-14,,,local sincelejo,piña special 2da,PE2,10,93,,0,213279,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,,local sincelejo,piña special 3ra,PE3,504,0,,0,213350,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,,local sincelejo,piña special 3ra,PE3,503,0,,0,213296,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,,local sincelejo,piña special 3ra,PE3,518,475,,0,213254,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,,local sincelejo,piña special guapita,PEGUA,501,0,,0,213402,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,dario alberto,piña special 1ra,PE1,548,0,,0,213330,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,,dario alberto,piña special 1ra,PE1,548,0,,0,213322,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,,dario alberto,piña special 1ra,PE1,530,0,,0,213339,2026-12-13,3.0 - 4.0,3026,54
@@ -30607,3 +30614,12 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,,jeronimo martins,piña special 2da,PE2,405,0,,0,213315,2026-12-13,1.5,3026,54
 2026-12-14,,,jeronimo martins,piña special 2da,PE2,414,241,,0,213313,2026-12-13,1.5,3026,54
 2026-12-14,,,reposicion jeronimo,piña special 2da,PE2,164,144,,0,213305,2026-12-13,1.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,500,0,,0,213476,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,481,0,,0,213438,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,505,0,,0,213373,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,474,0,,0,213383,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,493,0,,0,213473,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,503,0,,0,213483,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,440,0,,0,213452,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,469,0,,0,213475,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,460,0,,0,213493,2026-12-14,1.5 - 2.5,3026,54
