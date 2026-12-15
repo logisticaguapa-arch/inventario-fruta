@@ -30530,18 +30530,19 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,281,0,2200,0,213354,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,276,476,2200,0,213363,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,R-20188,reposicion éxito barranquilla,piña special 1ra,PE1,60,0,,0,213247,2026-12-13,1,3026,54
-2026-12-14,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,539,461,,0,213272,2026-12-13,1,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,508,0,,10,213306,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,512,0,,0,213334,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,518,0,,0,213276,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,503,0,,0,213348,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,21,0,,0,213294,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,64,0,,0,213226,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,323,0,,0,213356,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,542,0,,0,213380,2026-12-14,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,9,0,,0,213397,2026-12-14,0.0 - 1.0,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,540,0,,0,213221,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,cartagena,piña special 1ra,PE1,460,0,,9,213353,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,48164,R-20189,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,539,461,3300,0,213272,2026-12-13,1,3026,54
+2026-12-14,48164,R-20189,Almacenes Éxito S.A. - Barranquilla,,PE1,0,608,3400,0,,,0,,
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,508,0,,10,213306,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,512,0,,0,213334,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,518,0,,0,213276,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,503,0,,0,213348,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,21,0,,0,213294,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,64,0,,0,213226,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,323,0,,0,213356,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,542,0,,0,213380,2026-12-14,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,9,0,,0,213397,2026-12-14,0.0 - 1.0,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,540,0,,0,213221,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20187,cartagena,piña special 1ra,PE1,460,0,,9,213353,2026-12-13,1.5 - 2.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,462,0,,0,213406,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,450,0,,0,213284,2026-12-13,1.5 - 2.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,443,0,,0,213321,2026-12-13,1.5 - 2.5,3026,54
@@ -30574,6 +30575,9 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,,local sincelejo,piña special 3ra,PE3,503,0,,0,213296,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,,local sincelejo,piña special 3ra,PE3,518,475,,0,213254,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,,local sincelejo,piña special guapita,PEGUA,501,0,,0,213402,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,local sincelejo,piña special guapita,PEGUA,485,0,,0,213408,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,local sincelejo,piña special guapita,PEGUA,496,0,,0,213497,2026-12-14,1.5 - 2.5,,
+2026-12-14,,,local sincelejo,piña special guapita,PEGUA,481,0,,5,213395,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,dario alberto,piña special 1ra,PE1,548,0,,0,213330,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,,dario alberto,piña special 1ra,PE1,548,0,,0,213322,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,,dario alberto,piña special 1ra,PE1,530,0,,0,213339,2026-12-13,3.0 - 4.0,3026,54
