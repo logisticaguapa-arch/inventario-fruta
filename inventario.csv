@@ -1,13 +1,8 @@
 ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
-213240,canastas,2026-12-13,PE3,piña special 3ra,1.5 - 2.5,512
 213267,canastas,2026-12-13,PE2,piña special 2da,1.5,259
-213283,canastas,2026-12-13,PE1,piña special 1ra,1,265
 213300,canastas,2026-12-13,PE2,piña special 2da,1.5,414
 213308,canastas,2026-12-13,PE3,piña special 3ra,1.5 - 2.5,505
 213342,canastas,2026-12-13,PE2,piña special 2da,0.0 - 1.0,33
-213352,canastas,2026-12-13,PE1,piña special 1ra,0,67
-213357,canastas,2026-12-13,PE1,piña special 1ra,1,58
-213364,canastas,2026-12-13,PE3,piña special 3ra,1.5 - 2.5,321
 213372,canastas,2026-12-13,PJUG,piña jugos,3.0 - 4.0,303
 213374,canastas,2026-12-14,PE3,piña special 3ra,0.0 - 1.0,535
 213375,canastas,2026-12-14,PE1,piña special 1ra,3.0 - 4.0,526
@@ -130,15 +125,24 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213537,canastas,2026-12-14,PE3,piña special 3ra,0.0 - 1.0,359
 213538,canastas,2026-12-14,PE2,piña special 2da,3.0 - 4.0,281
 213539,canastas,2026-12-14,AD2,Piña AD2,0.0 - 1.0,506
-213540,canastas,2026-12-14,,,,0
-213541,canastas,2026-12-14,,,,0
-213542,canastas,2026-12-14,,,,0
-213543,canastas,2026-12-14,,,,0
-213544,canastas,2026-12-14,,,,0
-213545,canastas,2026-12-14,,,,0
-213546,canastas,2026-12-14,,,,0
+213540,canastas,2026-12-14,AD1,Piña AD1,0.0 - 1.0,531
+213542,canastas,2026-12-14,PE1,piña special 1ra,0.0 - 1.0,394
+213543,canastas,2026-12-14,AD1,Piña AD1,0.0 - 1.0,561
+213544,canastas,2026-12-14,PE3,piña special 3ra,3.0 - 4.0,171
+213545,canastas,2026-12-14,PE2,piña special 2da,1.5 - 2.5,239
+213546,canastas,2026-12-14,AD1,Piña AD1,0.0 - 1.0,500
 213547,canastas,2026-12-14,,,,0
 213548,canastas,2026-12-14,,,,0
 213549,canastas,2026-12-14,,,,0
 213550,canastas,2026-12-14,,,,0
 213551,canastas,2026-12-14,,,,0
+213552,canastas,2026-12-14,,,,0
+213553,canastas,2026-12-14,,,,0
+213554,canastas,2026-12-14,,,,0
+213555,canastas,2026-12-14,,,,0
+213556,canastas,2026-12-14,,,,0
+213557,canastas,2026-12-14,,,,0
+213558,canastas,2026-12-14,,,,0
+213559,canastas,2026-12-14,,,,0
+213560,canastas,2026-12-14,,,,0
+213561,canastas,2026-12-14,,,,0
