@@ -30529,7 +30529,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,,pe1,0,481,2400,0,,,1,,
 2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,281,0,2200,0,213354,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,R-20186,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,276,476,2200,0,213363,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,reposicion éxito barranquilla,piña special 1ra,PE1,60,0,,0,213247,2026-12-13,1,3026,54
+2026-12-14,,R-20188,reposicion éxito barranquilla,piña special 1ra,PE1,60,0,,0,213247,2026-12-13,1,3026,54
 2026-12-14,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,539,461,,0,213272,2026-12-13,1,3026,54
 2026-12-14,,,cartagena,piña special 1ra,PE1,508,0,,10,213306,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,,cartagena,piña special 1ra,PE1,512,0,,0,213334,2026-12-13,0.0 - 1.0,3026,54
@@ -30623,3 +30623,4 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,440,0,,0,213452,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,469,0,,0,213475,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,460,0,,0,213493,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special 3ra,PE3,487,0,,0,213256,2026-12-13,0.0 - 1.0,3026,54
