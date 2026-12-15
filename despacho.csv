@@ -30578,6 +30578,8 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,,local sincelejo,piña special guapita,PEGUA,485,0,,0,213408,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,local sincelejo,piña special guapita,PEGUA,496,0,,0,213497,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,local sincelejo,piña special guapita,PEGUA,481,0,,5,213395,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,local sincelejo,piña special guapita,PEGUA,506,0,,0,213451,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,local sincelejo,piña special guapita,PEGUA,31,0,,0,213500,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,R-20191,dario alberto,piña special 1ra,PE1,548,0,2400,0,213330,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,R-20191,dario alberto,piña special 1ra,PE1,548,0,2400,0,213322,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,R-20191,dario alberto,piña special 1ra,PE1,530,0,2400,0,213339,2026-12-13,3.0 - 4.0,3026,54
@@ -30596,27 +30598,27 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,R-20191,dario alberto,piña special 1ra,PE1,130,0,2600,0,213280,2026-12-13,1.5 - 2.5,3026,54
 2026-12-14,,R-20191,dario alberto,piña special 1ra,PE1,350,0,2600,0,213370,2026-12-13,1.5 - 2.5,3026,54
 2026-12-14,,R-20191,dario alberto,piña special 1ra,PE1,181,0,2600,0,213450,2026-12-14,1.5 - 2.5,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 1ra,PE1,599,0,,0,213337,2026-12-13,0,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 1ra,PE1,539,0,,0,213332,2026-12-13,1,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 1ra,PE1,534,0,,0,213318,2026-12-13,1,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 1ra,PE1,530,0,,0,213304,2026-12-13,1,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 1ra,PE1,527,271,,0,213297,2026-12-13,1,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 2da,PE2,508,0,,0,213347,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 2da,PE2,502,0,,0,213335,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 2da,PE2,488,0,,0,213258,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 2da,PE2,489,0,,0,213239,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 2da,PE2,492,0,,0,213290,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 2da,PE2,78,0,,0,213355,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,andres ruben oquendo,piña special 2da,PE2,211,0,,0,213465,2026-12-14,3.0 - 4.0,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,391,0,,13,213295,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,407,0,,0,213282,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,421,0,,0,213281,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,428,0,,0,213266,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,435,118,,0,213237,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,290,0,,0,213228,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,410,0,,0,213316,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,405,0,,0,213315,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,414,241,,0,213313,2026-12-13,1.5,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 1ra,PE1,599,0,2400,0,213337,2026-12-13,0,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 1ra,PE1,539,0,2400,0,213332,2026-12-13,1,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 1ra,PE1,534,0,2400,0,213318,2026-12-13,1,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 1ra,PE1,530,0,2400,0,213304,2026-12-13,1,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 1ra,PE1,527,271,2400,0,213297,2026-12-13,1,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 2da,PE2,508,0,2200,0,213347,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 2da,PE2,502,0,2200,0,213335,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 2da,PE2,488,0,2200,0,213258,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 2da,PE2,489,0,2200,0,213239,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 2da,PE2,492,0,2200,0,213290,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 2da,PE2,78,0,2200,0,213355,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20192,andres ruben oquendo,piña special 2da,PE2,211,0,2200,0,213465,2026-12-14,3.0 - 4.0,3026,54
+2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,391,0,3200,13,213295,2026-12-13,1.5,3026,54
+2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,407,0,3200,0,213282,2026-12-13,1.5,3026,54
+2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,421,0,3200,0,213281,2026-12-13,1.5,3026,54
+2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,428,0,3200,0,213266,2026-12-13,1.5,3026,54
+2026-12-14,,R-20193,jeronimo martins,piña special 2da,PE2,435,118,3200,0,213237,2026-12-13,1.5,3026,54
+2026-12-14,,R-20194,jeronimo martins,piña special 2da,PE2,290,0,3200,0,213228,2026-12-13,1.5,3026,54
+2026-12-14,,R-20194,jeronimo martins,piña special 2da,PE2,410,0,3200,0,213316,2026-12-13,1.5,3026,54
+2026-12-14,,R-20194,jeronimo martins,piña special 2da,PE2,405,0,3200,0,213315,2026-12-13,1.5,3026,54
+2026-12-14,,R-20194,jeronimo martins,piña special 2da,PE2,414,241,3200,0,213313,2026-12-13,1.5,3026,54
 2026-12-14,,,reposicion jeronimo,piña special 2da,PE2,164,144,,0,213305,2026-12-13,1.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,500,0,,0,213476,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,481,0,,0,213438,2026-12-14,1.5 - 2.5,3026,54
@@ -30627,4 +30629,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,440,0,,0,213452,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,469,0,,0,213475,2026-12-14,1.5 - 2.5,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña indstria,PIND,460,0,,0,213493,2026-12-14,1.5 - 2.5,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special 3ra,PE3,25,0,,0,213271,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,,DREAN FOOD CARIBE,piña special 3ra,PE3,487,0,,0,213256,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special 3ra,PE3,507,0,,0,213238,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,,DREAN FOOD CARIBE,piña special 3ra,PE3,145,0,,0,213371,2026-12-13,0.0 - 1.0,3026,54
