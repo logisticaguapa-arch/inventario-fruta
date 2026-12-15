@@ -30710,9 +30710,9 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,R-20205,local medellin,piña special 3ra,PE3,507,0,2600,2,213429,2026-12-14,3.0 - 4.0,3026,54
 2026-12-15,,R-20205,local medellin,piña special 3ra,PE3,504,0,2600,0,213464,2026-12-14,3.0 - 4.0,3026,54
 2026-12-15,,R-20205,local medellin,piña special 3ra,PE3,169,0,2600,0,213544,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,,KARINA BORJA,piña special 3ra,PE3,518,0,,4,213393,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,,KARINA BORJA,piña special 3ra,PE3,519,0,,0,213460,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,,KARINA BORJA,piña special 3ra,PE3,504,459,,0,213523,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,R-20204,KARINA BORJA,piña special 3ra,PE3,518,0,900,4,213393,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,R-20204,KARINA BORJA,piña special 3ra,PE3,519,0,900,0,213460,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,R-20204,KARINA BORJA,piña special 3ra,PE3,504,459,900,0,213523,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,local sincelejo,piña special 3ra,PE3,504,96,,1,213513,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,local sincelejo,piña special 2da,PE2,500,0,,1,213471,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,local sincelejo,piña special 1ra,PE1,557,0,,3,213501,2026-12-14,0.0 - 1.0,3026,54
@@ -30831,5 +30831,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,443,0,,0,213674,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,jeronimo martins,piña special 1ra,PE1,417,0,,0,213379,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 1ra,PE1,395,0,,13,213390,2026-12-14,1.5,3026,54
+2026-12-15,,,jeronimo martins,piña special 1ra,PE1,398,0,,0,213430,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 2da,PE2,408,0,,0,213392,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 2da,PE2,415,0,,0,213428,2026-12-14,1.5,3026,54
+2026-12-15,,,jeronimo martins,piña special 2da,PE2,404,0,,0,213422,2026-12-14,1.5,3026,54
