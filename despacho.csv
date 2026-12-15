@@ -30487,15 +30487,15 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-13,48158,R-20179,lino hoyos,piña special guapita,PEGUA,507,0,1200,0,213250,2026-12-13,1.5 - 2.5,3026,54
 2026-12-13,48158,R-20179,lino hoyos,piña special guapita,PEGUA,510,0,1200,0,213289,2026-12-13,1.5 - 2.5,3026,54
 2026-12-13,48158,R-20179,lino hoyos,piña special guapita,PEGUA,493,0,1200,0,213287,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local medellin,piña special 2da,PE2,501,499,,3,213298,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,543,0,,8,213340,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,551,0,,0,213326,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,516,390,,0,213317,2026-12-13,1.5 - 2.5,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,573,0,,8,213368,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,538,0,,0,213299,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 1ra,PE1,546,343,,0,213309,2026-12-13,3.0 - 4.0,3026,54
-2026-12-14,,,local medellin,piña special 2da,PE2,507,0,,3,213345,2026-12-13,0.0 - 1.0,3026,54
-2026-12-14,,,local medellin,piña special 2da,PE2,509,184,,0,213331,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20181,local medellin,piña special 2da,PE2,501,499,2800,3,213298,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20181,local medellin,piña special 1ra,PE1,543,0,3000,8,213340,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20181,local medellin,piña special 1ra,PE1,551,0,3000,0,213326,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20181,local medellin,piña special 1ra,PE1,516,390,3000,0,213317,2026-12-13,1.5 - 2.5,3026,54
+2026-12-14,,R-20181,local medellin,piña special 1ra,PE1,573,0,3000,8,213368,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20181,local medellin,piña special 1ra,PE1,538,0,3000,0,213299,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20181,local medellin,piña special 1ra,PE1,546,343,3000,0,213309,2026-12-13,3.0 - 4.0,3026,54
+2026-12-14,,R-20181,local medellin,piña special 2da,PE2,507,0,2800,3,213345,2026-12-13,0.0 - 1.0,3026,54
+2026-12-14,,R-20181,local medellin,piña special 2da,PE2,509,184,2800,0,213331,2026-12-13,0.0 - 1.0,3026,54
 2026-12-14,,,local medellin,piña special 1ra,PE1,516,0,,12,213242,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,,local medellin,piña special 1ra,PE1,551,0,,0,213320,2026-12-13,3.0 - 4.0,3026,54
 2026-12-14,,,local medellin,piña special 1ra,PE1,538,0,,0,213273,2026-12-13,3.0 - 4.0,3026,54
@@ -30605,4 +30605,5 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-14,,,jeronimo martins,piña special 2da,PE2,290,0,,0,213228,2026-12-13,1.5,3026,54
 2026-12-14,,,jeronimo martins,piña special 2da,PE2,410,0,,0,213316,2026-12-13,1.5,3026,54
 2026-12-14,,,jeronimo martins,piña special 2da,PE2,405,0,,0,213315,2026-12-13,1.5,3026,54
-2026-12-14,,,jeronimo martins,piña special 2da,PE2,414,0,,0,213313,2026-12-13,1.5,3026,54
+2026-12-14,,,jeronimo martins,piña special 2da,PE2,414,241,,0,213313,2026-12-13,1.5,3026,54
+2026-12-14,,,reposicion jeronimo,piña special 2da,PE2,164,0,,0,213305,2026-12-13,1.5,3026,54
