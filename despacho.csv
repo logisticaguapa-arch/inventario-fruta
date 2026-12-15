@@ -30715,7 +30715,14 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,local sincelejo,piña special 2da,PE2,500,0,,1,213471,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,local sincelejo,piña special 1ra,PE1,557,0,,3,213501,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,local sincelejo,piña special 1ra,PE1,529,214,,0,213522,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,,local sincelejo,piña special 2da,PE2,508,0,,0,213477,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,local sincelejo,piña special 2da,PE2,508,492,,0,213477,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,local sincelejo,piña special 3ra,PE3,509,0,,1,213441,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,,local sincelejo,piña special 3ra,PE3,498,193,,0,213414,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,,local sincelejo,piña special 2da,PE2,497,0,,0,213525,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,,local sincelejo,piña special 2da,PE2,503,0,,0,213486,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,,local sincelejo,Piña AD1,AD1,558,442,,0,213543,2026-12-14,0.0 - 1.0,3226,32
+2026-12-15,,,local sincelejo,piña special 3ra,PE3,533,0,,0,213381,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,,local sincelejo,piña special 3ra,PE3,513,454,,0,213432,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,509,0,,0,213480,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,503,0,,4,213490,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 2da,PE2,529,459,,0,213521,2026-12-14,0.0 - 1.0,3026,54
@@ -30723,8 +30730,16 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,Piña AD1,AD1,551,0,,0,213558,2026-12-14,0.0 - 1.0,3826,83
 2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,567,0,,0,213472,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,350,15,,0,213488,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,532,0,,4,213396,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,568,0,,0,213491,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,635,0,,0,213536,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,563,0,,0,213498,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,COMERCIALIZADORA DE PIÑAS AR SAS,piña special 1ra,PE1,523,179,,0,213526,2026-12-14,1.5 - 2.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 1ra,PE1,408,0,,0,213385,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 1ra,PE1,397,0,,0,213415,2026-12-14,1.5,3026,54
-2026-12-15,,,jeronimo martins,piña special 2da,PE2,403,0,,0,213405,2026-12-14,1.5,3026,54
-2026-12-15,,,jeronimo martins,piña special 2da,PE2,403,0,,0,213376,2026-12-14,1.5,3026,54
-2026-12-15,,,jeronimo martins,piña special 2da,PE2,405,0,,0,213409,2026-12-14,1.5,3026,54
+2026-12-15,,,jeronimo martins,piña special 2da,PE2,403,332,,0,213405,2026-12-14,1.5,3026,54
+2026-12-15,,,reposicion jeronimo,piña special 2da,PE2,73,24,,0,213409,2026-12-14,1.5,3026,54
+2026-12-15,,,camilo quiñones,piña special 2da,PE2,512,0,,0,213524,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,camilo quiñones,piña special 2da,PE2,500,7,,0,213516,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,camilo quiñones,piña special 1ra,PE1,541,0,,12,213457,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,camilo quiñones,piña special 1ra,PE1,534,0,,0,213420,2026-12-14,1.5 - 2.5,3026,54
