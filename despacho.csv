@@ -30789,7 +30789,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,andres ruben oquendo,piña special 2da,PE2,83,0,,0,213639,2026-12-15,3.0 - 4.0,,
 2026-12-15,,,andres ruben oquendo,piña special 1ra,PE1,532,0,,0,213444,2026-12-14,3.0 - 4.0,3026,54
 2026-12-15,,,andres ruben oquendo,piña special 1ra,PE1,525,0,,10,213468,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,,andres ruben oquendo,piña special 1ra,PE1,558,0,,0,213506,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,,,andres ruben oquendo,piña special 1ra,PE1,528,103,,30,213506,2026-12-14,3.0 - 4.0,3026,54
 2026-12-15,,,local medellin,piña special 2da,PE2,503,0,,0,213411,2026-12-14,1.5 - 2.5,3026,54
 2026-12-15,,,local medellin,piña special 2da,PE2,499,0,,0,213446,2026-12-14,1.5 - 2.5,3026,54
 2026-12-15,,,local medellin,piña special 2da,PE2,516,0,,0,213487,2026-12-14,1.5 - 2.5,3026,54
@@ -30806,9 +30806,15 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,local medellin,piña special 3ra,PE3,56,0,,0,213504,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,local medellin,piña special 3ra,PE3,58,0,,0,213484,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,local medellin,piña special 3ra,PE3,518,0,,0,213609,2026-12-15,0.0 - 1.0,,
+2026-12-15,,,local medellin,piña special 3ra,PE3,100,0,,0,213640,2026-12-15,0.0 - 1.0,,
 2026-12-15,,,local medellin,piña special 1ra,PE1,562,0,,0,213485,2026-12-14,1.5 - 2.5,3026,54
 2026-12-15,,,local medellin,piña special 1ra,PE1,110,0,,0,213399,2026-12-14,1.5 - 2.5,3026,54
 2026-12-15,,,local medellin,piña special 1ra,PE1,36,0,,5,213514,2026-12-14,1.5 - 2.5,3026,54
 2026-12-15,,,local medellin,Piña AD1,AD1,172,0,,0,213577,2026-12-14,1.5 - 2.5,3226,77
 2026-12-15,,,local medellin,Piña AD1,AD1,444,0,,0,213578,2026-12-14,1.5 - 2.5,3226,77
+2026-12-15,,,local medellin,piña special 1ra,PE1,51,0,,0,213419,2026-12-14,1.5 - 2.5,3026,54
+2026-12-15,,,local medellin,piña special 1ra,PE1,125,0,,0,213648,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,local medellin,piña special 1ra,PE1,421,0,,0,213528,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,,,local medellin,piña special 1ra,PE1,335,0,,4,213462,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,,,local medellin,piña special 1ra,PE1,45,0,,0,213531,2026-12-14,3.0 - 4.0,3026,54
 2026-12-15,,,descarte,piña jugos,PJUG,0,0,,303,213372,2026-12-13,3.0 - 4.0,3026,54
