@@ -30934,16 +30934,17 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-16,,R-20221,local medellin,piña special 3ra,PE3,528,0,3200,0,213595,2026-12-15,3.0 - 4.0,3126,32
 2026-12-16,,R-20221,local medellin,piña special 3ra,PE3,509,0,3200,0,213630,2026-12-15,3.0 - 4.0,3126,32
 2026-12-16,,R-20221,local medellin,piña special 3ra,PE3,184,0,3200,0,213752,2026-12-15,3.0 - 4.0,3126,78
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,529,0,,0,213654,2026-12-15,1,3026,54
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,543,0,,0,213723,2026-12-15,1,3126,78
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,533,0,,0,213607,2026-12-15,1,3126,32
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,537,0,,0,213703,2026-12-15,1,3026,48
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,432,0,,0,213731,2026-12-15,1,3126,78
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,549,0,,20,213753,2026-12-15,1,3126,78
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,572,305,,0,213743,2026-12-15,1,3326,78
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,598,0,,0,213776,2026-12-15,0,3326,78
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,422,0,,0,213728,2026-12-15,0,3126,78
-2026-12-16,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,517,263,,0,213794,2026-12-16,0,,
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,529,0,,0,213654,2026-12-15,1,3026,54
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,543,0,,0,213723,2026-12-15,1,3126,78
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,533,0,,0,213607,2026-12-15,1,3126,32
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,537,0,,0,213703,2026-12-15,1,3026,48
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,432,0,,0,213731,2026-12-15,1,3126,78
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,549,0,,20,213753,2026-12-15,1,3126,78
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,572,305,,0,213743,2026-12-15,1,3326,78
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,598,0,,0,213776,2026-12-15,0,3326,78
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,422,0,,0,213728,2026-12-15,0,3126,78
+2026-12-16,,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,517,263,,0,213794,2026-12-16,0,,
+2026-12-16,,R-20223,reposicion éxito medellin,,PE1,0,150,,0,,,1,,
 2026-12-16,,,leidy jhoana suaza,piña special 1ra,PE1,564,436,,5,213713,2026-12-15,3.0 - 4.0,3126,78
 2026-12-16,,,leidy jhoana suaza,piña special 1ra,PE1,519,0,,0,213689,2026-12-15,1.5 - 2.5,3126,32
 2026-12-16,,,leidy jhoana suaza,piña special 1ra,PE1,533,0,,12,213584,2026-12-15,1.5 - 2.5,3026,54
@@ -30972,7 +30973,9 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-16,,,Aldinsen Gonzalez,piña special 2da,PE2,504,293,,0,213684,2026-12-15,0.0 - 1.0,3126,32
 2026-12-16,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,527,0,,0,213761,2026-12-15,3.0 - 4.0,3226,77
 2026-12-16,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,477,0,,8,213770,2026-12-15,3.0 - 4.0,3226,77
-2026-12-16,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,502,0,,0,213785,2026-12-15,3.0 - 4.0,3126,78
+2026-12-16,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,57,0,,445,213785,2026-12-15,3.0 - 4.0,3126,78
+2026-12-16,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,497,0,,0,213780,2026-12-15,3.0 - 4.0,3126,78
+2026-12-16,,,Aldinsen Gonzalez,piña jugos,PJUG,310,0,,0,213788,2026-12-15,3.0 - 4.0,3126,78
 2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,509,0,,0,213624,2026-12-15,3.0 - 4.0,3126,32
 2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,637,0,,12,213726,2026-12-15,3.0 - 4.0,3126,78
 2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,532,0,,0,213641,2026-12-15,3.0 - 4.0,3026,32
