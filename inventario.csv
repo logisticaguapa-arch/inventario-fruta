@@ -160,8 +160,8 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213781,canastas,2026-12-15,PE3,piña special 3ra,1.5 - 2.5,16
 213782,canastas,2026-12-15,AD1,Piña AD1,1.5 - 2.5,226
 213783,canastas,2026-12-15,AD3,Piña AD3,0.0 - 1.0,226
-213784,canastas,2026-12-15,,,,0
-213785,canastas,2026-12-15,,,,0
+213784,canastas,2026-12-15,AD-PIND,AD-piña indstria,1.5 - 2.5,283
+213785,canastas,2026-12-15,AD-PJUG,,3.0 - 4.0,511
 213786,canastas,2026-12-15,,,,0
 213787,canastas,2026-12-15,,,,0
 213788,canastas,2026-12-15,,,,0
