@@ -30685,16 +30685,16 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,R-20202,local apartado,Piña AD1,AD1,575,0,3200,0,213564,2026-12-14,0.0 - 1.0,3226,77
 2026-12-15,,R-20202,local apartado,Piña AD1,AD1,570,195,3200,0,213562,2026-12-14,0.0 - 1.0,3726,79
 2026-12-15,,R-20202,local apartado,,PE2,0,160,3000,0,,,1,,
-2026-12-15,,R-20203,leidy jhoana suaza,piña special 2da,PE2,517,0,2900,4,213410,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,R-20203,leidy jhoana suaza,piña special 2da,PE2,503,0,2900,0,213389,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,R-20203,leidy jhoana suaza,piña special 2da,PE2,508,472,2900,0,213461,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,R-20203,leidy jhoana suaza,Piña AD1,AD1,560,0,3100,16,213566,2026-12-14,0.0 - 1.0,3226,77
-2026-12-15,,R-20203,leidy jhoana suaza,piña special 1ra,PE1,533,0,3100,0,213494,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,R-20203,leidy jhoana suaza,Piña AD1,AD1,505,0,3100,0,213556,2026-12-14,0.0 - 1.0,3926,83
-2026-12-15,,R-20203,leidy jhoana suaza,Piña AD1,AD1,548,0,3100,0,213560,2026-12-14,0.0 - 1.0,3726,79
-2026-12-15,,R-20203,leidy jhoana suaza,Piña AD1,AD1,554,0,3100,0,213568,2026-12-14,0.0 - 1.0,3326,77
-2026-12-15,,R-20203,leidy jhoana suaza,piña special 1ra,PE1,537,0,3100,0,213502,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,R-20203,leidy jhoana suaza,Piña AD1,AD1,575,188,3100,0,213554,2026-12-14,0.0 - 1.0,3226,33
+2026-12-15,48210,R-20203,leidy jhoana suaza,piña special 2da,PE2,517,0,2900,4,213410,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,48210,R-20203,leidy jhoana suaza,piña special 2da,PE2,503,0,2900,0,213389,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,48210,R-20203,leidy jhoana suaza,piña special 2da,PE2,508,472,2900,0,213461,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,48210,R-20203,leidy jhoana suaza,Piña AD1,AD1,560,0,3100,16,213566,2026-12-14,0.0 - 1.0,3226,77
+2026-12-15,48210,R-20203,leidy jhoana suaza,piña special 1ra,PE1,533,0,3100,0,213494,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,48210,R-20203,leidy jhoana suaza,Piña AD1,AD1,505,0,3100,0,213556,2026-12-14,0.0 - 1.0,3926,83
+2026-12-15,48210,R-20203,leidy jhoana suaza,Piña AD1,AD1,548,0,3100,0,213560,2026-12-14,0.0 - 1.0,3726,79
+2026-12-15,48210,R-20203,leidy jhoana suaza,Piña AD1,AD1,554,0,3100,0,213568,2026-12-14,0.0 - 1.0,3326,77
+2026-12-15,48210,R-20203,leidy jhoana suaza,piña special 1ra,PE1,537,0,3100,0,213502,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,48210,R-20203,leidy jhoana suaza,Piña AD1,AD1,575,188,3100,0,213554,2026-12-14,0.0 - 1.0,3226,33
 2026-12-15,,R-20205,local medellin,piña special 2da,PE2,508,0,2800,0,213503,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,R-20205,local medellin,Piña AD2,AD2,503,0,2800,0,213539,2026-12-14,0.0 - 1.0,3226,32
 2026-12-15,,R-20205,local medellin,piña special 2da,PE2,489,0,2800,4,213413,2026-12-14,0.0 - 1.0,3026,54
@@ -30836,6 +30836,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,498,0,,0,213691,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,491,0,,0,213614,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,476,0,,0,213699,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,497,0,,0,213706,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,461,0,,0,213632,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,443,0,,0,213674,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,421,0,,0,213606,2026-12-15,1.5 - 2.5,,
