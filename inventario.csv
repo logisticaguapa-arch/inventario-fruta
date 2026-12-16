@@ -12,8 +12,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213478,canastas,2026-12-14,PE2,piña special 2da,0.0 - 1.0,544
 213495,canastas,2026-12-14,PE2,piña special 2da,0.0 - 1.0,350
 213519,canastas,2026-12-14,PE2,piña special 2da,0.0 - 1.0,33
-213547,canastas,2026-12-14,PE3,piña special 3ra,3.0 - 4.0,523
-213565,canastas,2026-12-14,AD3,Piña AD3,1.5 - 2.5,18
 213567,canastas,2026-12-14,AD2,Piña AD2,0.0 - 1.0,418
 213573,canastas,2026-12-14,AD2,Piña AD2,0.0 - 1.0,187
 213583,canastas,2026-12-15,PE1,piña special 1ra,3.0 - 4.0,555
@@ -94,7 +92,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213712,canastas,2026-12-15,PE2,piña special 2da,1.5,414
 213713,canastas,2026-12-15,PE1,piña special 1ra,3.0 - 4.0,572
 213717,canastas,2026-12-15,PE3,piña special 3ra,1.5 - 2.5,511
-213719,canastas,2026-12-15,PE3,piña special 3ra,0.0 - 1.0,523
 213720,canastas,2026-12-15,PE1,piña special 1ra,1.5 - 2.5,578
 213721,canastas,2026-12-15,PE1,piña special 1ra,1.5 - 2.5,543
 213722,canastas,2026-12-15,PE1,piña special 1ra,0.0 - 1.0,573
@@ -141,9 +138,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213770,canastas,2026-12-15,AD-PJUG,,3.0 - 4.0,485
 213771,canastas,2026-12-15,PE2,piña special 2da,0.0 - 1.0,296
 213772,canastas,2026-12-15,PE1,piña special 1ra,1,146
-213773,canastas,2026-12-15,PEGUA,piña special guapita,1.5 - 2.5,143
-213774,canastas,2026-12-15,ADBABY,Piña ADBABY,1.5 - 2.5,70
-213775,canastas,2026-12-15,PEGUA,piña special guapita,1.5 - 2.5,17
 213776,canastas,2026-12-15,AD1,Piña AD1,0,600
 213777,canastas,2026-12-15,AD2,Piña AD2,1.5 - 2.5,66
 213778,canastas,2026-12-15,AD2,Piña AD2,0.0 - 1.0,436
@@ -154,7 +148,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213783,canastas,2026-12-15,PE3,piña special 3ra,0.0 - 1.0,226
 213784,canastas,2026-12-15,AD-PIND,AD-piña indstria,1.5 - 2.5,283
 213785,canastas,2026-12-15,AD-PJUG,,3.0 - 4.0,511
-213786,canastas,2026-12-15,AD-PIND,AD-piña indstria,1.5 - 2.5,279
 213787,canastas,2026-12-15,AD3,Piña AD3,0.0 - 1.0,125
 213788,canastas,2026-12-15,PJUG,piña jugos,3.0 - 4.0,316
 213789,canastas,2026-12-15,,,,0
