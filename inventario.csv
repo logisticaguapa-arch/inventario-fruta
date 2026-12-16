@@ -82,9 +82,7 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213673,canastas,2026-12-15,PE2,piña special 2da,0.0 - 1.0,503
 213675,canastas,2026-12-15,PE2,piña special 2da,1.5 - 2.5,492
 213676,canastas,2026-12-15,PE1,piña special 1ra,0.0 - 1.0,529
-213677,canastas,2026-12-15,PIND,piña indstria,1.5 - 2.5,466
 213678,canastas,2026-12-15,PE3,piña special 3ra,0.0 - 1.0,523
-213679,canastas,2026-12-15,PIND,piña indstria,1.5 - 2.5,462
 213680,canastas,2026-12-15,PIND,piña indstria,1.5 - 2.5,431
 213681,canastas,2026-12-15,PE2,piña special 2da,1.5,407
 213683,canastas,2026-12-15,PE2,piña special 2da,1.5 - 2.5,78
@@ -112,12 +110,35 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213713,canastas,2026-12-15,PE1,piña special 1ra,3.0 - 4.0,572
 213717,canastas,2026-12-15,PE3,piña special 3ra,1.5 - 2.5,511
 213719,canastas,2026-12-15,PE3,piña special 3ra,0.0 - 1.0,523
-213720,canastas,2026-12-15,,,,578
-213721,canastas,2026-12-15,,,,0
-213722,canastas,2026-12-15,,,,0
-213723,canastas,2026-12-15,,,,0
-213724,canastas,2026-12-15,,,,0
-213725,canastas,2026-12-15,,,,0
-213726,canastas,2026-12-15,,,,0
+213720,canastas,2026-12-15,PE1,piña special 1ra,1.5 - 2.5,578
+213721,canastas,2026-12-15,PE1,piña special 1ra,1.5 - 2.5,543
+213722,canastas,2026-12-15,PE1,piña special 1ra,0.0 - 1.0,573
+213723,canastas,2026-12-15,PE1,piña special 1ra,1,546
+213724,canastas,2026-12-15,PE1,piña special 1ra,0.0 - 1.0,530
+213725,canastas,2026-12-15,PE2,piña special 2da,1.5,407
+213726,canastas,2026-12-15,PE1,piña special 1ra,3.0 - 4.0,655
 213727,canastas,2026-12-15,,,,0
 213728,canastas,2026-12-15,,,,0
+213729,canastas,2026-12-15,,,,0
+213730,canastas,2026-12-15,,,,0
+213731,canastas,2026-12-15,,,,0
+213732,canastas,2026-12-15,,,,0
+213733,canastas,2026-12-15,,,,0
+213734,canastas,2026-12-15,,,,0
+213735,canastas,2026-12-15,,,,0
+213736,canastas,2026-12-15,,,,0
+213737,canastas,2026-12-15,,,,0
+213738,canastas,2026-12-15,,,,0
+213739,canastas,2026-12-15,,,,0
+213740,canastas,2026-12-15,,,,0
+213741,canastas,2026-12-15,,,,0
+213742,canastas,2026-12-15,,,,0
+213743,canastas,2026-12-15,,,,0
+213744,canastas,2026-12-15,,,,0
+213745,canastas,2026-12-15,,,,0
+213746,canastas,2026-12-15,,,,0
+213747,canastas,2026-12-15,,,,0
+213748,canastas,2026-12-15,,,,0
+213749,canastas,2026-12-15,,,,0
+213750,canastas,2026-12-15,,,,0
+213751,canastas,2026-12-15,,,,0
