@@ -30766,33 +30766,33 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,48215,R-20211,rubiela castro,piña special 2da,PE2,530,0,2200,0,213534,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,48215,R-20211,rubiela castro,piña special 2da,PE2,513,460,2200,0,213510,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,48215,R-20211,rubiela castro,piña special 1ra,PE1,561,439,2400,4,213466,2026-12-14,1.5 - 2.5,3026,54
-2026-12-15,,R-20210,carmen susana hoyos,piña special 1ra,PE1,513,0,2700,0,213442,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,R-20210,carmen susana hoyos,piña special 1ra,PE1,565,0,2700,0,213416,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,R-20210,carmen susana hoyos,piña special 1ra,PE1,525,197,2700,8,213456,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,186,0,1700,0,213572,2026-12-14,3.0 - 4.0,3226,77
-2026-12-15,,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,33,0,1700,532,213559,2026-12-14,3.0 - 4.0,3826,83
-2026-12-15,,R-20212,Aldinsen Gonzalez,piña jugos,PJUG,430,0,1700,0,213581,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,447,0,1700,0,213569,2026-12-14,3.0 - 4.0,3326,77
-2026-12-15,,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,535,0,1700,0,213553,2026-12-14,3.0 - 4.0,3226,33
-2026-12-15,,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,525,0,1700,0,213548,2026-12-14,3.0 - 4.0,3226,33
-2026-12-15,,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,99,0,1700,451,213551,2026-12-14,3.0 - 4.0,3226,33
-2026-12-15,,R-20212,Aldinsen Gonzalez,piña jugos,PJUG,67,0,1700,151,213582,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,139,0,1700,0,213579,2026-12-14,3.0 - 4.0,3226,77
-2026-12-15,,R-20212,Aldinsen Gonzalez,piña jugos,PJUG,24,0,1700,0,213628,2026-12-15,3.0 - 4.0,,
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,275,0,2900,0,213555,2026-12-14,4,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,500,0,2900,0,213423,2026-12-14,4,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 1ra,PE1,501,0,3100,0,213576,2026-12-14,4,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 1ra,PE1,478,0,3100,45,213467,2026-12-14,4,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,488,0,2900,0,213550,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,492,0,2900,10,213496,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,510,0,2900,0,213437,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,494,0,2900,0,213449,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,17,0,2900,0,213391,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,273,0,2900,0,213538,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 2da,PE2,83,0,2900,0,213639,2026-12-15,3.0 - 4.0,,
-2026-12-15,,R-20213,andres ruben oquendo,piña special 1ra,PE1,532,0,3100,0,213444,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 1ra,PE1,525,0,3100,10,213468,2026-12-14,3.0 - 4.0,3026,54
-2026-12-15,,R-20213,andres ruben oquendo,piña special 1ra,PE1,528,103,3100,30,213506,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48216,R-20210,carmen susana hoyos,piña special 1ra,PE1,513,0,2700,0,213442,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,48216,R-20210,carmen susana hoyos,piña special 1ra,PE1,565,0,2700,0,213416,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,48216,R-20210,carmen susana hoyos,piña special 1ra,PE1,525,197,2700,8,213456,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,186,0,1700,0,213572,2026-12-14,3.0 - 4.0,3226,77
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,33,0,1700,532,213559,2026-12-14,3.0 - 4.0,3826,83
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,piña jugos,PJUG,430,0,1700,0,213581,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,447,0,1700,0,213569,2026-12-14,3.0 - 4.0,3326,77
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,535,0,1700,0,213553,2026-12-14,3.0 - 4.0,3226,33
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,525,0,1700,0,213548,2026-12-14,3.0 - 4.0,3226,33
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,99,0,1700,451,213551,2026-12-14,3.0 - 4.0,3226,33
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,piña jugos,PJUG,67,0,1700,151,213582,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,139,0,1700,0,213579,2026-12-14,3.0 - 4.0,3226,77
+2026-12-15,48217,R-20212,Aldinsen Gonzalez,piña jugos,PJUG,24,0,1700,0,213628,2026-12-15,3.0 - 4.0,,
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,275,0,2900,0,213555,2026-12-14,4,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,500,0,2900,0,213423,2026-12-14,4,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 1ra,PE1,501,0,3100,0,213576,2026-12-14,4,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 1ra,PE1,478,0,3100,45,213467,2026-12-14,4,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,488,0,2900,0,213550,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,492,0,2900,10,213496,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,510,0,2900,0,213437,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,494,0,2900,0,213449,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,17,0,2900,0,213391,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,273,0,2900,0,213538,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 2da,PE2,83,0,2900,0,213639,2026-12-15,3.0 - 4.0,,
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 1ra,PE1,532,0,3100,0,213444,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 1ra,PE1,525,0,3100,10,213468,2026-12-14,3.0 - 4.0,3026,54
+2026-12-15,48218,R-20213,andres ruben oquendo,piña special 1ra,PE1,528,103,3100,30,213506,2026-12-14,3.0 - 4.0,3026,54
 2026-12-15,,R-20214,local medellin,piña special 2da,PE2,503,0,2800,0,213411,2026-12-14,1.5 - 2.5,3026,54
 2026-12-15,,R-20214,local medellin,piña special 2da,PE2,499,0,2800,0,213446,2026-12-14,1.5 - 2.5,3026,54
 2026-12-15,,R-20214,local medellin,piña special 2da,PE2,516,0,2800,0,213487,2026-12-14,1.5 - 2.5,3026,54
@@ -30838,6 +30838,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,476,0,,0,213699,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,497,0,,0,213706,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,485,0,,0,213709,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,493,0,,0,213716,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,461,0,,0,213632,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,443,0,,0,213674,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,421,0,,0,213606,2026-12-15,1.5 - 2.5,,
@@ -30852,6 +30853,9 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,450,0,,0,213634,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,422,0,,0,213594,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,428,0,,0,213610,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,425,0,,0,213715,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña indstria,PIND,473,0,,0,213714,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña indstria,PIND,459,0,,0,213612,2026-12-15,1.5 - 2.5,,
 2026-12-15,,R-20215,jeronimo martins,piña special 1ra,PE1,417,0,3100,0,213379,2026-12-14,1.5,3026,54
 2026-12-15,,R-20215,jeronimo martins,piña special 1ra,PE1,395,0,3100,13,213390,2026-12-14,1.5,3026,54
 2026-12-15,,R-20215,jeronimo martins,piña special 1ra,PE1,398,0,3100,0,213430,2026-12-14,1.5,3026,54
