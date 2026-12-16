@@ -30943,7 +30943,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-16,48243,R-20222,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,572,305,3000,0,213743,2026-12-15,1,3326,78
 2026-12-16,48243,R-20222,Almacenes Éxito S.A. - Medellin,Piña AD1,AD1,598,0,3100,0,213776,2026-12-15,0,3326,78
 2026-12-16,48243,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,422,0,3100,0,213728,2026-12-15,0,3126,78
-2026-12-16,48243,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,517,263,3100,0,213794,2026-12-16,0,,
+2026-12-16,48243,R-20222,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,517,263,3100,0,213794,2026-12-16,0,3126,32
 2026-12-16,,R-20223,reposicion éxito medellin,,PE1,0,150,,0,,,1,,
 2026-12-16,,R-20224,leidy jhoana suaza,piña special 1ra,PE1,564,436,3100,5,213713,2026-12-15,3.0 - 4.0,3126,78
 2026-12-16,,R-20224,leidy jhoana suaza,piña special 1ra,PE1,519,0,3300,0,213689,2026-12-15,1.5 - 2.5,3126,32
@@ -30972,13 +30972,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-16,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,57,0,,445,213785,2026-12-15,3.0 - 4.0,3126,78
 2026-12-16,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,497,0,,0,213780,2026-12-15,3.0 - 4.0,3126,78
 2026-12-16,,,Aldinsen Gonzalez,piña jugos,PJUG,310,0,,0,213788,2026-12-15,3.0 - 4.0,3126,78
-2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,509,0,,0,213624,2026-12-15,3.0 - 4.0,3126,32
-2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,637,0,,12,213726,2026-12-15,3.0 - 4.0,3126,78
-2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,532,0,,0,213641,2026-12-15,3.0 - 4.0,3026,32
-2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,525,0,,0,213702,2026-12-15,3.0 - 4.0,3026,48
-2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,98,0,,0,213656,2026-12-15,3.0 - 4.0,3026,54
-2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,152,0,,25,213583,2026-12-15,3.0 - 4.0,3026,54
-2026-12-16,,,Afrucol S.A.S.,piña special 1ra,PE1,547,0,,0,213849,2026-12-16,3.0 - 4.0,,
+2026-12-16,,R-20227,Afrucol S.A.S.,piña special 1ra,PE1,509,0,,0,213624,2026-12-15,3.0 - 4.0,3126,32
+2026-12-16,,R-20227,Afrucol S.A.S.,piña special 1ra,PE1,637,0,,12,213726,2026-12-15,3.0 - 4.0,3126,78
+2026-12-16,,R-20227,Afrucol S.A.S.,piña special 1ra,PE1,532,0,,0,213641,2026-12-15,3.0 - 4.0,3026,32
+2026-12-16,,R-20227,Afrucol S.A.S.,piña special 1ra,PE1,525,0,,0,213702,2026-12-15,3.0 - 4.0,3026,48
+2026-12-16,,R-20227,Afrucol S.A.S.,piña special 1ra,PE1,98,0,,0,213656,2026-12-15,3.0 - 4.0,3026,54
+2026-12-16,,R-20227,Afrucol S.A.S.,piña special 1ra,PE1,152,0,,25,213583,2026-12-15,3.0 - 4.0,3026,54
+2026-12-16,,R-20227,Afrucol S.A.S.,piña special 1ra,PE1,547,0,,0,213849,2026-12-16,3.0 - 4.0,3126,32
 2026-12-16,,,jeronimo martins,piña special 2da,PE2,407,0,,0,213710,2026-12-15,1.5,3126,78
 2026-12-16,,,jeronimo martins,piña special 2da,PE2,409,0,,0,213757,2026-12-15,1.5,3126,78
 2026-12-16,,,jeronimo martins,piña special 2da,PE2,408,0,,0,213652,2026-12-15,1.5,3026,54
