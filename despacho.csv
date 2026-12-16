@@ -30766,9 +30766,9 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,R-20211,rubiela castro,piña special 2da,PE2,530,0,2200,0,213534,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,R-20211,rubiela castro,piña special 2da,PE2,513,460,2200,0,213510,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,R-20211,rubiela castro,piña special 1ra,PE1,561,439,2400,4,213466,2026-12-14,1.5 - 2.5,3026,54
-2026-12-15,,,carmen susana hoyos,piña special 1ra,PE1,513,0,,0,213442,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,,carmen susana hoyos,piña special 1ra,PE1,565,0,,0,213416,2026-12-14,0.0 - 1.0,3026,54
-2026-12-15,,,carmen susana hoyos,piña special 1ra,PE1,525,197,,8,213456,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,R-20210,carmen susana hoyos,piña special 1ra,PE1,513,0,2700,0,213442,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,R-20210,carmen susana hoyos,piña special 1ra,PE1,565,0,2700,0,213416,2026-12-14,0.0 - 1.0,3026,54
+2026-12-15,,R-20210,carmen susana hoyos,piña special 1ra,PE1,525,197,2700,8,213456,2026-12-14,0.0 - 1.0,3026,54
 2026-12-15,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,186,0,,0,213572,2026-12-14,3.0 - 4.0,3226,77
 2026-12-15,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,33,0,,532,213559,2026-12-14,3.0 - 4.0,3826,83
 2026-12-15,,,Aldinsen Gonzalez,piña jugos,PJUG,430,0,,0,213581,2026-12-14,3.0 - 4.0,3026,54
@@ -30831,13 +30831,21 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,491,0,,0,213671,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,484,0,,0,213601,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,508,0,,0,213618,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,501,0,,0,213588,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,487,0,,0,213682,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,498,0,,0,213691,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,491,0,,0,213614,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,461,0,,0,213632,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,443,0,,0,213674,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,421,0,,0,213606,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,423,0,,0,213620,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,443,0,,0,213690,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,439,0,,0,213692,2026-12-15,1.5 - 2.5,,
+2026-12-15,,,DREAN FOOD CARIBE,piña special baby,PEBAB,436,0,,0,213695,2026-12-15,1.5 - 2.5,,
 2026-12-15,,,jeronimo martins,piña special 1ra,PE1,417,0,,0,213379,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 1ra,PE1,395,0,,13,213390,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 1ra,PE1,398,0,,0,213430,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 2da,PE2,408,0,,0,213392,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 2da,PE2,415,0,,0,213428,2026-12-14,1.5,3026,54
 2026-12-15,,,jeronimo martins,piña special 2da,PE2,404,258,,0,213422,2026-12-14,1.5,3026,54
-2026-12-15,,,jeronimo martins,piña special 2da,PE2,121,40,,0,213376,2026-12-14,1.5,3026,54
+2026-12-15,,,reposicion jeronimo,piña special 2da,PE2,121,40,,0,213376,2026-12-14,1.5,3026,54
