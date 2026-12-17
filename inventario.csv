@@ -217,10 +217,10 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 213977,canastas,2026-12-16,AD1,Piña AD1,0.0 - 1.0,558
 213978,canastas,2026-12-16,AD1,Piña AD1,0.0 - 1.0,554
 213979,canastas,2026-12-16,AD2,Piña AD2,1.5,415
-213980,canastas,2026-12-16,,,,0
-213981,canastas,2026-12-16,,,,0
-213982,canastas,2026-12-16,,,,0
-213983,canastas,2026-12-16,,,,0
+213980,canastas,2026-12-16,ADGUA,Piña ADGUA,0.0 - 1.0,79
+213981,canastas,2026-12-16,AD1,Piña AD1,1.5 - 2.5,510
+213982,canastas,2026-12-16,AD2,Piña AD2,1.5 - 2.5,27
+213983,canastas,2026-12-16,AD2,Piña AD2,0.0 - 1.0,521
 213984,canastas,2026-12-16,,,,0
 213985,canastas,2026-12-16,,,,0
 213986,canastas,2026-12-16,,,,0
