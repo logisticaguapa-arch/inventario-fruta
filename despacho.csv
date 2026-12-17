@@ -30302,7 +30302,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,536,0,1000,0,213176,2026-12-11,3.0 - 4.0,3226,32
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,543,0,1000,0,213000,2026-12-11,3.0 - 4.0,3126,78
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,187,491,1000,40,213022,2026-12-11,3.0 - 4.0,3326,78
-2026-12-11,48178,R-20201,venta empleados,piña special 1ra,PE1,179,0,2200,0,213207,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48262,R-20233,venta empleados,piña special 1ra,PE1,179,0,2200,0,213207,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48124,R-20162,venta empleados,piña special 1ra,PE1,30,0,2200,0,213209,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48125,R-20163,venta empleados,piña special 1ra,PE1,20,0,2200,0,213210,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48126,R-20164,venta empleados,piña special 1ra,PE1,20,0,2200,0,213211,2026-12-11,1.5 - 2.5,3026,54
@@ -31010,7 +31010,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-16,48261,R-20229,jeronimo martins,Piña AD2,AD2,410,0,3200,0,213760,2026-12-15,1.5,3226,77
 2026-12-16,48261,R-20229,jeronimo martins,piña special 2da,PE2,410,0,3200,0,213697,2026-12-15,1.5,3026,32
 2026-12-16,48261,R-20229,jeronimo martins,Piña AD2,AD2,422,241,3200,0,213762,2026-12-15,1.5,3326,78
-2026-12-16,,,reposicion jeronimo,piña special 2da,PE2,153,82,,13,213681,2026-12-15,1.5,3126,32
+2026-12-16,,R-20232,reposicion jeronimo,piña special 2da,PE2,153,82,,13,213681,2026-12-15,1.5,3126,32
 2026-12-16,,,DREAN FOOD CARIBE,piña indstria,PIND,502,0,,0,213887,2026-12-16,1.5 - 2.5,3126,78
 2026-12-16,,,DREAN FOOD CARIBE,piña indstria,PIND,438,0,,0,213804,2026-12-16,1.5 - 2.5,3126,78
 2026-12-16,,,DREAN FOOD CARIBE,piña indstria,PIND,466,0,,0,213899,2026-12-16,1.5 - 2.5,3126,78
@@ -31021,7 +31021,8 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-16,,,DREAN FOOD CARIBE,piña special 3ra,PE3,507,0,,0,213818,2026-12-16,1.5 - 2.5,3126,32
 2026-12-16,,,DREAN FOOD CARIBE,piña special guapita,PEGUA,497,0,,0,213897,2026-12-16,1.5 - 2.5,3126,78
 2026-12-16,,,DREAN FOOD CARIBE,piña special 3ra,PE3,628,0,,0,213944,2026-12-16,3.0 - 4.0,3126,78
-2026-12-17,,,venta empleados,piña special 1ra,PE1,149,0,,0,213995,2026-12-16,1.5 - 2.5,3126,78
-2026-12-17,,,venta empleados,piña special 1ra,PE1,10,0,,0,213996,2026-12-16,1.5 - 2.5,3126,78
-2026-12-17,,,venta empleados,piña special 1ra,PE1,10,0,,0,213997,2026-12-16,1.5 - 2.5,3126,78
-2026-12-17,,,venta empleados,piña special 1ra,PE1,20,0,,0,213998,2026-12-16,1.5 - 2.5,3126,78
+2026-12-16,48264,R-20235,venta empleados,piña special 1ra,PE1,137,0,2200,0,213995,2026-12-16,1.5 - 2.5,3126,78
+2026-12-16,48265,R-20236,venta empleados,piña special 1ra,PE1,10,0,2200,0,213996,2026-12-16,1.5 - 2.5,3126,78
+2026-12-16,48266,R-20237,venta empleados,piña special 1ra,PE1,12,0,2200,0,214000,2026-12-16,1.5 - 2.5,3126,78
+2026-12-16,48267,R-20238,venta empleados,piña special 1ra,PE1,10,0,2200,0,213997,2026-12-16,1.5 - 2.5,3126,78
+2026-12-16,48268,R-20239,venta empleados,piña special 1ra,PE1,20,0,2200,0,213998,2026-12-16,1.5 - 2.5,3126,78
