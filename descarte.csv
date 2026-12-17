@@ -4836,3 +4836,6 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,51,diciembre,2026-12-17,3126,78,canastas,8.0,,8.0,8.0,Muestreo,PE1
 2026,51,diciembre,2026-12-17,3126,32,canastas,2.0,,2.0,2.0,Muestreo,PE2
 2026,51,diciembre,2026-12-17,3126,78,canastas,15.0,,15.0,15.0,Golpe empacadora,PIND
+2026,51,diciembre,2026-12-17,3126,78,canastas,1.0,,1.0,1.0,Muestreo,PEGUA
+2026,51,diciembre,2026-12-17,3126,32,canastas,8.0,,8.0,8.0,Muestreo,PE3
+2026,51,diciembre,2026-12-17,3326,78,canastas,7.0,,7.0,7.0,Golpe Despacho,AD3
