@@ -31040,7 +31040,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-17,48297,R-20243,jeronimo martins,piña special 2da,PE2,410,0,3100,0,213864,2026-12-16,1.5,3126,32
 2026-12-17,48297,R-20243,jeronimo martins,piña special 2da,PE2,407,0,3100,0,213805,2026-12-16,1.5,3126,78
 2026-12-17,48297,R-20243,jeronimo martins,piña special 2da,PE2,418,305,3100,0,213886,2026-12-16,1.5,3126,78
-2026-12-17,,,reposicion jeronimo,piña special 2da,PE2,108,0,,0,213918,2026-12-16,1.5,3126,32
+2026-12-17,,R-20257,reposicion jeronimo,piña special 2da,PE2,108,0,,0,213918,2026-12-16,1.5,3126,32
 2026-12-17,,R-20244,local medellin,,PE1,0,500,3600,0,,,1,,
 2026-12-17,,R-20244,local medellin,,PE2,0,500,3400,0,,,2,,
 2026-12-17,,R-20244,local medellin,piña special 2da,PE2,507,0,3400,0,213815,2026-12-16,0.0 - 1.0,3126,32
@@ -31078,7 +31078,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-17,48298,R-20246,jeronimo martins,piña special 2da,PE2,403,0,3800,0,213834,2026-12-16,1.5,3126,32
 2026-12-17,48298,R-20246,jeronimo martins,piña special 2da,PE2,118,0,3800,0,213932,2026-12-16,1.5,3126,78
 2026-12-17,48298,R-20246,jeronimo martins,Piña AD2,AD2,408,391,3800,0,213969,2026-12-16,1.5,3526,78
-2026-12-17,,,reposicion jeronimo,piña special 2da,PE2,21,88,,0,213905,2026-12-16,1.5,3126,78
+2026-12-17,,R-20257,reposicion jeronimo,piña special 2da,PE2,21,88,,0,213905,2026-12-16,1.5,3126,78
 2026-12-17,48299,R-20248,KARINA BORJA,piña special 3ra,PE3,501,0,1000,4,213904,2026-12-16,0.0 - 1.0,3126,78
 2026-12-17,48299,R-20248,KARINA BORJA,piña special 3ra,PE3,490,0,1000,0,213877,2026-12-16,0.0 - 1.0,3126,78
 2026-12-17,48299,R-20248,KARINA BORJA,piña special 3ra,PE3,499,0,1000,0,213826,2026-12-16,0.0 - 1.0,3126,32
