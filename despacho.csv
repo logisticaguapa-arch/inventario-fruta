@@ -30302,7 +30302,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,536,0,1000,0,213176,2026-12-11,3.0 - 4.0,3226,32
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,543,0,1000,0,213000,2026-12-11,3.0 - 4.0,3126,78
 2026-12-11,48123,R-20161,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,187,491,1000,40,213022,2026-12-11,3.0 - 4.0,3326,78
-2026-12-11,48262,R-20233,venta empleados,piña special 1ra,PE1,179,0,2200,0,213207,2026-12-11,1.5 - 2.5,3026,54
+2026-12-11,48262,R-20233,venta empleados,piña special 1ra,PE1,169,0,2200,0,213207,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48124,R-20162,venta empleados,piña special 1ra,PE1,30,0,2200,0,213209,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48125,R-20163,venta empleados,piña special 1ra,PE1,20,0,2200,0,213210,2026-12-11,1.5 - 2.5,3026,54
 2026-12-11,48126,R-20164,venta empleados,piña special 1ra,PE1,20,0,2200,0,213211,2026-12-11,1.5 - 2.5,3026,54
@@ -31037,17 +31037,19 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-17,49296,R-20242,profruts s.a.s.,Piña AD1,AD1,569,0,3100,0,213970,2026-12-16,0.0 - 1.0,3526,78
 2026-12-17,49296,R-20242,profruts s.a.s.,piña special 1ra,PE1,582,0,3100,0,213800,2026-12-16,0.0 - 1.0,3126,32
 2026-12-17,49296,R-20242,profruts s.a.s.,Piña AD1,AD1,572,316,3100,0,213952,2026-12-16,0.0 - 1.0,3326,78
-2026-12-17,,R-20243,jeronimo martins,piña special 2da,PE2,410,0,3100,0,213864,2026-12-16,1.5,3126,32
-2026-12-17,,R-20243,jeronimo martins,piña special 2da,PE2,407,0,3100,0,213805,2026-12-16,1.5,3126,78
-2026-12-17,,R-20243,jeronimo martins,piña special 2da,PE2,418,305,3100,0,213886,2026-12-16,1.5,3126,78
+2026-12-17,48297,R-20243,jeronimo martins,piña special 2da,PE2,410,0,3100,0,213864,2026-12-16,1.5,3126,32
+2026-12-17,48297,R-20243,jeronimo martins,piña special 2da,PE2,407,0,3100,0,213805,2026-12-16,1.5,3126,78
+2026-12-17,48297,R-20243,jeronimo martins,piña special 2da,PE2,418,305,3100,0,213886,2026-12-16,1.5,3126,78
 2026-12-17,,,reposicion jeronimo,piña special 2da,PE2,108,0,,0,213918,2026-12-16,1.5,3126,32
-2026-12-17,,,local medellin,piña special 2da,PE2,507,0,,0,213815,2026-12-16,0.0 - 1.0,3126,32
-2026-12-17,,,local medellin,piña special 2da,PE2,508,0,,0,213858,2026-12-16,0.0 - 1.0,3126,78
-2026-12-17,,,local medellin,piña special 2da,PE2,510,0,,0,213829,2026-12-16,0.0 - 1.0,3126,32
-2026-12-17,,,local medellin,piña special 2da,PE2,505,470,,0,213901,2026-12-16,0.0 - 1.0,3126,78
-2026-12-17,,,local medellin,piña special 1ra,PE1,558,0,,8,213902,2026-12-16,1.5 - 2.5,3126,78
-2026-12-17,,,local medellin,piña special 1ra,PE1,585,0,,0,213884,2026-12-16,1.5 - 2.5,3126,78
-2026-12-17,,,local medellin,piña special 1ra,PE1,577,280,,0,213893,2026-12-16,1.5 - 2.5,3126,78
+2026-12-17,,R-20244,local medellin,,PE1,0,500,3600,0,,,1,,
+2026-12-17,,R-20244,local medellin,,PE2,0,500,3400,0,,,2,,
+2026-12-17,,R-20244,local medellin,piña special 2da,PE2,507,0,3400,0,213815,2026-12-16,0.0 - 1.0,3126,32
+2026-12-17,,R-20244,local medellin,piña special 2da,PE2,508,0,3400,0,213858,2026-12-16,0.0 - 1.0,3126,78
+2026-12-17,,R-20244,local medellin,piña special 2da,PE2,510,0,3400,0,213829,2026-12-16,0.0 - 1.0,3126,32
+2026-12-17,,R-20244,local medellin,piña special 2da,PE2,505,470,3400,0,213901,2026-12-16,0.0 - 1.0,3126,78
+2026-12-17,,R-20244,local medellin,piña special 1ra,PE1,558,0,3600,8,213902,2026-12-16,1.5 - 2.5,3126,78
+2026-12-17,,R-20244,local medellin,piña special 1ra,PE1,585,0,3600,0,213884,2026-12-16,1.5 - 2.5,3126,78
+2026-12-17,,R-20244,local medellin,piña special 1ra,PE1,577,280,3600,0,213893,2026-12-16,1.5 - 2.5,3126,78
 2026-12-17,,,local sincelejo,piña special 2da,PE2,500,0,,2,213852,2026-12-16,0.0 - 1.0,3126,32
 2026-12-17,,,local sincelejo,piña special 3ra,PE3,493,0,,2,213857,2026-12-16,0.0 - 1.0,3126,78
 2026-12-17,,,local sincelejo,piña special 3ra,PE3,496,11,,0,213851,2026-12-16,0.0 - 1.0,3126,32
