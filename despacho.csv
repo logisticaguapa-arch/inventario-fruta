@@ -31166,10 +31166,11 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-17,48304,R-20255,Aldinsen Gonzalez,piña special baby,PEBAB,377,0,900,0,213937,2026-12-16,0.0 - 1.0,3126,78
 2026-12-17,48304,R-20255,Aldinsen Gonzalez,piña special baby,PEBAB,424,0,900,0,213802,2026-12-16,1.5 - 2.5,3126,78
 2026-12-17,48304,R-20255,Aldinsen Gonzalez,piña special baby,PEBAB,399,0,900,14,213940,2026-12-16,1.5 - 2.5,3126,78
-2026-12-18,,,local apartado,Piña AD1,AD1,571,0,,0,213957,2026-12-16,0.0 - 1.0,3326,78
-2026-12-18,,,local apartado,piña special 1ra,PE1,87,42,,0,213830,2026-12-16,0.0 - 1.0,3126,32
-2026-12-18,,,local apartado,Piña AD2,AD2,521,199,,0,213966,2026-12-16,0.0 - 1.0,3526,78
-2026-12-18,,,local apartado,piña special guapita,PEGUA,502,98,,0,214112,2026-12-17,1.5 - 2.5,3126,78
+2026-12-18,,R-20258,local apartado,Piña AD1,AD1,571,0,3200,0,213957,2026-12-16,0.0 - 1.0,3326,78
+2026-12-18,,R-20258,local apartado,piña special 1ra,PE1,87,42,3200,0,213830,2026-12-16,0.0 - 1.0,3126,32
+2026-12-18,,R-20258,local apartado,Piña AD2,AD2,521,199,3000,0,213966,2026-12-16,0.0 - 1.0,3526,78
+2026-12-18,,R-20258,local apartado,piña special guapita,PEGUA,502,98,2200,0,214112,2026-12-17,1.5 - 2.5,3126,78
+2026-12-18,,R-20258,reposicion éxito barranquilla,,PE1,0,150,,0,,,1,,
 2026-12-18,48305,R-20259,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,542,0,3300,20,214053,2026-12-17,1,3126,78
 2026-12-18,48305,R-20259,Almacenes Éxito S.A. - Barranquilla,Piña AD1,AD1,631,0,3300,0,214091,2026-12-17,1,4026,35
 2026-12-18,48305,R-20259,Almacenes Éxito S.A. - Barranquilla,Piña AD1,AD1,577,0,3300,0,214089,2026-12-17,1,3426,34
@@ -31193,37 +31194,49 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-18,,R-20261,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,577,0,3000,0,214038,2026-12-17,2,3126,78
 2026-12-18,,R-20261,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,549,0,3000,0,214003,2026-12-17,2,3126,78
 2026-12-18,,R-20261,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,567,335,3000,0,214108,2026-12-17,2,3126,78
-2026-12-18,,,local medellin,piña special 3ra,PE3,505,0,,1,214139,2026-12-17,3.0 - 4.0,3126,78
-2026-12-18,,,local medellin,piña special 1ra,PE1,564,36,,2,214047,2026-12-17,1.5 - 2.5,3126,78
-2026-12-18,,,local medellin,piña special 1ra,PE1,246,0,,0,213920,2026-12-16,1.5 - 2.5,3126,32
-2026-12-18,,,local medellin,piña special 1ra,PE1,363,0,,0,213993,2026-12-16,1.5 - 2.5,3126,78
-2026-12-18,,,local medellin,piña special 1ra,PE1,283,38,,0,213935,2026-12-16,1.5 - 2.5,3126,78
-2026-12-18,,,local medellin,piña special 1ra,PE1,574,0,,10,214051,2026-12-17,3.0 - 4.0,3126,78
-2026-12-18,,,local medellin,piña special 1ra,PE1,590,0,,0,214004,2026-12-17,3.0 - 4.0,3126,78
-2026-12-18,,,local medellin,piña special 1ra,PE1,592,0,,0,214010,2026-12-17,3.0 - 4.0,3126,78
-2026-12-18,,,local medellin,piña special 1ra,PE1,592,152,,0,214029,2026-12-17,3.0 - 4.0,3126,78
-2026-12-18,,,local medellin,Piña AD2,AD2,320,7,,0,213979,2026-12-16,1.5,3326,78
-2026-12-18,,,local medellin,piña special 2da,PE2,114,0,,0,214131,2026-12-17,3.0 - 4.0,3126,78
-2026-12-18,,,local medellin,piña special 2da,PE2,72,14,,0,214119,2026-12-17,3.0 - 4.0,3126,78
-2026-12-18,,,local medellin,piña special 3ra,PE3,482,0,,0,213816,2026-12-16,0.0 - 1.0,3126,32
-2026-12-18,,,local medellin,piña special 3ra,PE3,55,36,,0,213946,2026-12-16,0.0 - 1.0,3126,78
-2026-12-18,,,local medellin,Piña AD2,AD2,212,0,,4,214100,2026-12-17,0.0 - 1.0,3426,77
-2026-12-18,,,local medellin,piña special 2da,PE2,500,0,,0,214074,2026-12-17,0.0 - 1.0,3126,78
-2026-12-18,,,local medellin,piña special 2da,PE2,192,0,,0,214135,2026-12-17,0.0 - 1.0,3126,78
-2026-12-18,,,local medellin,piña special 2da,PE2,511,0,,0,213888,2026-12-16,0.0 - 1.0,3126,78
-2026-12-18,,,local medellin,piña special 2da,PE2,40,45,,0,213799,2026-12-16,0.0 - 1.0,3126,32
-2026-12-18,,,Del cultivo L.F. sas,Piña AD1,AD1,576,0,,15,214090,2026-12-17,0.0 - 1.0,3426,34
-2026-12-18,,,Del cultivo L.F. sas,piña special 1ra,PE1,579,0,,0,214062,2026-12-17,0.0 - 1.0,3126,78
-2026-12-18,,,Del cultivo L.F. sas,piña special 1ra,PE1,570,0,,0,214020,2026-12-17,0.0 - 1.0,3126,78
-2026-12-18,,,Del cultivo L.F. sas,Piña AD1,AD1,565,0,,0,214095,2026-12-17,0.0 - 1.0,3326,78
-2026-12-18,,,Del cultivo L.F. sas,piña special 1ra,PE1,551,0,,0,214082,2026-12-17,0.0 - 1.0,3126,78
-2026-12-18,,,Del cultivo L.F. sas,piña special 1ra,PE1,602,0,,0,214120,2026-12-17,0.0 - 1.0,3126,78
-2026-12-18,,,Del cultivo L.F. sas,piña special 1ra,PE1,57,0,,0,213924,2026-12-16,0,3126,32
+2026-12-18,,R-20263,local medellin,piña special 3ra,PE3,505,0,2600,1,214139,2026-12-17,3.0 - 4.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 1ra,PE1,564,36,3400,2,214047,2026-12-17,1.5 - 2.5,3126,78
+2026-12-18,,R-20263,local medellin,piña special 1ra,PE1,246,0,3400,0,213920,2026-12-16,1.5 - 2.5,3126,32
+2026-12-18,,R-20263,local medellin,piña special 1ra,PE1,363,0,3400,0,213993,2026-12-16,1.5 - 2.5,3126,78
+2026-12-18,,R-20263,local medellin,piña special 1ra,PE1,283,38,3400,0,213935,2026-12-16,1.5 - 2.5,3126,78
+2026-12-18,,R-20263,local medellin,piña special 1ra,PE1,574,0,3400,10,214051,2026-12-17,3.0 - 4.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 1ra,PE1,590,0,3400,0,214004,2026-12-17,3.0 - 4.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 1ra,PE1,592,0,3400,0,214010,2026-12-17,3.0 - 4.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 1ra,PE1,592,152,3400,0,214029,2026-12-17,3.0 - 4.0,3126,78
+2026-12-18,,R-20263,local medellin,Piña AD2,AD2,320,7,3200,0,213979,2026-12-16,1.5,3326,78
+2026-12-18,,R-20263,local medellin,,PE2,0,28,3200,0,,,2,,
+2026-12-18,,R-20263,local medellin,piña special 2da,PE2,114,0,3200,0,214131,2026-12-17,3.0 - 4.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 2da,PE2,72,14,3200,0,214119,2026-12-17,3.0 - 4.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 3ra,PE3,482,0,2600,0,213816,2026-12-16,0.0 - 1.0,3126,32
+2026-12-18,,R-20263,local medellin,piña special 3ra,PE3,55,36,2600,0,213946,2026-12-16,0.0 - 1.0,3126,78
+2026-12-18,,R-20263,local medellin,Piña AD2,AD2,212,0,3200,4,214100,2026-12-17,0.0 - 1.0,3426,77
+2026-12-18,,R-20263,local medellin,piña special 2da,PE2,500,0,3200,0,214074,2026-12-17,0.0 - 1.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 2da,PE2,192,0,3200,0,214135,2026-12-17,0.0 - 1.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 2da,PE2,511,0,3200,0,213888,2026-12-16,0.0 - 1.0,3126,78
+2026-12-18,,R-20263,local medellin,piña special 2da,PE2,40,45,3200,0,213799,2026-12-16,0.0 - 1.0,3126,32
+2026-12-18,,R-20262,Del cultivo L.F. sas,Piña AD1,AD1,576,0,3100,15,214090,2026-12-17,0.0 - 1.0,3426,34
+2026-12-18,,R-20262,Del cultivo L.F. sas,piña special 1ra,PE1,579,0,3100,0,214062,2026-12-17,0.0 - 1.0,3126,78
+2026-12-18,,R-20262,Del cultivo L.F. sas,piña special 1ra,PE1,570,0,3100,0,214020,2026-12-17,0.0 - 1.0,3126,78
+2026-12-18,,R-20262,Del cultivo L.F. sas,Piña AD1,AD1,565,0,3100,0,214095,2026-12-17,0.0 - 1.0,3326,78
+2026-12-18,,R-20262,Del cultivo L.F. sas,piña special 1ra,PE1,551,0,3100,0,214082,2026-12-17,0.0 - 1.0,3126,78
+2026-12-18,,R-20262,Del cultivo L.F. sas,piña special 1ra,PE1,602,0,3100,0,214120,2026-12-17,0.0 - 1.0,3126,78
+2026-12-18,,R-20262,Del cultivo L.F. sas,piña special 1ra,PE1,57,0,3100,0,213924,2026-12-16,0,3126,32
 2026-12-18,,,local sincelejo,piña special baby,PEBAB,432,0,,0,213840,2026-12-16,0.0 - 1.0,3126,32
 2026-12-18,,,local sincelejo,piña special baby,PEBAB,85,0,,0,213828,2026-12-16,0.0 - 1.0,3126,32
 2026-12-18,,,local sincelejo,piña special baby,PEBAB,44,19,,0,213961,2026-12-16,0.0 - 1.0,3126,78
+2026-12-18,,,local sincelejo,piña special baby,PEBAB,442,0,,0,214052,2026-12-17,1.5 - 2.5,3126,78
+2026-12-18,,,local sincelejo,piña special baby,PEBAB,162,0,,0,214138,2026-12-17,1.5 - 2.5,3126,78
+2026-12-18,,,local sincelejo,piña special baby,PEBAB,302,0,,0,214084,2026-12-17,1.5 - 2.5,3126,78
+2026-12-18,,,local sincelejo,piña special guapita,PEGUA,478,0,,0,214101,2026-12-17,1.5 - 2.5,3126,78
+2026-12-18,,,local sincelejo,piña special guapita,PEGUA,408,0,,2,214039,2026-12-17,1.5 - 2.5,3126,78
+2026-12-18,,,local sincelejo,piña special guapita,PEGUA,229,0,,0,214134,2026-12-17,1.5 - 2.5,3126,78
 2026-12-18,,,local sincelejo,piña special baby,PEBAB,428,0,,0,213912,2026-12-16,0.0 - 1.0,3126,32
 2026-12-18,,,local sincelejo,piña special baby,PEBAB,372,0,,0,213810,2026-12-16,0.0 - 1.0,3126,78
 2026-12-18,,,local sincelejo,piña special baby,PEBAB,327,0,,0,213975,2026-12-16,1.5 - 2.5,3126,78
 2026-12-18,,,local sincelejo,piña special baby,PEBAB,173,0,,0,213951,2026-12-16,0.0 - 1.0,3126,78
 2026-12-18,,,local sincelejo,piña special baby,PEBAB,182,0,,0,213962,2026-12-16,1.5 - 2.5,3126,78
+2026-12-18,,,local sincelejo,piña special baby,PEBAB,390,128,,0,213819,2026-12-16,0.0 - 1.0,3126,32
+2026-12-18,,,local sincelejo,piña special baby,PEBAB,408,0,,0,213846,2026-12-16,0.0 - 1.0,3126,32
+2026-12-18,,,local sincelejo,piña special baby,PEBAB,280,0,,0,213930,2026-12-16,0.0 - 1.0,3126,78
+2026-12-18,,,local sincelejo,Piña AD2,AD2,426,0,,0,213778,2026-12-15,0.0 - 1.0,3326,78
+2026-12-18,,,local sincelejo,piña special 2da,PE2,484,0,,2,213617,2026-12-15,0.0 - 1.0,3126,32
