@@ -31425,15 +31425,15 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-19,48370,R-20292,Afrucol S.A.S.,piña special 1ra,PE1,518,0,2700,20,213896,2026-12-16,1,3126,78
 2026-12-19,48370,R-20292,Afrucol S.A.S.,piña special 1ra,PE1,493,0,2700,0,213843,2026-12-16,0,3126,32
 2026-12-19,48370,R-20292,Afrucol S.A.S.,piña special 1ra,PE1,142,0,2700,0,213660,2026-12-15,0.0 - 1.0,3026,54
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,578,0,3300,0,214177,2026-12-20,1,3126,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,534,0,3300,0,214165,2026-12-20,1,3126,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,573,0,3300,0,214154,2026-12-20,1,3126,77
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,580,315,3300,0,214169,2026-12-20,1,3126,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,631,0,3400,0,214166,2026-12-20,0,3126,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,561,0,3400,0,214180,2026-12-20,0,3126,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,548,0,3400,0,214172,2026-12-20,0,3126,32
+2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,578,0,3300,0,214177,2026-12-20,1,3226,32
+2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,534,0,3300,0,214165,2026-12-20,1,3226,32
+2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,573,0,3300,0,214154,2026-12-20,1,3226,77
+2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,580,315,3300,0,214169,2026-12-20,1,3226,32
+2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,631,0,3400,0,214166,2026-12-20,0,3226,32
+2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,561,0,3400,0,214180,2026-12-20,0,3226,32
+2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,548,0,3400,0,214172,2026-12-20,0,3226,32
 2026-12-20,,R-20293,reposicion éxito barranquilla,,PE1,0,80,,0,,,1,,
-2026-12-20,,R-20295,jeronimo martins,piña special 2da,PE2,408,0,3800,0,214196,2026-12-20,1.5,3126,77
-2026-12-20,,R-20295,jeronimo martins,piña special 2da,PE2,415,0,3800,0,214181,2026-12-20,1.5,3126,32
-2026-12-20,,R-20295,jeronimo martins,piña special 2da,PE2,418,189,3800,0,214171,2026-12-20,1.5,3126,32
-2026-12-20,,,reposicion jeronimo,piña special 2da,PE2,107,0,,0,214173,2026-12-20,1.5,3126,32
+2026-12-20,48372,R-20295,jeronimo martins,piña special 2da,PE2,408,0,3800,0,214196,2026-12-20,1.5,3226,77
+2026-12-20,48372,R-20295,jeronimo martins,piña special 2da,PE2,415,0,3800,0,214181,2026-12-20,1.5,3226,32
+2026-12-20,48372,R-20295,jeronimo martins,piña special 2da,PE2,418,189,3800,0,214171,2026-12-20,1.5,3226,32
+2026-12-20,,R-20296,reposicion jeronimo,piña special 2da,PE2,107,0,,0,214173,2026-12-20,1.5,3226,32
