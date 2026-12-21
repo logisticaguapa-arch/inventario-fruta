@@ -4874,4 +4874,13 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,51,diciembre,2026-12-19,3126,78,canastas,20.0,,20.0,20.0,Daño por reposo,PE1
 2026,51,diciembre,2026-12-19,3126,78,canastas,20.0,,20.0,20.0,Daño por reposo,PE1
 2026,52,diciembre,2026-12-21,3226,32,canastas,6.0,,6.0,6.0,Muestreo,PE1
-2026,52,diciembre,2026-12-21,3426,77,canastas,40.0,,40.0,40.0,Otros,AD1
+2026,52,diciembre,2026-12-21,3226,77,canastas,3.0,,3.0,3.0,Muestreo,PE1
+2026,52,diciembre,2026-12-21,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PE3
+2026,52,diciembre,2026-12-21,3126,78,canastas,4.0,,4.0,4.0,Muestreo,PEGUA
+2026,52,diciembre,2026-12-21,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PEBAB
+2026,52,diciembre,2026-12-21,3226,77,canastas,3.0,,3.0,3.0,Muestreo,PE3
+2026,52,diciembre,2026-12-21,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PEGUA
+2026,52,diciembre,2026-12-21,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PEGUA
+2026,52,diciembre,2026-12-21,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PE2
+2026,52,diciembre,2026-12-21,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PE1
+2026,52,diciembre,2026-12-21,3226,32,canastas,15.0,,15.0,15.0,Muestreo,PE1
