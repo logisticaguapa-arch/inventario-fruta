@@ -11,7 +11,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214294,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,421
 214300,canastas,2026-12-21,PE2,piña special 2da,1.5,100
 214303,canastas,2026-12-21,PE3,piña special 3ra,0.0 - 1.0,521
-214305,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,512
 214307,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,136
 214312,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,428
 214315,canastas,2026-12-21,PE3,piña special 3ra,0.0 - 1.0,561
@@ -23,7 +22,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214339,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,421
 214343,canastas,2026-12-21,PE3,piña special 3ra,0.0 - 1.0,46
 214345,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,442
-214346,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,473
 214348,canastas,2026-12-21,PE2,piña special 2da,1.5,261
 214350,canastas,2026-12-21,PE2,piña special 2da,1.5,415
 214351,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,351
@@ -34,9 +32,7 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214359,canastas,2026-12-21,PE3,piña special 3ra,0.0 - 1.0,565
 214360,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,57
 214367,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,415
-214368,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,16
 214370,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,287
-214373,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,129
 214377,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,244
 214378,canastas,2026-12-21,PE1,piña special 1ra,0.0 - 1.0,217
 214390,Canastas,2026-12-22,PE2,piña special 2da,1.5,412
@@ -69,14 +65,13 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214427,Canastas,2026-12-22,PIND,piña indstria,1.5 - 2.5,461
 214428,Canastas,2026-12-22,PE2,piña special 2da,1.5,410
 214429,Canastas,2026-12-22,PE1,piña special 1ra,2,557
-214430,Canastas,2026-12-22,,,,0
-214431,Canastas,2026-12-22,,,,0
-214432,Canastas,2026-12-22,,,,0
-214433,Canastas,2026-12-22,,,,0
-214434,Canastas,2026-12-22,,,,0
-214435,Canastas,2026-12-22,,,,0
-214436,Canastas,2026-12-22,,,,0
-214437,Canastas,2026-12-22,,,,0
+214430,Canastas,2026-12-22,PE1,piña special 1ra,2.5,584
+214431,Canastas,2026-12-22,PE2,piña special 2da,1.5,412
+214432,Canastas,2026-12-22,PE1,piña special 1ra,2,567
+214433,Canastas,2026-12-22,PE3,piña special 3ra,0.0 - 1.0,550
+214434,Canastas,2026-12-22,PE1,piña special 1ra,2,566
+214436,Canastas,2026-12-22,PE1,piña special 1ra,2.5,557
+214437,Canastas,2026-12-22,PE1,piña special 1ra,2,558
 214438,Canastas,2026-12-22,,,,0
 214439,Canastas,2026-12-22,,,,0
 214440,Canastas,2026-12-22,,,,0
