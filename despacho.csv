@@ -31606,7 +31606,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-22,,,Aldinsen Gonzalez,piña indstria,PIND,479,0,,0,214318,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,Aldinsen Gonzalez,piña indstria,PIND,389,0,,0,214379,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,Aldinsen Gonzalez,piña jugos,PJUG,170,0,,0,214371,2026-12-21,3.0 - 4.0,3226,32
-2026-12-22,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,85,0,,0,214380,2026-12-21,3.0 - 4.0,3626,7
+2026-12-22,,,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,0,0,,85,214380,2026-12-21,3.0 - 4.0,3626,7
 2026-12-22,,,Aldinsen Gonzalez,piña jugos,PJUG,27,0,,0,214356,2026-12-21,3.0 - 4.0,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special baby,PEBAB,421,0,,0,214332,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special baby,PEBAB,410,117,,1,214325,2026-12-21,1.5 - 2.5,3226,32
@@ -31655,7 +31655,9 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-22,,,jeronimo martins,piña special 2da,PE2,413,0,,0,214330,2026-12-21,1.5,3226,32
 2026-12-22,,,jeronimo martins,piña special 2da,PE2,417,0,,0,214306,2026-12-21,1.5,3226,32
 2026-12-22,,,jeronimo martins,piña special 2da,PE2,418,182,,0,214293,2026-12-21,1.5,3226,32
-2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,545,455,,0,214315,2026-12-21,0.0 - 1.0,3226,32
+2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,545,0,,0,214315,2026-12-21,0.0 - 1.0,3226,32
+2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,509,0,,0,214303,2026-12-21,0.0 - 1.0,3226,32
+2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,556,0,,0,214359,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,507,0,,0,214337,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,354,0,,0,214276,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,311,0,,0,214354,2026-12-21,1.5 - 2.5,3226,32
