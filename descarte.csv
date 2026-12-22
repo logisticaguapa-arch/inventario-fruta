@@ -4890,7 +4890,7 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,52,diciembre,2026-12-21,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PEBAB
 2026,52,diciembre,2026-12-21,3226,32,canastas,35.0,,35.0,35.0,Golpe Despacho,PE3
 2026,52,diciembre,2026-12-21,3226,32,canastas,63.0,,63.0,63.0,Sobre madura campo,PJUG
-2026,52,diciembre,2026-12-22,,,Canastas,7.0,,7.0,7.0,Otros,AL-PEGUA
+2026,52,diciembre,2026-12-22,3226,77,Canastas,7.0,,7.0,7.0,Otros,AL-PEGUA
 2026,52,diciembre,2026-12-22,3226,32,canastas,15.0,,15.0,15.0,Sobre madura campo,PE3
 2026,52,diciembre,2026-12-22,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PE1
 2026,52,diciembre,2026-12-22,3226,32,canastas,2.0,,2.0,2.0,Muestreo,PE2
@@ -4903,4 +4903,4 @@ Anio,Semana,Mes,Fecha,Grupo,Lote,Bin,Bruto,Tara,Neto,DescarteKg,Motivo,Calidad
 2026,52,diciembre,2026-12-22,3226,32,canastas,1.0,,1.0,1.0,Muestreo,PEBAB
 2026,52,diciembre,2026-12-22,3226,32,canastas,2.0,,2.0,2.0,Muestreo,PE3
 2026,52,diciembre,2026-12-22,3226,32,canastas,3.0,,3.0,3.0,Muestreo,PEGUA
-2026,52,diciembre,2026-12-22,,,Canastas,15.0,,15.0,15.0,Muestreo,PE1
+2026,52,diciembre,2026-12-22,3226,77,Canastas,15.0,,15.0,15.0,Muestreo,PE1

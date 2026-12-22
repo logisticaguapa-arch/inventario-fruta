@@ -31425,13 +31425,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-19,48370,R-20292,Afrucol S.A.S.,piña special 1ra,PE1,518,0,2700,20,213896,2026-12-16,1,3126,78
 2026-12-19,48370,R-20292,Afrucol S.A.S.,piña special 1ra,PE1,493,0,2700,0,213843,2026-12-16,0,3126,32
 2026-12-19,48370,R-20292,Afrucol S.A.S.,piña special 1ra,PE1,142,0,2700,0,213660,2026-12-15,0.0 - 1.0,3026,54
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,578,0,3300,0,214177,2026-12-20,1,3226,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,534,0,3300,0,214165,2026-12-20,1,3226,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,573,0,3300,0,214154,2026-12-20,1,3226,77
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,580,315,3300,0,214169,2026-12-20,1,3226,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,631,0,3400,0,214166,2026-12-20,0,3226,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,561,0,3400,0,214180,2026-12-20,0,3226,32
-2026-12-20,48371,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,548,0,3400,0,214172,2026-12-20,0,3226,32
+2026-12-20,48396,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,578,0,3300,0,214177,2026-12-20,1,3226,32
+2026-12-20,48396,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,534,0,3300,0,214165,2026-12-20,1,3226,32
+2026-12-20,48396,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,573,0,3300,0,214154,2026-12-20,1,3226,77
+2026-12-20,48396,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,580,315,3300,0,214169,2026-12-20,1,3226,32
+2026-12-20,48396,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,631,0,3400,0,214166,2026-12-20,0,3226,32
+2026-12-20,48396,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,561,0,3400,0,214180,2026-12-20,0,3226,32
+2026-12-20,48396,R-20294,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,548,0,3400,0,214172,2026-12-20,0,3226,32
 2026-12-20,,R-20293,reposicion éxito barranquilla,,PE1,0,80,,0,,,1,,
 2026-12-20,48372,R-20295,jeronimo martins,piña special 2da,PE2,408,0,3800,0,214196,2026-12-20,1.5,3226,77
 2026-12-20,48372,R-20295,jeronimo martins,piña special 2da,PE2,415,0,3800,0,214181,2026-12-20,1.5,3226,32
@@ -31573,13 +31573,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-21,48385,R-20310,jeronimo martins,piña special 2da,PE2,334,0,3200,0,214155,2026-12-20,1.5,3126,78
 2026-12-21,48385,R-20310,jeronimo martins,piña special 2da,PE2,414,15,3200,0,214333,2026-12-21,1.5,3226,32
 2026-12-21,,R-20311,reposicion jeronimo,,PE2,0,154,,0,,,2,,
-2026-12-22,,,descarte,AL-PEGUA,AL-PEGUA,0,0,,7,214385,2026-12-22,1.5 - 2.5,,
+2026-12-22,,,descarte,AL-PEGUA,AL-PEGUA,0,0,,7,214385,2026-12-22,1.5 - 2.5,3226,77
 2026-12-22,,,descarte,,PE3,0,0,,15,214253,2026-12-20,4,3226,32
 2026-12-22,,R-20314,local apartado,piña special 1ra,PE1,520,0,3200,3,214383,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,R-20314,local apartado,piña special 1ra,PE1,361,19,3200,0,214382,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,R-20314,local apartado,piña special 2da,PE2,489,91,3000,2,214299,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,R-20314,local apartado,,PEGUA,0,350,2200,0,,,2,,
-2026-12-22,,R-20314,local apartado,AL-PEGUA,AL-PEGUA,162,0,2200,0,214384,2026-12-22,1.5 - 2.5,,
+2026-12-22,,R-20314,local apartado,AL-PEGUA,AL-PEGUA,162,0,2200,0,214384,2026-12-22,1.5 - 2.5,3226,77
 2026-12-22,,R-20315,local medellin,piña special 3ra,PE3,486,249,2600,0,214310,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,R-20315,local medellin,piña special 3ra,PE3,287,0,2600,0,214372,2026-12-21,3.0 - 4.0,3226,32
 2026-12-22,,R-20315,local medellin,piña special 2da,PE2,491,0,3200,0,214278,2026-12-21,1.5 - 2.5,3226,32
@@ -31623,23 +31623,23 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-22,,R-20321,local sincelejo,piña special 2da,PE2,507,0,2800,0,214305,2026-12-21,0.0 - 1.0,,
 2026-12-22,,R-20321,local sincelejo,piña special 1ra,PE1,54,0,3000,0,214224,2026-12-20,1.5 - 2.5,3226,32
 2026-12-22,,R-20321,local sincelejo,Piña AD1,AD1,92,0,3000,0,214252,2026-12-20,1.5 - 2.5,3426,77
-2026-12-22,,R-20321,local sincelejo,piña special 1ra,PE1,15,0,3000,0,214410,2026-12-22,1.5 - 2.5,,
+2026-12-22,,R-20321,local sincelejo,piña special 1ra,PE1,15,0,3000,0,214410,2026-12-22,1.5 - 2.5,3226,77
 2026-12-22,,R-20321,local sincelejo,piña special 1ra,PE1,102,0,3000,0,214364,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special 1ra,PE1,48,0,3000,0,214369,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special guapita,PEGUA,471,29,2000,0,214322,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,,,reposicion éxito barranquilla,piña special 1ra,PE1,150,0,,0,214409,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,554,0,,15,214387,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,585,0,,0,214388,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,564,0,,0,214391,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,569,0,,0,214393,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,563,0,,0,214398,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,564,0,,0,214405,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,559,0,,0,214406,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,500,0,,0,214395,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,42,0,,0,214408,2026-12-22,1,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,550,0,,0,214392,2026-12-22,0,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,598,0,,0,214386,2026-12-22,0,,
-2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,592,260,,0,214389,2026-12-22,0,,
+2026-12-22,,,reposicion éxito barranquilla,piña special 1ra,PE1,150,0,,0,214409,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,554,0,,15,214387,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,585,0,,0,214388,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,564,0,,0,214391,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,569,0,,0,214393,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,563,0,,0,214398,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,564,0,,0,214405,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,559,0,,0,214406,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,500,0,,0,214395,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,42,0,,0,214408,2026-12-22,1,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,550,0,,0,214392,2026-12-22,0,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,598,0,,0,214386,2026-12-22,0,3226,77
+2026-12-22,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,592,260,,0,214389,2026-12-22,0,3226,77
 2026-12-22,,,frutysabor,piña special guapita,PEGUA,456,0,,0,214342,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,frutysabor,piña special guapita,PEGUA,456,0,,0,214335,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,frutysabor,piña special guapita,PEGUA,449,0,,0,214279,2026-12-21,1.5 - 2.5,3226,32
@@ -31651,7 +31651,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-22,,,frutysabor,piña special guapita,PEGUA,461,0,,0,214346,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,frutysabor,piña special guapita,PEGUA,8,0,,0,214368,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,frutysabor,piña special guapita,PEGUA,123,0,,0,214373,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,,,frutysabor,piña special guapita,PEGUA,169,0,,0,214435,2026-12-22,1.5 - 2.5,,
+2026-12-22,,,frutysabor,piña special guapita,PEGUA,169,0,,0,214435,2026-12-22,1.5 - 2.5,3226,77
 2026-12-22,,,jeronimo martins,piña special 2da,PE2,413,0,,0,214330,2026-12-21,1.5,3226,32
 2026-12-22,,,jeronimo martins,piña special 2da,PE2,417,0,,0,214306,2026-12-21,1.5,3226,32
 2026-12-22,,,jeronimo martins,piña special 2da,PE2,418,182,,0,214293,2026-12-21,1.5,3226,32
@@ -31660,8 +31660,16 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,556,390,,0,214359,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,507,0,,0,214337,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,,KARINA BORJA,piña special 3ra,PE3,478,15,,0,214327,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,,,local apartado,piña special 2da,PE2,520,0,,0,214423,2026-12-22,0.0 - 1.0,3226,77
+2026-12-22,,,local apartado,piña special 1ra,PE1,132,0,,0,214468,2026-12-22,0.0 - 1.0,3226,32
+2026-12-22,,,local apartado,piña special 1ra,PE1,565,0,,0,214450,2026-12-22,1.5 - 2.5,3226,32
+2026-12-22,,,local apartado,piña special 1ra,PE1,129,0,,0,214467,2026-12-22,1.5 - 2.5,3226,32
 2026-12-22,,,cartagena,piña special 2da,PE2,344,0,,0,214351,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,,cartagena,piña special 2da,PE2,477,0,,0,214324,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,,cartagena,piña special 2da,PE2,495,0,,0,214316,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,,cartagena,piña special 2da,PE2,244,0,,0,214377,2026-12-21,0.0 - 1.0,3226,32
 2026-12-22,,,cartagena,piña special 2da,PE2,423,0,,0,214357,2026-12-21,0.0 - 1.0,3226,32
+2026-12-22,,,cartagena,piña special 2da,PE2,503,0,,0,214273,2026-12-21,0.0 - 1.0,3226,32
+2026-12-22,,,cartagena,piña special 2da,PE2,56,0,,0,214360,2026-12-21,0.0 - 1.0,3226,32
+2026-12-22,,,cartagena,piña special 2da,PE2,515,0,,0,214401,2026-12-22,0.0 - 1.0,3226,77
+2026-12-22,,,cartagena,piña special 2da,PE2,420,0,,0,214475,2026-12-22,0.0 - 1.0,3226,32
