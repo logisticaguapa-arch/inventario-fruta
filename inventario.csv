@@ -30,7 +30,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214296,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,427
 214297,canastas,2026-12-21,PIND,piña indstria,1.5 - 2.5,475
 214298,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,454
-214299,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,501
 214300,canastas,2026-12-21,PE2,piña special 2da,1.5,423
 214301,canastas,2026-12-21,PE2,piña special 2da,1.5 - 2.5,496
 214303,canastas,2026-12-21,PE3,piña special 3ra,0.0 - 1.0,521
@@ -82,7 +81,7 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214365,canastas,2026-12-21,PIND,piña indstria,1.5 - 2.5,541
 214366,canastas,2026-12-21,PE1,piña special 1ra,3.0 - 4.0,50
 214367,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,415
-214368,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,366
+214368,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,16
 214369,canastas,2026-12-21,PE1,piña special 1ra,0.0 - 1.0,53
 214370,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,287
 214371,canastas,2026-12-21,PE1,piña special 1ra,4,173
@@ -91,10 +90,20 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214374,canastas,2026-12-21,PE2,piña special 2da,1.5 - 2.5,408
 214375,canastas,2026-12-21,PE1,piña special 1ra,1.5 - 2.5,186
 214376,canastas,2026-12-21,PE2,piña special 2da,3.0 - 4.0,97
-214377,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,335
-214378,canastas,2026-12-21,PE1,piña special 1ra,0.0 - 1.0,536
+214377,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,244
+214378,canastas,2026-12-21,PE1,piña special 1ra,0.0 - 1.0,517
 214379,canastas,2026-12-21,PIND,piña indstria,1.5 - 2.5,394
 214380,canastas,2026-12-21,AD-PJUG,AD-piña jugos,3.0 - 4.0,87
 214381,canastas,2026-12-21,PE1,piña special 1ra,1.5 - 2.5,181
-214382,canastas,2026-12-21,PE1,piña special 1ra,0.0 - 1.0,367
-214383,canastas,2026-12-21,PE1,piña special 1ra,0.0 - 1.0,530
+214386,Canastas,2026-12-22,,,,0
+214387,Canastas,2026-12-22,,,,0
+214388,Canastas,2026-12-22,,,,0
+214389,Canastas,2026-12-22,,,,0
+214390,Canastas,2026-12-22,,,,0
+214391,Canastas,2026-12-22,,,,0
+214392,Canastas,2026-12-22,,,,0
+214393,Canastas,2026-12-22,,,,0
+214394,Canastas,2026-12-22,,,,0
+214395,Canastas,2026-12-22,,,,0
+214396,Canastas,2026-12-22,,,,0
+214397,Canastas,2026-12-22,,,,0
