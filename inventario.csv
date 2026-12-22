@@ -9,20 +9,16 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214281,canastas,2026-12-21,PE2,piña special 2da,1.5,419
 214285,canastas,2026-12-21,PE3,piña special 3ra,1.5 - 2.5,243
 214294,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,421
-214298,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,454
 214300,canastas,2026-12-21,PE2,piña special 2da,1.5,100
 214303,canastas,2026-12-21,PE3,piña special 3ra,0.0 - 1.0,521
 214305,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,512
 214307,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,136
-214311,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,524
 214312,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,428
 214315,canastas,2026-12-21,PE3,piña special 3ra,0.0 - 1.0,561
 214316,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,506
-214319,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,297
 214324,canastas,2026-12-21,PE2,piña special 2da,0.0 - 1.0,487
 214327,canastas,2026-12-21,PE3,piña special 3ra,1.5 - 2.5,499
 214328,canastas,2026-12-21,PE1,piña special 1ra,0.0 - 1.0,528
-214331,canastas,2026-12-21,PEGUA,piña special guapita,1.5 - 2.5,478
 214337,canastas,2026-12-21,PE3,piña special 3ra,1.5 - 2.5,519
 214339,canastas,2026-12-21,PEBAB,piña special baby,1.5 - 2.5,421
 214343,canastas,2026-12-21,PE3,piña special 3ra,0.0 - 1.0,46
@@ -69,10 +65,10 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214423,Canastas,2026-12-22,PE2,piña special 2da,0.0 - 1.0,522
 214424,Canastas,2026-12-22,PEGUA,piña special guapita,1.5 - 2.5,508
 214425,Canastas,2026-12-22,PE1,piña special 1ra,2,565
-214426,Canastas,2026-12-22,,,,0
-214427,Canastas,2026-12-22,,,,0
-214428,Canastas,2026-12-22,,,,0
-214429,Canastas,2026-12-22,,,,0
+214426,Canastas,2026-12-22,PEBAB,piña special baby,1.5 - 2.5,476
+214427,Canastas,2026-12-22,PIND,piña indstria,1.5 - 2.5,461
+214428,Canastas,2026-12-22,PE2,piña special 2da,1.5,410
+214429,Canastas,2026-12-22,PE1,piña special 1ra,2,557
 214430,Canastas,2026-12-22,,,,0
 214431,Canastas,2026-12-22,,,,0
 214432,Canastas,2026-12-22,,,,0
