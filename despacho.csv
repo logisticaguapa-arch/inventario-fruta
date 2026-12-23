@@ -31697,17 +31697,17 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,560,122,3000,0,214434,2026-12-22,1,3226,77
 2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,554,446,3100,0,214412,2026-12-22,0.5,3226,77
 2026-12-23,,R-20331,reposicion éxito medellin,,PE1,0,150,,0,,,1,,
-2026-12-23,,,local sincelejo,piña special guapita,PEGUA,563,0,,4,214469,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,local sincelejo,piña special guapita,PEGUA,481,0,,0,214444,2026-12-22,1.5 - 2.5,3226,77
-2026-12-23,,,local sincelejo,piña special guapita,PEGUA,459,0,,0,214454,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,local sincelejo,piña special guapita,PEGUA,497,0,,0,214424,2026-12-22,1.5 - 2.5,3226,77
-2026-12-23,,,local sincelejo,piña special 3ra,PE3,466,0,,4,214476,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,local sincelejo,piña special 3ra,PE3,509,0,,0,214446,2026-12-22,1.5 - 2.5,3226,77
-2026-12-23,,,local sincelejo,piña special 3ra,PE3,408,0,,0,214474,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,local sincelejo,piña special 3ra,PE3,500,500,,3,214466,2026-12-22,0.0 - 1.0,3226,32
-2026-12-23,,,local sincelejo,piña special 2da,PE2,512,0,,2,214473,2026-12-22,3.0 - 4.0,3226,32
-2026-12-23,,,local sincelejo,piña special baby,PEBAB,457,0,,0,214457,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,local sincelejo,piña special baby,PEBAB,433,110,,0,214451,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20335,local sincelejo,piña special guapita,PEGUA,563,0,2000,4,214469,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20335,local sincelejo,piña special guapita,PEGUA,481,0,2000,0,214444,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,R-20335,local sincelejo,piña special guapita,PEGUA,459,0,2000,0,214454,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20335,local sincelejo,piña special guapita,PEGUA,497,0,2000,0,214424,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,R-20335,local sincelejo,piña special 3ra,PE3,466,0,2400,4,214476,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20335,local sincelejo,piña special 3ra,PE3,509,0,2400,0,214446,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,R-20335,local sincelejo,piña special 3ra,PE3,408,0,2400,0,214474,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20335,local sincelejo,piña special 3ra,PE3,500,500,2400,3,214466,2026-12-22,0.0 - 1.0,3226,32
+2026-12-23,,R-20335,local sincelejo,piña special 2da,PE2,512,0,2800,2,214473,2026-12-22,3.0 - 4.0,3226,32
+2026-12-23,,R-20335,local sincelejo,piña special baby,PEBAB,457,0,1500,0,214457,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20335,local sincelejo,piña special baby,PEBAB,433,110,1500,0,214451,2026-12-22,1.5 - 2.5,3226,32
 2026-12-23,,R-20333,jeronimo martins,piña special 2da,PE2,416,0,3800,0,214419,2026-12-22,1.5,3226,77
 2026-12-23,,R-20333,jeronimo martins,piña special 2da,PE2,416,0,3800,0,214394,2026-12-22,1.5,3226,77
 2026-12-23,,R-20333,jeronimo martins,piña special 2da,PE2,417,181,3800,0,214403,2026-12-22,1.5,3226,77
@@ -31739,9 +31739,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,127,0,,0,214307,2026-12-21,1.5 - 2.5,3226,32
 2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,400,0,,0,214367,2026-12-21,1.5 - 2.5,3226,32
 2026-12-23,,,descarte,piña jugos,PJUG,0,0,,35,214477,2026-12-22,3.0 - 4.0,3226,32
-2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,51,0,,0,214355,2026-12-21,0.0 - 1.0,3226,32
-2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,37,0,,0,214343,2026-12-21,0.0 - 1.0,3226,32
-2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,309,0,,0,214354,2026-12-21,1.5 - 2.5,3226,32
-2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,355,0,,0,214276,2026-12-21,1.5 - 2.5,3226,32
-2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,216,0,,0,214285,2026-12-21,1.5 - 2.5,3226,32
-2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,540,0,,0,214443,2026-12-22,0.0 - 1.0,3226,77
+2026-12-23,,R-20336,KARINA BORJA,piña special 3ra,PE3,51,0,,0,214355,2026-12-21,0.0 - 1.0,3226,32
+2026-12-23,,R-20336,KARINA BORJA,piña special 3ra,PE3,37,0,,0,214343,2026-12-21,0.0 - 1.0,3226,32
+2026-12-23,,R-20336,KARINA BORJA,piña special 3ra,PE3,309,0,,0,214354,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20336,KARINA BORJA,piña special 3ra,PE3,355,0,,0,214276,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20336,KARINA BORJA,piña special 3ra,PE3,216,0,,0,214285,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20336,KARINA BORJA,piña special 3ra,PE3,540,0,,0,214443,2026-12-22,0.0 - 1.0,3226,77
+2026-12-23,,R-20336,KARINA BORJA,piña special 3ra,PE3,459,0,,0,214416,2026-12-22,0.0 - 1.0,3226,77
+2026-12-23,,R-20336,KARINA BORJA,piña special 3ra,PE3,33,0,,0,214433,2026-12-22,0.0 - 1.0,3226,77
+2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,558,0,,0,214411,2026-12-22,2,3226,77
+2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,556,0,,0,214425,2026-12-22,2,3226,77
