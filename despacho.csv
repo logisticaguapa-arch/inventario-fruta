@@ -31601,13 +31601,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-22,,,descarte,piña special 2da,PE2,0,0,,17,214362,2026-12-21,4,3226,32
 2026-12-22,,,descarte,piña special 2da,PE2,0,0,,70,214255,2026-12-20,4,3226,32
 2026-12-22,,,descarte,piña special 2da,PE2,0,0,,100,214148,2026-12-17,3.0 - 4.0,3126,78
-2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,535,0,1700,0,214365,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,465,0,1700,0,214297,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,479,0,1700,0,214318,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,389,0,1700,0,214379,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña jugos,PJUG,170,0,1500,0,214371,2026-12-21,3.0 - 4.0,3226,32
-2026-12-22,47397,R-20323,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,0,0,1500,85,214380,2026-12-21,3.0 - 4.0,3626,7
-2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña jugos,PJUG,27,0,1500,0,214356,2026-12-21,3.0 - 4.0,3226,32
+2026-12-22,48397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,535,0,1700,0,214365,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,48397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,465,0,1700,0,214297,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,48397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,479,0,1700,0,214318,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,48397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,389,0,1700,0,214379,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,48397,R-20323,Aldinsen Gonzalez,piña jugos,PJUG,170,0,1500,0,214371,2026-12-21,3.0 - 4.0,3226,32
+2026-12-22,48397,R-20323,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,0,0,1500,85,214380,2026-12-21,3.0 - 4.0,3626,7
+2026-12-22,48397,R-20323,Aldinsen Gonzalez,piña jugos,PJUG,27,0,1500,0,214356,2026-12-21,3.0 - 4.0,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special baby,PEBAB,421,0,1500,0,214332,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special baby,PEBAB,410,117,1500,1,214325,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special 3ra,PE3,90,0,2400,0,214220,2026-12-20,0.0 - 1.0,3226,32
@@ -31743,3 +31743,5 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,37,0,,0,214343,2026-12-21,0.0 - 1.0,3226,32
 2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,309,0,,0,214354,2026-12-21,1.5 - 2.5,3226,32
 2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,355,0,,0,214276,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,216,0,,0,214285,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,540,0,,0,214443,2026-12-22,0.0 - 1.0,3226,77
