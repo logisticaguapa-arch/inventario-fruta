@@ -31601,13 +31601,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-22,,,descarte,piña special 2da,PE2,0,0,,17,214362,2026-12-21,4,3226,32
 2026-12-22,,,descarte,piña special 2da,PE2,0,0,,70,214255,2026-12-20,4,3226,32
 2026-12-22,,,descarte,piña special 2da,PE2,0,0,,100,214148,2026-12-17,3.0 - 4.0,3126,78
-2026-12-22,47398,R-20323,Aldinsen Gonzalez,piña indstria,PIND,535,0,1700,0,214365,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,47398,R-20323,Aldinsen Gonzalez,piña indstria,PIND,465,0,1700,0,214297,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,47398,R-20323,Aldinsen Gonzalez,piña indstria,PIND,479,0,1700,0,214318,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,47398,R-20323,Aldinsen Gonzalez,piña indstria,PIND,389,0,1700,0,214379,2026-12-21,1.5 - 2.5,3226,32
-2026-12-22,47398,R-20323,Aldinsen Gonzalez,piña jugos,PJUG,170,0,1500,0,214371,2026-12-21,3.0 - 4.0,3226,32
-2026-12-22,47398,R-20323,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,0,0,1500,85,214380,2026-12-21,3.0 - 4.0,3626,7
-2026-12-22,47398,R-20323,Aldinsen Gonzalez,piña jugos,PJUG,27,0,1500,0,214356,2026-12-21,3.0 - 4.0,3226,32
+2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,535,0,1700,0,214365,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,465,0,1700,0,214297,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,479,0,1700,0,214318,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña indstria,PIND,389,0,1700,0,214379,2026-12-21,1.5 - 2.5,3226,32
+2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña jugos,PJUG,170,0,1500,0,214371,2026-12-21,3.0 - 4.0,3226,32
+2026-12-22,47397,R-20323,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,0,0,1500,85,214380,2026-12-21,3.0 - 4.0,3626,7
+2026-12-22,47397,R-20323,Aldinsen Gonzalez,piña jugos,PJUG,27,0,1500,0,214356,2026-12-21,3.0 - 4.0,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special baby,PEBAB,421,0,1500,0,214332,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special baby,PEBAB,410,117,1500,1,214325,2026-12-21,1.5 - 2.5,3226,32
 2026-12-22,,R-20321,local sincelejo,piña special 3ra,PE3,90,0,2400,0,214220,2026-12-20,0.0 - 1.0,3226,32
@@ -31708,9 +31708,9 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,,,local sincelejo,piña special 2da,PE2,512,0,,2,214473,2026-12-22,3.0 - 4.0,3226,32
 2026-12-23,,,local sincelejo,piña special baby,PEBAB,457,0,,0,214457,2026-12-22,1.5 - 2.5,3226,32
 2026-12-23,,,local sincelejo,piña special baby,PEBAB,433,110,,0,214451,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,jeronimo martins,piña special 2da,PE2,416,0,,0,214419,2026-12-22,1.5,3226,77
-2026-12-23,,,jeronimo martins,piña special 2da,PE2,416,0,,0,214394,2026-12-22,1.5,3226,77
-2026-12-23,,,jeronimo martins,piña special 2da,PE2,417,310,,0,214403,2026-12-22,1.5,3226,77
+2026-12-23,,R-20333,jeronimo martins,piña special 2da,PE2,416,0,3800,0,214419,2026-12-22,1.5,3226,77
+2026-12-23,,R-20333,jeronimo martins,piña special 2da,PE2,416,0,3800,0,214394,2026-12-22,1.5,3226,77
+2026-12-23,,R-20333,jeronimo martins,piña special 2da,PE2,417,181,3800,0,214403,2026-12-22,1.5,3226,77
 2026-12-23,,,descarte,piña special 2da,PE2,0,0,,16,214470,2026-12-22,4,3226,32
 2026-12-23,,,jeronimo martins,piña special 2da,PE2,415,0,,0,214350,2026-12-21,1.5,3226,32
 2026-12-23,,,jeronimo martins,piña special 2da,PE2,419,0,,0,214281,2026-12-21,1.5,3226,32
@@ -31721,18 +31721,25 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,,,jeronimo martins,piña special 2da,PE2,261,240,,0,214348,2026-12-21,1.5,3226,32
 2026-12-23,,,reposicion jeronimo,piña special 2da,PE2,162,0,,0,214439,2026-12-22,1.5,3226,77
 2026-12-23,,,reposicion jeronimo,piña special 2da,PE2,106,11,,0,214402,2026-12-22,1.5,3226,77
-2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,425,0,,0,214455,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,232,0,,0,214480,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,471,0,,0,214426,2026-12-22,1.5 - 2.5,3226,77
-2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,294,0,,0,214463,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,carmen susana hoyos,piña special guapita,PEGUA,474,0,,3,214415,2026-12-22,1.5 - 2.5,3226,77
-2026-12-23,,,carmen susana hoyos,piña special guapita,PEGUA,475,0,,0,214448,2026-12-22,1.5 - 2.5,3226,77
-2026-12-23,,,carmen susana hoyos,piña special guapita,PEGUA,44,0,,0,214460,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,carmen susana hoyos,piña special guapita,PEGUA,527,0,,0,214462,2026-12-22,1.5 - 2.5,3226,32
-2026-12-23,,,carmen susana hoyos,piña special 3ra,PE3,573,0,,1,214483,2026-12-22,3.0 - 4.0,3226,32
-2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,424,0,,2,214312,2026-12-21,1.5 - 2.5,3226,32
-2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,399,0,,4,214294,2026-12-21,1.5 - 2.5,3226,32
-2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,432,0,,0,214345,2026-12-21,1.5 - 2.5,3226,32
-2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,414,0,,0,214274,2026-12-21,1.5 - 2.5,3226,32
-2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,412,0,,0,214339,2026-12-21,1.5 - 2.5,3226,32
-2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,280,0,,0,214370,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,425,0,1000,0,214455,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,232,0,1000,0,214480,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,471,0,1000,0,214426,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,294,0,1000,0,214463,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special guapita,PEGUA,474,0,,3,214415,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,R-20334,carmen susana hoyos,piña special guapita,PEGUA,475,0,,0,214448,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,R-20334,carmen susana hoyos,piña special guapita,PEGUA,44,0,,0,214460,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special guapita,PEGUA,527,0,,0,214462,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special 3ra,PE3,573,0,,1,214483,2026-12-22,3.0 - 4.0,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,424,0,,2,214312,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,399,0,,4,214294,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,432,0,,0,214345,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,414,0,,0,214274,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,412,0,,0,214339,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,280,0,,0,214370,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,127,0,,0,214307,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,R-20334,carmen susana hoyos,piña special baby,PEBAB,400,0,,0,214367,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,descarte,piña jugos,PJUG,0,0,,35,214477,2026-12-22,3.0 - 4.0,3226,32
+2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,51,0,,0,214355,2026-12-21,0.0 - 1.0,3226,32
+2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,37,0,,0,214343,2026-12-21,0.0 - 1.0,3226,32
+2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,309,0,,0,214354,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,KARINA BORJA,piña special 3ra,PE3,355,0,,0,214276,2026-12-21,1.5 - 2.5,3226,32
