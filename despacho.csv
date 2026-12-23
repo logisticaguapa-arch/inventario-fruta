@@ -31688,11 +31688,51 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-22,,R-20327,cartagena,piña special 1ra,PE1,160,0,3200,0,214471,2026-12-22,3.0 - 4.0,3226,32
 2026-12-22,,R-20327,cartagena,piña special 3ra,PE3,425,0,2600,0,214479,2026-12-22,0.0 - 1.0,3226,32
 2026-12-22,,R-20327,cartagena,piña special 3ra,PE3,508,67,2600,0,214400,2026-12-22,0.0 - 1.0,3226,77
-2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,556,0,,20,214452,2026-12-22,2,3226,32
-2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,560,0,,0,214432,2026-12-22,2,3226,77
-2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,568,0,,0,214422,2026-12-22,2,3226,77
-2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,544,0,,0,214440,2026-12-22,2,3226,77
-2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,541,0,,0,214458,2026-12-22,2,3226,32
-2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,549,0,,0,214459,2026-12-22,2,3226,32
-2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,560,122,,0,214434,2026-12-22,2,3226,77
-2026-12-23,,,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,554,446,,0,214412,2026-12-22,2.5,3226,77
+2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,556,0,3000,20,214452,2026-12-22,1,3226,32
+2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,560,0,3000,0,214432,2026-12-22,1,3226,77
+2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,568,0,3000,0,214422,2026-12-22,1,3226,77
+2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,544,0,3000,0,214440,2026-12-22,1,3226,77
+2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,541,0,3000,0,214458,2026-12-22,1,3226,32
+2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,549,0,3000,0,214459,2026-12-22,1,3226,32
+2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,560,122,3000,0,214434,2026-12-22,1,3226,77
+2026-12-23,,R-20230,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,554,446,3100,0,214412,2026-12-22,0.5,3226,77
+2026-12-23,,R-20331,reposicion éxito medellin,,PE1,0,150,,0,,,1,,
+2026-12-23,,,local sincelejo,piña special guapita,PEGUA,563,0,,4,214469,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,local sincelejo,piña special guapita,PEGUA,481,0,,0,214444,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,,local sincelejo,piña special guapita,PEGUA,459,0,,0,214454,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,local sincelejo,piña special guapita,PEGUA,497,0,,0,214424,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,,local sincelejo,piña special 3ra,PE3,466,0,,4,214476,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,local sincelejo,piña special 3ra,PE3,509,0,,0,214446,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,,local sincelejo,piña special 3ra,PE3,408,0,,0,214474,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,local sincelejo,piña special 3ra,PE3,500,500,,3,214466,2026-12-22,0.0 - 1.0,3226,32
+2026-12-23,,,local sincelejo,piña special 2da,PE2,512,0,,2,214473,2026-12-22,3.0 - 4.0,3226,32
+2026-12-23,,,local sincelejo,piña special baby,PEBAB,457,0,,0,214457,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,local sincelejo,piña special baby,PEBAB,433,110,,0,214451,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,416,0,,0,214419,2026-12-22,1.5,3226,77
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,416,0,,0,214394,2026-12-22,1.5,3226,77
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,417,310,,0,214403,2026-12-22,1.5,3226,77
+2026-12-23,,,descarte,piña special 2da,PE2,0,0,,16,214470,2026-12-22,4,3226,32
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,415,0,,0,214350,2026-12-21,1.5,3226,32
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,419,0,,0,214281,2026-12-21,1.5,3226,32
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,421,0,,0,214277,2026-12-21,1.5,3226,32
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,418,0,,0,214270,2026-12-21,1.5,3226,32
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,421,0,,0,214272,2026-12-21,1.5,3226,32
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,100,0,,0,214300,2026-12-21,1.5,3226,32
+2026-12-23,,,jeronimo martins,piña special 2da,PE2,261,240,,0,214348,2026-12-21,1.5,3226,32
+2026-12-23,,,reposicion jeronimo,piña special 2da,PE2,162,0,,0,214439,2026-12-22,1.5,3226,77
+2026-12-23,,,reposicion jeronimo,piña special 2da,PE2,106,11,,0,214402,2026-12-22,1.5,3226,77
+2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,425,0,,0,214455,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,232,0,,0,214480,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,471,0,,0,214426,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,R-20332,hugo miguel jimenez,piña special baby,PEBAB,294,0,,0,214463,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,carmen susana hoyos,piña special guapita,PEGUA,474,0,,3,214415,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,,carmen susana hoyos,piña special guapita,PEGUA,475,0,,0,214448,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,,carmen susana hoyos,piña special guapita,PEGUA,44,0,,0,214460,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,carmen susana hoyos,piña special guapita,PEGUA,527,0,,0,214462,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,,,carmen susana hoyos,piña special 3ra,PE3,573,0,,1,214483,2026-12-22,3.0 - 4.0,3226,32
+2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,424,0,,2,214312,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,399,0,,4,214294,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,432,0,,0,214345,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,414,0,,0,214274,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,412,0,,0,214339,2026-12-21,1.5 - 2.5,3226,32
+2026-12-23,,,carmen susana hoyos,piña special baby,PEBAB,280,0,,0,214370,2026-12-21,1.5 - 2.5,3226,32
