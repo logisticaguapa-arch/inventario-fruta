@@ -31757,11 +31757,24 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,48422,R-20340,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,558,114,3000,0,214445,2026-12-22,2,3226,77
 2026-12-23,48422,R-20340,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,545,0,3100,0,214436,2026-12-22,2.5,3226,77
 2026-12-23,48422,R-20340,Almacenes Éxito S.A. - Medellin,piña special 1ra,PE1,567,88,3100,0,214420,2026-12-22,2.5,3226,77
-2026-12-23,,R-20339,Almacenes Éxito S.A. - Medellin,,PE1,0,100,,0,,,2,,
-2026-12-23,,,jeronimo martins,piña special 2da,PE2,421,0,,0,214413,2026-12-22,1.5,3226,77
-2026-12-23,,,jeronimo martins,piña special 2da,PE2,413,46,,0,214438,2026-12-22,1.5,3226,77
-2026-12-23,,,jeronimo martins,piña special 2da,PE2,365,0,,0,214449,2026-12-22,1.5,3226,32
-2026-12-23,,,jeronimo martins,piña special 2da,PE2,408,107,,13,214453,2026-12-22,1.5,3226,32
-2026-12-23,,,Aldinsen Gonzalez,piña indstria,PIND,452,0,,0,214427,2026-12-22,1.5 - 2.5,3226,77
-2026-12-23,,,Aldinsen Gonzalez,piña indstria,PIND,491,0,,0,214442,2026-12-22,1.5 - 2.5,3226,77
-2026-12-23,,,Aldinsen Gonzalez,piña indstria,PIND,460,0,,0,214447,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,,R-20339,Almacenes Éxito S.A. - Medellin,,PE1,0,100,3200,0,,,2,,
+2026-12-23,,R-20342,jeronimo martins,piña special 2da,PE2,421,0,3200,0,214413,2026-12-22,1.5,3226,77
+2026-12-23,,R-20342,jeronimo martins,piña special 2da,PE2,413,46,3200,0,214438,2026-12-22,1.5,3226,77
+2026-12-23,48424,R-20343,jeronimo martins,piña special 2da,PE2,365,0,3200,0,214449,2026-12-22,1.5,3226,32
+2026-12-23,48424,R-20343,jeronimo martins,piña special 2da,PE2,408,107,3200,13,214453,2026-12-22,1.5,3226,32
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,452,0,1700,0,214427,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,491,0,1700,0,214442,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,460,0,1700,0,214447,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,494,0,1700,0,214407,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,389,0,1700,0,214464,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,276,0,1700,0,214461,2026-12-22,1.5 - 2.5,3226,32
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,456,0,1700,0,214396,2026-12-22,1.5 - 2.5,3226,77
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña jugos,PJUG,34,0,1500,0,214472,2026-12-22,3.0 - 4.0,3226,32
+2026-12-23,48423,R-20341,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,473,0,1500,0,214484,2026-12-22,3.0 - 4.0,4026,82
+2026-12-23,,,Aldinsen Gonzalez,piña special guapita,PEGUA,232,0,,0,214485,2026-12-22,1.5 - 2.5,,
+2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,573,0,,0,214404,2026-12-22,2.5,3226,77
+2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,183,0,,0,214397,2026-12-22,2.5,3226,77
+2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,41,0,,0,214430,2026-12-22,2.5,3226,77
+2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,57,0,,0,214437,2026-12-22,2,3226,77
+2026-12-23,,,Aldinsen Gonzalez,piña special 2da,PE2,406,0,,0,214441,2026-12-22,1.5,3226,77
+2026-12-23,,,Aldinsen Gonzalez,piña special 2da,PE2,404,0,,0,214431,2026-12-22,1.5,3226,77
