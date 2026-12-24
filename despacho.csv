@@ -31711,6 +31711,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,48417,R-20333,jeronimo martins,piña special 2da,PE2,416,0,3800,0,214419,2026-12-22,1.5,3226,77
 2026-12-23,48417,R-20333,jeronimo martins,piña special 2da,PE2,416,0,3800,0,214394,2026-12-22,1.5,3226,77
 2026-12-23,48417,R-20333,jeronimo martins,piña special 2da,PE2,417,181,3800,0,214403,2026-12-22,1.5,3226,77
+2026-12-23,,R-20344,reposicion jeronimo,,PE2,0,129,,0,,,2,,
 2026-12-23,,,descarte,piña special 2da,PE2,0,0,,16,214470,2026-12-22,4,3226,32
 2026-12-23,,R-20338,cortesia,,PE1,0,115,,0,,,2.5,,
 2026-12-23,48418,R-20337,jeronimo martins,piña special 2da,PE2,415,0,3100,0,214350,2026-12-21,1.5,3226,32
@@ -31720,8 +31721,8 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,48418,R-20337,jeronimo martins,piña special 2da,PE2,421,0,3100,0,214272,2026-12-21,1.5,3226,32
 2026-12-23,48418,R-20337,jeronimo martins,piña special 2da,PE2,100,0,3100,0,214300,2026-12-21,1.5,3226,32
 2026-12-23,48418,R-20337,jeronimo martins,piña special 2da,PE2,261,240,3100,0,214348,2026-12-21,1.5,3226,32
-2026-12-23,,,reposicion jeronimo,piña special 2da,PE2,162,0,,0,214439,2026-12-22,1.5,3226,77
-2026-12-23,,,reposicion jeronimo,piña special 2da,PE2,106,11,,0,214402,2026-12-22,1.5,3226,77
+2026-12-23,,R-20344,reposicion jeronimo,piña special 2da,PE2,162,0,,0,214439,2026-12-22,1.5,3226,77
+2026-12-23,,R-20344,reposicion jeronimo,piña special 2da,PE2,106,11,,0,214402,2026-12-22,1.5,3226,77
 2026-12-23,48419,R-20332,hugo miguel jimenez,piña special baby,PEBAB,425,0,1000,0,214455,2026-12-22,1.5 - 2.5,3226,32
 2026-12-23,48419,R-20332,hugo miguel jimenez,piña special baby,PEBAB,232,0,1000,0,214480,2026-12-22,1.5 - 2.5,3226,32
 2026-12-23,48419,R-20332,hugo miguel jimenez,piña special baby,PEBAB,471,0,1000,0,214426,2026-12-22,1.5 - 2.5,3226,77
@@ -31762,6 +31763,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,,R-20342,jeronimo martins,piña special 2da,PE2,413,46,3200,0,214438,2026-12-22,1.5,3226,77
 2026-12-23,48424,R-20343,jeronimo martins,piña special 2da,PE2,365,0,3200,0,214449,2026-12-22,1.5,3226,32
 2026-12-23,48424,R-20343,jeronimo martins,piña special 2da,PE2,408,107,3200,13,214453,2026-12-22,1.5,3226,32
+2026-12-23,,R-20344,reposicion jeronimo,,PE2,0,152,,0,,,2,,
 2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,452,0,1700,0,214427,2026-12-22,1.5 - 2.5,3226,77
 2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,491,0,1700,0,214442,2026-12-22,1.5 - 2.5,3226,77
 2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,460,0,1700,0,214447,2026-12-22,1.5 - 2.5,3226,77
@@ -31778,3 +31780,4 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,57,0,,0,214437,2026-12-22,2,3226,77
 2026-12-23,,,Aldinsen Gonzalez,piña special 2da,PE2,406,0,,0,214441,2026-12-22,1.5,3226,77
 2026-12-23,,,Aldinsen Gonzalez,piña special 2da,PE2,404,0,,0,214431,2026-12-22,1.5,3226,77
+2026-12-23,,,Aldinsen Gonzalez,piña special 2da,PE2,403,0,,0,214390,2026-12-22,1.5,3226,77
