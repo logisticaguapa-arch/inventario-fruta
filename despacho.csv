@@ -31773,11 +31773,15 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña indstria,PIND,456,0,1700,0,214396,2026-12-22,1.5 - 2.5,3226,77
 2026-12-23,48423,R-20341,Aldinsen Gonzalez,piña jugos,PJUG,34,0,1500,0,214472,2026-12-22,3.0 - 4.0,3226,32
 2026-12-23,48423,R-20341,Aldinsen Gonzalez,AD-piña jugos,AD-PJUG,473,0,1500,0,214484,2026-12-22,3.0 - 4.0,4026,82
-2026-12-23,,,Aldinsen Gonzalez,piña special guapita,PEGUA,232,0,,0,214485,2026-12-22,1.5 - 2.5,,
-2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,573,0,,0,214404,2026-12-22,2.5,3226,77
-2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,183,0,,0,214397,2026-12-22,2.5,3226,77
-2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,41,0,,0,214430,2026-12-22,2.5,3226,77
-2026-12-23,,,Aldinsen Gonzalez,piña special 1ra,PE1,57,0,,0,214437,2026-12-22,2,3226,77
-2026-12-23,,,Aldinsen Gonzalez,piña special 2da,PE2,406,0,,0,214441,2026-12-22,1.5,3226,77
-2026-12-23,,,Aldinsen Gonzalez,piña special 2da,PE2,404,0,,0,214431,2026-12-22,1.5,3226,77
-2026-12-23,,,Aldinsen Gonzalez,piña special 2da,PE2,403,0,,0,214390,2026-12-22,1.5,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special guapita,PEGUA,232,0,900,0,214485,2026-12-22,1.5 - 2.5,,
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 1ra,PE1,573,0,3100,0,214404,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 1ra,PE1,183,0,3100,0,214397,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 1ra,PE1,41,0,3100,0,214430,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 1ra,PE1,57,0,3100,0,214437,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,406,0,2900,0,214441,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,404,0,2900,0,214431,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,403,0,2900,0,214390,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,409,0,2900,0,214399,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,454,0,2900,0,214456,2026-12-22,1,3226,32
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,407,0,2900,0,214421,2026-12-22,1,3226,77
+2026-12-23,28425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,140,0,2900,0,214428,2026-12-22,1,3226,77
