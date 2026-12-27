@@ -22,7 +22,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214513,Canastas,2026-12-27,PE1,piña special 1ra,3.0 - 4.0,608
 214514,Canastas,2026-12-27,PEBAB,piña special baby,1.5 - 2.5,445
 214515,Canastas,2026-12-27,PIND,piña indstria,1.5 - 2.5,456
-214516,Canastas,2026-12-27,PE1,piña special 1ra,0.0 - 1.0,572
 214517,Canastas,2026-12-27,PE1,piña special 1ra,1,559
 214519,Canastas,2026-12-27,PE3,piña special 3ra,3.0 - 4.0,506
 214520,Canastas,2026-12-27,PEGUA,piña special guapita,1.5 - 2.5,487
@@ -38,7 +37,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214530,Canastas,2026-12-27,PE1,piña special 1ra,0,551
 214534,Canastas,2026-12-27,PE1,piña special 1ra,1,587
 214535,Canastas,2026-12-27,PEBAB,piña special baby,1.5 - 2.5,434
-214536,Canastas,2026-12-27,PE1,piña special 1ra,0.0 - 1.0,601
 214537,Canastas,2026-12-27,PIND,piña indstria,1.5 - 2.5,531
 214538,Canastas,2026-12-27,PE1,piña special 1ra,1.5 - 2.5,602
 214539,Canastas,2026-12-27,PE2,piña special 2da,3.0 - 4.0,511
@@ -64,15 +62,12 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214574,Canastas,2026-12-27,PE1,piña special 1ra,3.0 - 4.0,628
 214575,Canastas,2026-12-27,PE2,piña special 2da,1.5,427
 214576,Canastas,2026-12-27,PE1,piña special 1ra,2,582
-214577,Canastas,2026-12-27,PE1,piña special 1ra,0.0 - 1.0,595
-214578,Canastas,2026-12-27,,,,0
-214579,Canastas,2026-12-27,,,,0
-214580,Canastas,2026-12-27,,,,0
-214581,Canastas,2026-12-27,,,,0
-214582,Canastas,2026-12-27,,,,0
-214583,Canastas,2026-12-27,,,,0
-214584,Canastas,2026-12-27,,,,0
-214585,Canastas,2026-12-27,,,,0
+214579,Canastas,2026-12-27,PE1,piña special 1ra,3.0 - 4.0,528
+214580,Canastas,2026-12-27,PE2,piña special 2da,1.5 - 2.5,505
+214582,Canastas,2026-12-27,PE1,piña special 1ra,2,587
+214583,Canastas,2026-12-27,PE2,piña special 2da,0.0 - 1.0,503
+214584,Canastas,2026-12-27,PEGUA,piña special guapita,1.5 - 2.5,480
+214585,Canastas,2026-12-27,PE1,piña special 1ra,3.0 - 4.0,617
 214586,Canastas,2026-12-27,,,,0
 214587,Canastas,2026-12-27,,,,0
 214588,Canastas,2026-12-27,,,,0
