@@ -2,9 +2,7 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214504,Canastas,2026-12-27,PE2,piña special 2da,1.5,427
 214507,Canastas,2026-12-27,PE2,piña special 2da,1.5 - 2.5,189
 214527,Canastas,2026-12-27,PEGUA,piña special guapita,1.5 - 2.5,7
-214529,Canastas,2026-12-27,PE3,piña special 3ra,3.0 - 4.0,493
 214547,Canastas,2026-12-27,PEGUA,piña special guapita,1.5 - 2.5,161
-214550,Canastas,2026-12-27,PE3,piña special 3ra,3.0 - 4.0,469
 214553,Canastas,2026-12-27,PE2,piña special 2da,1.5,428
 214563,Canastas,2026-12-27,PE2,piña special 2da,1.5,424
 214575,Canastas,2026-12-27,PE2,piña special 2da,1.5,427
@@ -15,8 +13,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214598,Canastas,2026-12-27,PE2,piña special 2da,1.5,286
 214602,Canastas,2026-12-27,PE2,piña special 2da,1.5 - 2.5,238
 214608,Canastas,2026-12-27,PEGUA,piña special guapita,1.5 - 2.5,150
-214612,Canastas,2026-12-27,PE2,piña special 2da,3.0 - 4.0,447
-214613,Canastas,2026-12-27,PE3,piña special 3ra,3.0 - 4.0,462
 214623,Canastas,2026-12-27,PE1,piña special 1ra,2.5,227
 214625,Canastas,2026-12-28,PEGUA,piña special guapita,1.5 - 2.5,455
 214626,Canastas,2026-12-28,PEBAB,piña special baby,1.5 - 2.5,400
@@ -47,15 +43,13 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214658,Canastas,2026-12-28,PE1,piña special 1ra,2,595
 214659,Canastas,2026-12-28,PE1,piña special 1ra,2,560
 214660,Canastas,2026-12-28,PE1,piña special 1ra,2.5,541
-214661,Canastas,2026-12-28,,,,0
-214662,Canastas,2026-12-28,,,,0
-214663,Canastas,2026-12-28,,,,0
-214664,Canastas,2026-12-28,,,,0
-214665,Canastas,2026-12-28,,,,0
-214666,Canastas,2026-12-28,,,,0
-214667,Canastas,2026-12-28,,,,0
-214668,Canastas,2026-12-28,,,,0
-214669,Canastas,2026-12-28,,,,0
+214661,Canastas,2026-12-28,PE1,piña special 1ra,2,597
+214662,Canastas,2026-12-28,PE2,piña special 2da,1.5,407
+214663,Canastas,2026-12-28,PE2,piña special 2da,1.5,400
+214664,Canastas,2026-12-28,PE1,piña special 1ra,2,570
+214666,Canastas,2026-12-28,PE1,piña special 1ra,2.5,545
+214667,Canastas,2026-12-28,PE1,piña special 1ra,2,566
+214668,Canastas,2026-12-28,PE3,piña special 3ra,0.0 - 1.0,491
 214670,Canastas,2026-12-28,,,,0
 214671,Canastas,2026-12-28,,,,0
 214672,Canastas,2026-12-28,,,,0
