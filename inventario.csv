@@ -52,7 +52,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214680,Canastas,2026-12-28,PE2,piña special 2da,1.5,411
 214681,Canastas,2026-12-28,PE1,piña special 1ra,2,586
 214682,Canastas,2026-12-28,PE2,piña special 2da,1.5,407
-214683,Canastas,2026-12-28,PE1,piña special 1ra,2,569
 214684,Canastas,2026-12-28,PE1,piña special 1ra,2,595
 214685,Canastas,2026-12-28,PE1,piña special 1ra,2,542
 214686,Canastas,2026-12-28,PE1,piña special 1ra,2.5,572
@@ -62,12 +61,12 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214691,Canastas,2026-12-28,PE1,piña special 1ra,2,589
 214692,Canastas,2026-12-28,PE1,piña special 1ra,2.5,525
 214693,Canastas,2026-12-28,PE1,piña special 1ra,2,547
-214694,Canastas,2026-12-28,,,,0
-214695,Canastas,2026-12-28,,,,0
-214696,Canastas,2026-12-28,,,,0
-214697,Canastas,2026-12-28,,,,0
-214698,Canastas,2026-12-28,,,,0
-214699,Canastas,2026-12-28,,,,0
+214694,Canastas,2026-12-28,PE1,piña special 1ra,2,585
+214695,Canastas,2026-12-28,PE1,piña special 1ra,2,574
+214696,Canastas,2026-12-28,PE1,piña special 1ra,2,546
+214697,Canastas,2026-12-28,PE1,piña special 1ra,2.5,514
+214698,Canastas,2026-12-28,PE2,piña special 2da,1.5,417
+214699,Canastas,2026-12-28,PE1,piña special 1ra,2,589
 214700,Canastas,2026-12-28,,,,0
 214701,Canastas,2026-12-28,,,,0
 214702,Canastas,2026-12-28,,,,0
