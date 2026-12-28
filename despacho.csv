@@ -31785,27 +31785,27 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-23,48425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,454,0,2900,0,214456,2026-12-22,1,3226,32
 2026-12-23,48425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,407,0,2900,0,214421,2026-12-22,1,3226,77
 2026-12-23,48425,R-20345,Aldinsen Gonzalez,piña special 2da,PE2,140,0,2900,0,214428,2026-12-22,1,3226,77
-2026-12-27,,,jeronimo martins,piña special 2da,PE2,418,0,3800,0,214532,2026-12-27,1.5,3226,32
-2026-12-27,,,jeronimo martins,piña special 2da,PE2,422,0,3800,0,214533,2026-12-27,1.5,3226,32
-2026-12-27,,,jeronimo martins,piña special 2da,PE2,445,145,3800,0,214490,2026-12-27,1.5,3226,77
+2026-12-27,,R-20346,jeronimo martins,piña special 2da,PE2,418,0,3800,0,214532,2026-12-27,1.5,3226,32
+2026-12-27,,R-20346,jeronimo martins,piña special 2da,PE2,422,0,3800,0,214533,2026-12-27,1.5,3226,32
+2026-12-27,,R-20346,jeronimo martins,piña special 2da,PE2,445,145,3800,0,214490,2026-12-27,1.5,3226,77
 2026-12-27,,,reposicion jeronimo,piña special 2da,PE2,172,0,,0,214509,2026-12-27,1.5,3226,32
-2026-12-27,,,local sincelejo,piña special 2da,PE2,494,0,,0,214551,2026-12-27,0.0 - 1.0,3226,77
-2026-12-27,,,local sincelejo,piña special 2da,PE2,506,0,,0,214491,2026-12-27,0.0 - 1.0,3226,77
-2026-12-27,,,local sincelejo,piña special 3ra,PE3,500,0,,0,214561,2026-12-27,0.0 - 1.0,3226,32
-2026-12-27,,,local sincelejo,piña special 3ra,PE3,502,0,,0,214503,2026-12-27,0.0 - 1.0,3226,32
-2026-12-27,,,local sincelejo,piña special 3ra,PE3,498,0,,0,214518,2026-12-27,0.0 - 1.0,3226,77
-2026-12-27,,,local sincelejo,piña special 1ra,PE1,604,0,,0,214543,2026-12-27,0.0 - 1.0,3226,77
-2026-12-27,,,local sincelejo,piña special 1ra,PE1,146,0,,0,214567,2026-12-27,0.0 - 1.0,3226,77
-2026-12-27,,,local sincelejo,piña special 1ra,PE1,596,154,,0,214544,2026-12-27,1.5 - 2.5,3226,77
-2026-12-27,,,local sincelejo,piña special 1ra,PE1,597,0,,0,214545,2026-12-27,0.0 - 1.0,3226,77
-2026-12-27,,,local sincelejo,piña special 1ra,PE1,153,0,,0,214572,2026-12-27,0.0 - 1.0,3226,77
-2026-12-27,,,local sincelejo,piña special 1ra,PE1,553,197,,0,214554,2026-12-27,1.5 - 2.5,3226,77
-2026-12-27,,,local sincelejo,piña special 3ra,PE3,496,0,,0,214552,2026-12-27,1.5 - 2.5,3226,77
-2026-12-27,,,local sincelejo,piña special 3ra,PE3,493,0,,0,214531,2026-12-27,1.5 - 2.5,3226,32
-2026-12-27,,,local sincelejo,piña special 3ra,PE3,511,0,,0,214573,2026-12-27,0.0 - 1.0,3226,77
-2026-12-27,,,local sincelejo,piña special guapita,PEGUA,471,0,,0,214505,2026-12-27,1.5 - 2.5,3226,32
-2026-12-27,,,local sincelejo,piña special guapita,PEGUA,482,0,,0,214499,2026-12-27,1.5 - 2.5,3226,77
-2026-12-27,,,local sincelejo,piña special guapita,PEGUA,485,0,,0,214548,2026-12-27,1.5 - 2.5,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 2da,PE2,494,0,2800,0,214551,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 2da,PE2,506,0,2800,0,214491,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 3ra,PE3,500,0,2400,0,214561,2026-12-27,0.0 - 1.0,3226,32
+2026-12-27,,R-20347,local sincelejo,piña special 3ra,PE3,502,0,2400,0,214503,2026-12-27,0.0 - 1.0,3226,32
+2026-12-27,,R-20347,local sincelejo,piña special 3ra,PE3,498,0,2400,0,214518,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 1ra,PE1,604,0,3000,0,214543,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 1ra,PE1,146,0,3000,0,214567,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 1ra,PE1,596,154,3000,0,214544,2026-12-27,1.5 - 2.5,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 1ra,PE1,597,0,3000,0,214545,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 1ra,PE1,153,0,3000,0,214572,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 1ra,PE1,553,197,3000,0,214554,2026-12-27,1.5 - 2.5,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 3ra,PE3,496,0,2400,0,214552,2026-12-27,1.5 - 2.5,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special 3ra,PE3,493,0,2400,0,214531,2026-12-27,1.5 - 2.5,3226,32
+2026-12-27,,R-20347,local sincelejo,piña special 3ra,PE3,511,0,2400,0,214573,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special guapita,PEGUA,471,0,2000,0,214505,2026-12-27,1.5 - 2.5,3226,32
+2026-12-27,,R-20347,local sincelejo,piña special guapita,PEGUA,482,0,2000,0,214499,2026-12-27,1.5 - 2.5,3226,77
+2026-12-27,,R-20347,local sincelejo,piña special guapita,PEGUA,485,0,2000,0,214548,2026-12-27,1.5 - 2.5,3226,77
 2026-12-27,,,cartagena,piña special 1ra,PE1,578,0,,0,214569,2026-12-27,0.0 - 1.0,3226,77
 2026-12-27,,,cartagena,piña special 1ra,PE1,604,0,,0,214571,2026-12-27,0.0 - 1.0,3226,77
 2026-12-27,,,cartagena,piña special 1ra,PE1,589,0,,0,214558,2026-12-27,0.0 - 1.0,3226,32
@@ -31816,3 +31816,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-27,,,cartagena,piña special 1ra,PE1,591,0,,0,214581,2026-12-27,0.0 - 1.0,3226,77
 2026-12-27,,,cartagena,piña special 1ra,PE1,595,0,,0,214536,2026-12-27,0.0 - 1.0,3226,32
 2026-12-27,,,cartagena,piña special 1ra,PE1,566,0,,0,214578,2026-12-27,1.5 - 2.5,3226,77
+2026-12-27,,,cartagena,piña special 1ra,PE1,580,0,,0,214511,2026-12-27,1.5 - 2.5,3226,32
+2026-12-27,,,cartagena,piña special 1ra,PE1,588,47,,0,214508,2026-12-27,1.5 - 2.5,3226,32
+2026-12-27,,,cartagena,piña special 2da,PE2,503,0,,0,214583,2026-12-27,0.0 - 1.0,3226,77
+2026-12-27,,,cartagena,piña special 2da,PE2,503,0,,0,214570,2026-12-27,0.0 - 1.0,3226,77
