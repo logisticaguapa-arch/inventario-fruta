@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
 <title>Inventario Fruta — Agrícola Guapa</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -19,78 +18,32 @@ header h1 span{color:#64748b;font-size:.8rem;font-weight:400;margin-left:8px}
 .upd strong{display:block;color:#94a3b8;font-size:.82rem}
 
 /* ── KPIs ── */
-.kpis{display:flex;gap:12px;padding:16px 24px;flex-wrap:wrap}
-.kpi{flex:1;min-width:160px;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px 22px;box-shadow:0 1px 3px rgba(0,0,0,0.07)}
-.kpi .v{font-size:2.4rem;font-weight:800;line-height:1;color:#1e293b}
-.kpi .l{font-size:.85rem;color:#475569;margin-top:6px;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
-.kpi .sub{font-size:1rem;color:#64748b;margin-top:8px;font-weight:700}
+.kpis{display:flex;gap:10px;padding:14px 24px;flex-wrap:wrap}
+.kpi{flex:1;min-width:130px;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.07)}
+.kpi .v{font-size:1.6rem;font-weight:800;line-height:1;color:#1e293b}
+.kpi .l{font-size:.68rem;color:#475569;margin-top:4px;text-transform:uppercase;letter-spacing:.05em;font-weight:600}
 .kpi.urg .v{color:#dc2626}
-.kpi-doble{flex:1.7;min-width:280px}
-.urg-doble-grid{display:flex;gap:26px;margin-top:8px;flex-wrap:wrap}
-.urg-doble-item .v{font-size:2.1rem}
-.urg-doble-item .sub{margin-top:4px}
 .kpi.ok  .v{color:#16a34a}
 .kpi.inf .v{color:#1d4ed8}
 .kpi.def .v{color:#1e293b}
 
 /* ── Views ── */
-.views{display:flex;gap:10px;padding:0 24px 14px;flex-wrap:wrap}
-.vbtn{padding:10px 20px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;color:#64748b;font-size:1rem;cursor:pointer;font-weight:700;font-family:inherit;transition:all .15s}
+.views{display:flex;gap:8px;padding:0 24px 12px;flex-wrap:wrap}
+.vbtn{padding:7px 16px;border:1px solid #e2e8f0;border-radius:7px;background:#fff;color:#64748b;font-size:.8rem;cursor:pointer;font-weight:600;font-family:inherit;transition:all .15s}
 .vbtn.active{background:#22c55e;color:#0f1923;border-color:#22c55e}
 .vbtn:hover:not(.active){background:#f1f5f9;color:#1e293b}
 
 /* ── Filters ── */
-.bar{padding:0 24px 14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;position:relative}
-.breset{padding:9px 18px;background:#fff;color:#64748b;border:1px solid #e2e8f0;border-radius:7px;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit}
+.bar{padding:0 24px 12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bar select{padding:6px 10px;border:1px solid #e2e8f0;border-radius:6px;background:#fff;color:#1e293b;font-size:.78rem;cursor:pointer;font-family:inherit}
+.bar select:focus{outline:none;border-color:#22c55e}
+.breset{padding:6px 14px;background:#fff;color:#64748b;border:1px solid #e2e8f0;border-radius:6px;font-size:.78rem;cursor:pointer;font-family:inherit}
 .breset:hover{color:#1e293b;border-color:#94a3b8}
 
-/* ── Multi-select desplegable ── */
-.msel{position:relative}
-.msel-btn{padding:9px 14px;border:1px solid #e2e8f0;border-radius:7px;background:#fff;color:#1e293b;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:10px;min-width:170px;justify-content:space-between}
-.msel-btn:hover{border-color:#94a3b8}
-.msel.open .msel-btn{border-color:#22c55e}
-.msel-label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:220px}
-.msel-arrow{color:#94a3b8;font-size:.75rem}
-.msel-panel{display:none;position:absolute;top:calc(100% + 6px);left:0;z-index:50;background:#fff;border:1px solid #e2e8f0;border-radius:9px;box-shadow:0 8px 24px rgba(0,0,0,0.12);padding:6px;min-width:230px;max-height:280px;overflow-y:auto}
-.msel.open .msel-panel{display:block}
-.msel-panel label{display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:6px;font-size:.88rem;font-weight:600;color:#1e293b;cursor:pointer;white-space:nowrap}
-.msel-panel label:hover{background:#f1f5f9}
-.msel-panel input[type=checkbox]{width:16px;height:16px;accent-color:#22c55e;cursor:pointer;flex-shrink:0}
-.msel-panel .msel-empty{padding:8px 9px;color:#94a3b8;font-size:.85rem}
-.msel-actions{display:flex;gap:6px;padding:2px 2px 8px;margin-bottom:6px;border-bottom:1px solid #f1f5f9}
-.msel-actions button{flex:1;padding:6px 8px;border:1px solid #e2e8f0;border-radius:6px;background:#f8fafc;color:#475569;font-size:.78rem;font-weight:700;cursor:pointer;font-family:inherit}
-.msel-actions button:hover{background:#f1f5f9;color:#1e293b;border-color:#94a3b8}
-.msel-search{position:sticky;top:0;z-index:1;width:100%;box-sizing:border-box;padding:8px 10px;margin-bottom:6px;border:1px solid #e2e8f0;border-radius:6px;font-size:.85rem;font-family:inherit;background:#fff;color:#1e293b}
-.msel-search:focus{outline:none;border-color:#22c55e}
-/* Filtro de fecha estilo Power BI: arbol Año > Semana > Fecha dentro del mismo desplegable */
-.fecha-node{display:flex;align-items:center;gap:7px;padding:6px 9px;border-radius:6px}
-.fecha-node:hover{background:#f1f5f9}
-.fecha-node label{display:flex;align-items:center;gap:9px;cursor:pointer;font-size:.88rem;font-weight:700;color:#1e293b;white-space:nowrap}
-.fecha-node input[type=checkbox]{width:16px;height:16px;accent-color:#22c55e;cursor:pointer;flex-shrink:0}
-.fecha-toggle{cursor:pointer;width:14px;display:inline-block;color:#64748b;font-size:.7rem;user-select:none;flex-shrink:0}
-.fecha-hijos{padding-left:15px;border-left:1px dashed #e2e8f0;margin-left:7px}
-.fecha-hijos-dias label{font-weight:600;padding:7px 9px}
-.fecha4{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
-.fecha4-item{display:flex;flex-direction:column;gap:4px}
-.fecha4-lbl{font-size:.72rem;font-weight:800;color:#94a3b8;text-transform:uppercase;letter-spacing:.04em;padding-left:2px}
-.fecha4 .msel-btn{min-width:140px;padding:11px 14px;border-radius:12px;font-size:1rem;font-weight:800;color:#0f172a}
-.fecha4 .msel-label{max-width:150px}
-.cliente-esp-badge{display:inline-block;background:#7c3aed;color:#fff;font-size:.62rem;font-weight:800;padding:1px 7px;border-radius:10px;margin-left:6px;vertical-align:middle;letter-spacing:.3px}
-
-/* ── Selector de fecha (Facturacion) ── */
-.fact-date-wrap{display:flex;flex-direction:column;gap:3px}
-.fact-date-label{font-size:.68rem;color:#64748b;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.fact-date-input{padding:8px 12px;border:1px solid #e2e8f0;border-radius:7px;background:#fff;color:#1e293b;font-size:.95rem;font-weight:600;font-family:inherit;cursor:pointer}
-.fact-date-input:hover{border-color:#94a3b8}
-
-/* ── Botones de exportar ── */
-.bexport{padding:9px 16px;background:#1e293b;color:#fff;border:1px solid #1e293b;border-radius:7px;font-size:.9rem;font-weight:700;cursor:pointer;font-family:inherit;transition:background .15s}
-.bexport:hover{background:#334155}
-
 /* ── Legend ── */
-.legend{display:flex;gap:18px;flex-wrap:wrap;padding:0 24px 16px;align-items:center}
-.leg{display:flex;align-items:center;gap:8px;font-size:.92rem;font-weight:600;color:#334155}
-.leg-dot{width:18px;height:18px;border-radius:50%;flex-shrink:0;border:2px solid rgba(255,255,255,0.1)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;padding:0 24px 14px;align-items:center}
+.leg{display:flex;align-items:center;gap:6px;font-size:.73rem;color:#64748b}
+.leg-dot{width:14px;height:14px;border-radius:50%;flex-shrink:0;border:2px solid rgba(255,255,255,0.1)}
 
 .content{padding:0 24px 32px}
 
@@ -98,25 +51,25 @@ header h1 span{color:#64748b;font-size:.8rem;font-weight:400;margin-left:8px}
 /* VERDE */
 .c-verde-bg   {background:#f0fdf4;background-image:none}
 .c-verde-hdr  {background:#166534;color:#fff}
-.c-verde-txt  {color:#15803d;font-weight:800}
+.c-verde-txt  {color:#fff;font-weight:700}
 .c-verde-badge{background:#22c55e;color:#052e16;padding:2px 10px;border-radius:20px;font-size:.68rem;font-weight:700}
 .c-verde-card {background:#fff;border:1px solid #86efac;border-left:4px solid #16a34a}
 .c-verde-cell {background:#16a34a;color:#fff;font-weight:700}
 .pina-verde{}
 
-/* PINTONA - AMARILLO VIBRANTE */
+/* PINTONA - AMARILLO */
 .c-pintona-bg   {background:#fefce8;background-image:none}
-.c-pintona-hdr  {background:#eab308;color:#422006}
-.c-pintona-txt  {color:#a16207;font-weight:800}
-.c-pintona-badge{background:#eab308;color:#422006;padding:2px 10px;border-radius:20px;font-size:.68rem;font-weight:700}
-.c-pintona-card {background:#fff;border:1px solid #fde68a;border-left:4px solid #eab308}
-.c-pintona-cell {background:#eab308;color:#422006;font-weight:700}
+.c-pintona-hdr  {background:#854d0e;color:#fff}
+.c-pintona-txt  {color:#fff;font-weight:700}
+.c-pintona-badge{background:#fbbf24;color:#1c1a00;padding:2px 10px;border-radius:20px;font-size:.68rem;font-weight:700}
+.c-pintona-card {background:#fff;border:1px solid #fde047;border-left:4px solid #ca8a04}
+.c-pintona-cell {background:#ca8a04;color:#fff;font-weight:700}
 .pina-pintona{}
 
-/* MADURA - NARANJA OSCURO */
+/* MADURA - NARANJA */
 .c-madura-bg   {background:#fff7ed;background-image:none}
-.c-madura-hdr  {background:#ea580c;color:#fff}
-.c-madura-txt  {color:#c2410c;font-weight:800}
+.c-madura-hdr  {background:#c2410c;color:#fff}
+.c-madura-txt  {color:#fff;font-weight:700}
 .c-madura-badge{background:#f97316;color:#fff;padding:2px 10px;border-radius:20px;font-size:.68rem;font-weight:700}
 .c-madura-card {background:#fff;border:1px solid #fdba74;border-left:4px solid #ea580c}
 .c-madura-cell {background:#ea580c;color:#fff;font-weight:700}
@@ -133,7 +86,6 @@ header h1 span{color:#64748b;font-size:.8rem;font-weight:400;margin-left:8px}
 .horas-ok{background:#14532d;color:#86efac;padding:3px 10px;border-radius:20px;font-size:.68rem;font-weight:700}
 .dia-kg{margin-left:auto;font-size:.8rem;color:rgba(255,255,255,0.75)}
 .dia-kg strong{color:#fff}
-.dia-pct{background:rgba(255,255,255,0.15);color:#fff;padding:3px 12px;border-radius:20px;font-size:.78rem;font-weight:800}
 
 .mad-section{border-bottom:1px solid #e2e8f0}
 .mad-section:last-child{border-bottom:none}
@@ -141,51 +93,22 @@ header h1 span{color:#64748b;font-size:.8rem;font-weight:400;margin-left:8px}
 .mad-hdr .mad-kg{margin-left:auto;font-size:.88rem;font-weight:700}
 
 .tam-grid{display:flex;flex-wrap:wrap;gap:8px;padding:8px 16px 12px}
-.tam-card{border-radius:8px;padding:10px 14px 12px;min-width:150px;flex:1}
+.tam-card{border-radius:8px;padding:10px 14px;min-width:120px;flex:1}
 .tam-card .tam-name{font-size:.7rem;color:#475569;margin-bottom:4px;font-weight:600}
 .tam-card .tam-kg{font-size:1.1rem;font-weight:800;line-height:1.1;color:#0f172a}
 .tam-card .tam-cal{font-size:.62rem;margin-top:4px;color:#334155}
 .tam-card .tam-sub{font-size:.65rem;color:#64748b;margin-top:2px}
-.tam-card .tam-calibre-big{font-size:1.15rem;font-weight:800;line-height:1.1;margin:2px 0 3px;color:#0f172a}
 
 /* ── TABLA ── */
 .v-tabla{overflow-x:auto}
-table.ctable{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden;font-size:.86rem;border:1px solid #e2e8f0;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
-table.ctable th{background:#1e293b;color:#e2e8f0;padding:6px 10px;text-align:center;font-size:.7rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;border-bottom:1px solid #f1f5f9;line-height:1.25}
+table.ctable{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden;font-size:.8rem;border:1px solid #e2e8f0;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+table.ctable th{background:#1e293b;color:#e2e8f0;padding:10px 14px;text-align:center;font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;border-bottom:1px solid #f1f5f9}
 table.ctable th.left{text-align:left}
-table.ctable td{padding:4px 10px;border-bottom:1px solid #f1f5f9;text-align:right;white-space:nowrap;color:#1e293b;line-height:1.2;font-weight:600}
-table.ctable td.left{text-align:left;color:#1e293b;font-weight:700}
+table.ctable td{padding:8px 12px;border-bottom:1px solid #f1f5f9;text-align:right;white-space:nowrap;color:#1e293b}
+table.ctable td.left{text-align:left;color:#1e293b;font-weight:600}
 table.ctable tr:hover td{background:#f8fafc}
-.tfoot-row td{background:#f1f5f9;color:#1e293b;font-weight:800;border-top:2px solid #2a3f55;padding:5px 10px}
-.mad-group-hdr td{font-weight:700;padding:4px 10px;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:#fff}
-
-/* ── FACTURACION (tabla dinamica) ── */
-.v-facturacion{overflow-x:auto}
-.v-descarte{overflow-x:auto}
-.fact-summary{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-table.ftable{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden;font-size:.85rem;border:1px solid #e2e8f0;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
-table.ftable th{background:#1e293b;color:#e2e8f0;padding:8px 12px;text-align:right;font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;border-bottom:1px solid #f1f5f9}
-table.ftable th.left{text-align:left}
-table.ftable td{padding:6px 12px;border-bottom:1px solid #f1f5f9;text-align:right;white-space:nowrap;color:#1e293b}
-table.ftable td.left{text-align:left}
-table.ftable tr:hover td{background:#f8fafc}
-.frow-remision td{background:#dcfce7;color:#14532d;font-weight:800;cursor:pointer;border-top:1px solid #86efac;border-bottom:1px solid #86efac}
-.frow-remision .ftog{display:inline-block;width:14px}
-.frow-factura td{background:#f0fdf4;color:#166534;font-weight:700;cursor:pointer}
-.frow-factura .ftog{display:inline-block;width:14px}
-.frow-cliente td{background:#fff;color:#1e293b;font-weight:700;cursor:pointer}
-.frow-cliente .ftog{display:inline-block;width:14px}
-.frow-cat td{background:#fff;color:#334155}
-.frow-cat td.left{font-weight:500}
-.ftotal-row td{background:#22c55e;color:#052e16;font-weight:800;border-top:2px solid #166534}
-/* Forzar color de texto en toda la tabla: evita que el navegador (Safari/iOS) pinte
-   numeros de azul al detectarlos como si fueran telefonos */
-table.ftable td, table.ftable td *{color:inherit!important;text-decoration:none!important}
-table.ftable .frow-remision td{color:#14532d!important}
-table.ftable .frow-factura td{color:#166534!important}
-table.ftable .frow-cliente td{color:#1e293b!important}
-table.ftable .frow-cat td{color:#334155!important}
-table.ftable .ftotal-row td{color:#052e16!important}
+.tfoot-row td{background:#f1f5f9;color:#1e293b;font-weight:700;border-top:2px solid #2a3f55}
+.mad-group-hdr td{font-weight:700;padding:6px 14px;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:#fff}
 
 /* ── BODEGA ── */
 .v-bodega{display:flex;flex-direction:column;gap:12px}.bod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
@@ -205,19 +128,7 @@ table.ftable .ftotal-row td{color:#052e16!important}
 .bod-item-info{flex:1;font-size:.74rem;font-weight:600;color:#fff}
 .bod-item-kg{font-size:.82rem;font-weight:800;color:#fff}
 
-/* ── DESCARTE: indicadores por motivo ── */
-.desc-ind-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-bottom:16px}
-.desc-ind-card{background:#fff;border:1px solid #e2e8f0;border-left:5px solid #94a3b8;border-radius:10px;padding:12px 14px;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
-.desc-ind-title{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#334155;margin-bottom:6px;white-space:normal}
-.desc-ind-num{font-size:1.3rem;font-weight:800;color:#0f172a;line-height:1.1}
-.desc-ind-sub{font-size:.85rem;color:#334155;margin:4px 0 8px;font-weight:700}
-.desc-ind-pct{font-size:1.25rem;font-weight:800;color:#0f172a}
-.desc-ind-bar{height:8px;border-radius:4px;background:#cbd5e1;overflow:hidden}
-.desc-ind-fill{height:100%;border-radius:3px}
-.desc-cosecha-badge{display:inline-block;padding:2px 9px;border-radius:20px;font-size:.68rem;font-weight:800;white-space:nowrap}
-.desc-cosecha-flor{background:#fce7f3;color:#9d174d}
-.desc-cosecha-ind{background:#dbeafe;color:#1e40af}
-
+.cli-badge{display:inline-block;background:#1d4ed8;color:#fff;padding:2px 8px;border-radius:20px;font-size:.62rem;font-weight:800;letter-spacing:.03em;margin-top:4px}
 .empty{text-align:center;padding:48px;color:#64748b;font-size:.9rem}
 @media(max-width:600px){.kpis,.bar,.views,.legend,.content{padding-left:12px;padding-right:12px}}
 </style>
@@ -233,144 +144,78 @@ table.ftable .ftotal-row td{color:#052e16!important}
 </header>
 
 <div class="kpis">
-  <div class="kpi urg kpi-doble">
-    <div class="l">+ de 48 horas criticas</div>
-    <div class="urg-doble-grid">
-      <div class="urg-doble-item">
-        <div class="v" id="kUrgEstibas">—</div>
-        <div class="sub" id="kUrgEstibasKg">—</div>
-      </div>
-      <div class="urg-doble-item">
-        <div class="v" id="kUrgBines">—</div>
-        <div class="sub" id="kUrgBinesKg">—</div>
-      </div>
-    </div>
-  </div>
-  <div class="kpi def"><div class="v" id="kE">—</div><div class="l">Estibas en bodega</div><div class="sub" id="kEKg">—</div></div>
-  <div class="kpi def"><div class="v" id="kBin">—</div><div class="l">Bines en bodega</div><div class="sub" id="kBinKg">—</div></div>
+  <div class="kpi urg"><div class="v" id="kUrg">—</div><div class="l">Criticas +48h</div></div>
+  <div class="kpi def"><div class="v" id="kE">—</div><div class="l">Estibas en bodega</div></div>
+  <div class="kpi" style="border-left:5px solid #8b5cf6"><div class="v" id="kBin" style="color:#7c3aed">—</div><div class="l">Bines en bodega</div></div>
   <div class="kpi ok" ><div class="v" id="kK">—</div><div class="l">Kg disponibles</div></div>
   <div class="kpi inf"><div class="v" id="kF">—</div><div class="l">Dias de cosecha</div></div>
 </div>
 
 <div class="views">
-  <button class="vbtn active" onclick="setView('tabla')"    id="btn-tabla">Tabla Inventario</button>
-  <button class="vbtn" onclick="setView('tarjetas')" id="btn-tarjetas">Tarjetas por dia</button>
+  <button class="vbtn active" onclick="setView('tarjetas')" id="btn-tarjetas">Tarjetas por dia</button>
+  <button class="vbtn" onclick="setView('tabla')"    id="btn-tabla">Tabla coloreada</button>
   <button class="vbtn" onclick="setView('bodega')"   id="btn-bodega">Bodega + Urgencia</button>
-  <button class="vbtn" onclick="setView('bines')"    id="btn-bines">Bines</button>
-  <button class="vbtn" onclick="setView('facturacion')" id="btn-facturacion">Facturacion</button>
-  <button class="vbtn" onclick="setView('descarte')" id="btn-descarte">Descarte</button>
-  <button class="vbtn" onclick="setView('procesado')" id="btn-procesado">Inventario procesado</button>
-  <button class="vbtn" onclick="setView('seguimiento')" id="btn-seguimiento">Seguimiento Grupos</button>
 </div>
 
-<div class="bar" id="barInv">
-  <div class="msel" id="selCal">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selCal')"><span class="msel-label">Grado de maduración</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selCal-panel"></div>
-  </div>
-  <div class="msel" id="selTam">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selTam')"><span class="msel-label">Calibre</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selTam-panel"></div>
-  </div>
-  <div class="msel" id="selFec">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selFec')"><span class="msel-label">Fecha</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selFec-panel"></div>
-  </div>
+<div class="bar">
+  <select id="fMad">
+    <option value="">Toda la madurez</option>
+    <option value="verde">🟢 Verde (0 - 1.0)</option>
+    <option value="pintona">🟠 Pintona (1.5 - 2.5)</option>
+    <option value="madura">🟡 Madura (3.0 - 4.0)</option>
+  </select>
+  <select id="fCalibr">
+    <option value="">Todos los calibres</option>
+    <option value="0">0 · Verde</option>
+    <option value="0.5">0.5 · Verde</option>
+    <option value="1">1 · Verde</option>
+    <option value="0,0 - 1,0">0.0-1.0 · Verde</option>
+    <option value="1.5">1.5 · Pintona</option>
+    <option value="2">2 · Pintona</option>
+    <option value="2.5">2.5 · Pintona</option>
+    <option value="1,5 - 2,5">1.5-2.5 · Pintona</option>
+    <option value="3">3 · Madura</option>
+    <option value="4">4 · Madura</option>
+    <option value="3,0 - 4,0">3.0-4.0 · Madura</option>
+  </select>
+  <select id="fTam"><option value="">Todos los tamanos</option></select>
+  <select id="fFec"><option value="">Todas las fechas</option></select>
+  <select id="fCli">
+    <option value="">Todos los clientes</option>
+    <option value="__esp">Solo clientes especiales</option>
+    <option value="EXITO BARRANQUILLA">EXITO BARRANQUILLA (PE1 · 1)</option>
+    <option value="CARULLA BARRANQUILLA">CARULLA BARRANQUILLA (PE1 · 0.5)</option>
+    <option value="EXITO MEDELLIN">EXITO MEDELLIN (PE1 · 2)</option>
+    <option value="CARULLA MEDELLIN">CARULLA MEDELLIN (PE1 · 2.5)</option>
+  </select>
   <button class="breset" onclick="reset()">↺ Limpiar</button>
 </div>
 
-<div class="bar" id="barFact" style="display:none">
-  <div class="msel" id="selFactFec">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selFactFec')"><span class="msel-label">Fecha de despacho</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selFactFec-panel"></div>
-  </div>
-  <div class="msel" id="selFactCli">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selFactCli')"><span class="msel-label">Todos los clientes</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selFactCli-panel"></div>
-  </div>
-  <div class="msel" id="selFactCal">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selFactCal')"><span class="msel-label">Todos los grados de maduración</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selFactCal-panel"></div>
-  </div>
-  <button class="breset" onclick="resetFactura()">↺ Limpiar</button>
-  <button class="bexport" onclick="exportExcelFacturacion()">⬇ Exportar a Excel</button>
-  <button class="bexport" onclick="exportPDFFacturacion()">⬇ Exportar a PDF</button>
-  <button class="bexport" onclick="exportExcelIngresado()">⬇ Inventario ingresado</button>
-  <button class="bexport" onclick="exportExcelDespachoDetalle()">⬇ Detalle Despacho</button>
-</div>
-
-<div class="bar" id="barDescarte" style="display:none">
-  <div class="msel" id="selDescFec">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selDescFec')"><span class="msel-label">Todas las fechas</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selDescFec-panel"></div>
-  </div>
-  <div class="msel" id="selDescCat">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selDescCat')"><span class="msel-label">Todos los motivos</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selDescCat-panel"></div>
-  </div>
-  <button class="breset" onclick="resetDescarte()">↺ Limpiar</button>
-  <button class="bexport" onclick="exportExcelDescarte()">⬇ Exportar a Excel</button>
-  <button class="bexport" onclick="exportPDFDescarte()">⬇ Exportar a PDF</button>
-</div>
-
-<div class="bar" id="barProcesado" style="display:none">
-  <div class="msel" id="selProcCal">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selProcCal')"><span class="msel-label">Grado de maduración</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selProcCal-panel"></div>
-  </div>
-  <div class="msel" id="selProcTam">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selProcTam')"><span class="msel-label">Calibre</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selProcTam-panel"></div>
-  </div>
-  <div class="msel" id="selProcFec">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selProcFec')"><span class="msel-label">Fecha</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selProcFec-panel"></div>
-  </div>
-  <div class="msel" id="selProcGrupo">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selProcGrupo')"><span class="msel-label">Grupo</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selProcGrupo-panel"></div>
-  </div>
-  <button class="breset" onclick="resetProcesado()">↺ Limpiar</button>
-  <button class="bexport" onclick="exportExcelCumplimientoGrado()">⬇ Cumplimiento por grado</button>
-  <button class="bexport" onclick="exportExcelProcesadoDiario()">⬇ Procesado dia a dia</button>
-</div>
-
-<div class="bar" id="barSeguimiento" style="display:none">
-  <div class="msel" id="selSeguGrupo">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selSeguGrupo')"><span class="msel-label">Grupo</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selSeguGrupo-panel"></div>
-  </div>
-  <div class="msel" id="selSeguFec">
-    <button type="button" class="msel-btn" onclick="toggleMsel('selSeguFec')"><span class="msel-label">Fecha</span><span class="msel-arrow">▾</span></button>
-    <div class="msel-panel" id="selSeguFec-panel"></div>
-  </div>
-  <button class="breset" onclick="resetSeguimiento()">↺ Limpiar</button>
-  <button class="bexport" onclick="exportExcelProcesado()">⬇ Exportar a Excel</button>
-</div>
-
-<div class="legend" id="legendInv">
-  <div class="leg"><div class="leg-dot" style="background:#22c55e"></div><span>Verde — grado de maduración 0 a 1.0</span></div>
-  <div class="leg"><div class="leg-dot" style="background:#eab308"></div><span>Pintona — grado de maduración 1.5 a 2.5</span></div>
-  <div class="leg"><div class="leg-dot" style="background:#ea580c"></div><span>Madura — grado de maduración 3.0 a 4.0 (vender primero)</span></div>
+<div class="legend">
+  <div class="leg"><div class="leg-dot" style="background:#22c55e"></div><span>Verde — calibre 0 a 1.0</span></div>
+  <div class="leg"><div class="leg-dot" style="background:#fbbf24"></div><span>Pintona — calibre 1.5 a 2.5</span></div>
+  <div class="leg"><div class="leg-dot" style="background:#fb923c"></div><span>Madura — calibre 3.0 a 4.0 (vender primero)</span></div>
 </div>
 
 <div class="content">
-  <div id="v-tarjetas" class="v-tarjetas" style="display:none"></div>
-  <div id="v-tabla"    class="v-tabla"></div>
+  <div id="v-tarjetas" class="v-tarjetas"></div>
+  <div id="v-tabla"    class="v-tabla"    style="display:none"></div>
   <div id="v-bodega"   class="v-bodega"   style="display:none"></div>
-  <div id="v-bines"    class="v-bines"    style="display:none"></div>
-  <div id="v-facturacion" class="v-facturacion" style="display:none"></div>
-  <div id="v-descarte" class="v-descarte" style="display:none"></div>
-  <div id="v-procesado" class="v-tabla" style="display:none"></div>
-  <div id="v-seguimiento" class="v-tabla" style="display:none"></div>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
 <script>
 const TAM_NAMES={'PE1':'PE1','PE2':'PE2','PE3':'PE3','PE4':'PE4','PEGUA':'Guapita','PEBAB':'Baby','PIND':'Industria','AD1':'AD1','AD2':'AD2','AD3':'AD3','PJUG':'Jugos'};
 
+// REGLA CLIENTES ESPECIALES: PE1 + calibre exacto
+const CLIENTES_ESP={'1':'EXITO BARRANQUILLA','0.5':'CARULLA BARRANQUILLA','2':'EXITO MEDELLIN','2.5':'CARULLA MEDELLIN'};
+function getCliente(calidad,calibre){
+  if(String(calidad||'').trim().toUpperCase()!=='PE1')return '';
+  const s=String(calibre||'').trim().replace(',','.');
+  if(!/^[0-9]+(\.[0-9]+)?$/.test(s))return '';
+  const k=String(parseFloat(s));
+  return CLIENTES_ESP[k]||'';
+}
+function cliBadge(n){return n?'<div><span class="cli-badge">&#9733; '+n+'</span></div>':'';}
 function isBin(r){
   if(!r)return false;
   const b=String(r.Bin||'').trim().toLowerCase();
@@ -395,62 +240,11 @@ function getCalibreLabel(c){
   const map={'0':'Verde (0)','0.5':'Verde (0.5)','1':'Verde (1)','0,0 - 1,0':'Verde (0-1)','1.5':'Pintona (1.5)','2':'Pintona (2)','2.5':'Pintona (2.5)','1,5 - 2,5':'Pintona (1.5-2.5)','3':'Madura (3)','4':'Madura (4)','3,0 - 4,0':'Madura (3-4)'};
   return map[s]||s;
 }
-// Etiqueta legible de un valor de calibre para agrupar por calibre individual.
-// Si viene vacio/sin dato, se muestra "(Sin calibre)" en vez de dejarlo en blanco.
-function calValLabel(c){
-  const s=String(c==null?'':c).trim();
-  if(s==='') return '(Sin grado de maduración)';
-  return s.replace(/,/g,'.');
-}
-
-// Clientes especiales: ciertas combinaciones de Calibre (tamaño) + Grado de
-// maduración van reservadas a un cliente puntual (Exito, Carulla, Ara) y se
-// separan visualmente del resto del inventario. Es SOLO una etiqueta visual
-// en el tablero -- no cambia los datos, el CSV, ni ningun calculo.
-const CLIENTES_ESPECIALES = [
-  {calidad:'AD1', calibre:'0',   cliente:'CARULLA'},
-  {calidad:'PE1', calibre:'0',   cliente:'CARULLA'},
-  {calidad:'AD1', calibre:'1',   cliente:'EXITO'},
-  {calidad:'PE1', calibre:'1',   cliente:'EXITO'},
-  {calidad:'PE2', calibre:'1.5', cliente:'ARA'},
-  {calidad:'AD2', calibre:'1.5', cliente:'ARA'},
-  {calidad:'PE1', calibre:'1.5', cliente:'ARA'},
-  {calidad:'AD1', calibre:'1.5', cliente:'ARA'},
-  {calidad:'PIND', calibre:'4',   cliente:'PLACA FINCA'}
-];
-function getClienteEspecial(calidad, calVal){
-  const cd  = String(calidad||'').trim().toUpperCase();
-  const calStr = String(calVal==null?'':calVal).trim();
-  // -- Si es un RANGO (ej "0,0 - 1,0"), no es un grado puntual -- no aplica
-  // ninguna de estas reglas (evita que el primer numero del rango, ej el "0"
-  // de "0,0 - 1,0", haga match por error con una regla guardada como "0"). --
-  if(/-/.test(calStr)) return null;
-  // -- Comparar el grado como NUMERO, no como texto exacto: el dato puede venir
-  // como "1", "1.0" o "1,0" segun como haya quedado escrita la celda en Excel,
-  // y los tres deben hacer match igual (antes, al comparar texto exacto, "1,0"
-  // o "1.0" no hacian match con la regla guardada como "1" y la etiqueta
-  // desaparecia aunque el grado fuera el mismo). --
-  const calNum = parseFloat(calStr.replace(/,/g,'.'));
-  const m = CLIENTES_ESPECIALES.find(function(r){
-    if(r.calidad!==cd) return false;
-    const refNum = parseFloat(String(r.calibre).replace(/,/g,'.'));
-    return !isNaN(calNum) && !isNaN(refNum) && calNum===refNum;
-  });
-  return m ? m.cliente : null;
-}
-function clienteBadgeHtml(cliente){
-  if(!cliente) return '';
-  return ' <span class="cliente-esp-badge">'+cliente+'</span>';
-}
 
 function getMadClasses(mad){
-  const map={verde:{bg:'c-verde-bg',hdr:'c-verde-hdr',txt:'c-verde-txt',badge:'c-verde-badge',card:'c-verde-card',cell:'c-verde-cell',pina:'pina-verde',dot:'#16a34a',label:'VERDE',calib:'0 - 1.0'},pintona:{bg:'c-pintona-bg',hdr:'c-pintona-hdr',txt:'c-pintona-txt',badge:'c-pintona-badge',card:'c-pintona-card',cell:'c-pintona-cell',pina:'pina-pintona',dot:'#eab308',label:'PINTONA',calib:'1.5 - 2.5'},madura:{bg:'c-madura-bg',hdr:'c-madura-hdr',txt:'c-madura-txt',badge:'c-madura-badge',card:'c-madura-card',cell:'c-madura-cell',pina:'pina-madura',dot:'#ea580c',label:'MADURA',calib:'3.0 - 4.0'}};
+  const map={verde:{bg:'c-verde-bg',hdr:'c-verde-hdr',txt:'c-verde-txt',badge:'c-verde-badge',card:'c-verde-card',cell:'c-verde-cell',pina:'pina-verde',dot:'#16a34a',label:'VERDE',calib:'0 - 1.0'},pintona:{bg:'c-pintona-bg',hdr:'c-pintona-hdr',txt:'c-pintona-txt',badge:'c-pintona-badge',card:'c-pintona-card',cell:'c-pintona-cell',pina:'pina-pintona',dot:'#a16207',label:'PINTONA',calib:'1.5 - 2.5'},madura:{bg:'c-madura-bg',hdr:'c-madura-hdr',txt:'c-madura-txt',badge:'c-madura-badge',card:'c-madura-card',cell:'c-madura-cell',pina:'pina-madura',dot:'#c2410c',label:'MADURA',calib:'3.0 - 4.0'}};
   return map[mad]||map.madura;
 }
-// Color único de fondo por madurez, usado en zonas donde no aplica una clase CSS (headers dinámicos, tarjetas de bines, etc.)
-function madBg(mad){return mad==='verde'?'#166534':mad==='pintona'?'#eab308':'#ea580c';}
-// Color de texto legible sobre madBg() — la pintona es un fondo claro y necesita texto oscuro
-function madFg(mad){return mad==='pintona'?'#422006':'#fff';}
 
 function urgColor(h){return h>=72?'#ef4444':h>=48?'#f97316':h>=24?'#eab308':'#22c55e'}
 function urgClass(h){return h>=72?'horas-critico':h>=48?'horas-alto':h>=24?'horas-medio':'horas-ok'}
@@ -467,110 +261,19 @@ function horasDesde(f){
   return Math.floor((new Date()-d)/3600000);
 }
 function horasLabel(h){const d=Math.floor(h/24),r=h%24;return d>0?d+'d '+r+'h':h+'h'}
-
-// -- HORA_INGRESO: mapa ID -> hora real de ingreso (columna "Hora ingreso" de
-// Proceso). Si un item tiene este dato, se usa para calcular "horas en bodega"
-// desde el momento REAL en que entro, en vez de asumir medianoche de su Fecha
-// (que sobreestimaba las horas de todo lo que entro el mismo dia). --
-let HORA_INGRESO={};
-function parseHoraIngresoCSV(t){
-  const map={};
-  const lines=t.trim().split('\n');
-  if(!lines.length||!lines[0]) return map;
-  lines.slice(1).forEach(function(l){
-    if(l.trim()==='') return;
-    const v=l.split(',');
-    const id=(v[0]||'').trim();
-    const hora=(v[1]||'').trim();
-    if(id && hora) map[id]=hora;
-  });
-  return map;
-}
-function horaIngresoDate(id){
-  if(!id) return null;
-  const s=HORA_INGRESO[String(id).trim()];
-  if(!s) return null;
-  const dt=new Date(s.replace(' ','T'));
-  return isNaN(dt.getTime())?null:dt;
-}
-// -- Para un item individual: usa su propia hora de ingreso si existe, si no
-// cae al calculo por fecha (medianoche) de siempre. --
-function horasDesdeItem(r){
-  const dt=horaIngresoDate(r&&r.ID);
-  if(dt) return Math.max(0,Math.floor((new Date()-dt)/3600000));
-  return horasDesde(r&&r.Fecha);
-}
-// -- Para el resumen de un dia completo (varios items): usa la hora de ingreso
-// MAS ANTIGUA (peor caso) entre los items de ese dia que tengan el dato; si
-// ninguno lo tiene, cae al calculo por fecha (medianoche) de siempre. --
-function horasDesdeGrupo(fecha,filas){
-  let min=null;
-  (filas||[]).forEach(function(r){
-    const dt=horaIngresoDate(r.ID);
-    if(dt && (!min || dt<min)) min=dt;
-  });
-  if(min) return Math.max(0,Math.floor((new Date()-min)/3600000));
-  return horasDesde(fecha);
-}
 function fmtF(f){
   if(!f)return'';
-  f=String(f);
   let y,m,d;
   if(f.includes('/')){
     [d,m,y]=f.split('/');
-  } else if(f.includes('-')){
-    [y,m,d]=f.split('-');
-  } else if(/^\d+(\.\d+)?$/.test(f)){
-    // -- Respaldo: si llega un numero serial de Excel en vez de una fecha (una
-    // celda calculada por formula que perdio el formato de fecha), convertirlo
-    // aqui tambien en vez de mostrar el numero crudo. El arreglo principal ya
-    // se hace en el pipeline de Python, esto es solo un respaldo adicional. --
-    const base=Date.UTC(1899,11,30);
-    const dt=new Date(base+parseFloat(f)*86400000);
-    y=dt.getUTCFullYear(); m=dt.getUTCMonth()+1; d=dt.getUTCDate();
   } else {
-    return f; // no se reconoce el formato: mostrar tal cual en vez de "NaN undefined"
+    [y,m,d]=f.split('-');
   }
   const M=['','Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
   return parseInt(d)+' '+M[parseInt(m)]+' '+y;
 }
-// -- Fecha en formato DD/MM/AAAA completo (dia, mes y año en numeros) -- se usa
-// en Descarte para que al copiar/pegar la tabla en otra hoja de Excel, la fecha
-// se reconozca como fecha real y no como texto (el formato "1 Sep 2026" no
-// se pega bien en Excel) --
-function fmtFechaCompleta(f){
-  if(!f) return '';
-  f=String(f);
-  let y,m,d;
-  if(f.includes('/')){
-    [d,m,y]=f.split('/');
-  } else if(f.includes('-')){
-    [y,m,d]=f.split('-');
-  } else if(/^\d+(\.\d+)?$/.test(f)){
-    // -- Respaldo por si llega un numero serial de Excel en vez de fecha -- ver fmtF --
-    const base=Date.UTC(1899,11,30);
-    const dt=new Date(base+parseFloat(f)*86400000);
-    y=dt.getUTCFullYear(); m=dt.getUTCMonth()+1; d=dt.getUTCDate();
-  } else {
-    return f;
-  }
-  const dd=String(parseInt(d)).padStart(2,'0');
-  const mm=String(parseInt(m)).padStart(2,'0');
-  return dd+'/'+mm+'/'+y;
-}
 
-let ALL=[],DESPACHO=[],PROCESADO=[],DESCARTE=[],INGRESADO=[],currentView='tabla';
-// -- Clasificacion Natural (antes "Floracion") / Induccion segun Calidad (columna D de Proceso) --
-const COSECHA_FLORACION=new Set(['AD1','AD2','AD3','ADGUA','ADBABY','AD-PIND','AD-PJUG']);
-function getCosecha(calidad){
-  return COSECHA_FLORACION.has(String(calidad||'').trim().toUpperCase()) ? 'NATURAL' : 'INDUCCION';
-}
-const DESC_COLORES=['#dc2626','#ea580c','#d97706','#65a30d','#0891b2','#2563eb','#7c3aed','#db2777','#059669','#9333ea','#b91c1c','#0e7490'];
-// -- Tara en Descarte se deja siempre en blanco (no aplica en este reporte) --
-function fmtNumOrBlank(v){
-  if(v===''||v===null||v===undefined) return '';
-  return Math.round(v).toLocaleString('es-CO');
-}
+let ALL=[],currentView='tarjetas';
 
 async function load(){
   try{
@@ -579,151 +282,8 @@ async function load(){
     ALL=parseCSV(await r.text());
     document.getElementById('ts').textContent=new Date().toLocaleString('es-CO',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
   }catch{ALL=demo();document.getElementById('ts').textContent='Datos de demostracion';}
-  try{
-    const r2=await fetch('despacho.csv?'+Date.now());
-    if(!r2.ok)throw 0;
-    DESPACHO=parseDespachoCSV(await r2.text());
-  }catch{DESPACHO=demoDespacho();}
-  try{
-    const r3=await fetch('procesado.csv?'+Date.now());
-    if(!r3.ok)throw 0;
-    PROCESADO=parseProcesadoCSV(await r3.text());
-  }catch{PROCESADO=demoProcesado();}
-  try{
-    const r4=await fetch('descarte.csv?'+Date.now());
-    if(!r4.ok)throw 0;
-    DESCARTE=parseDescarteCSV(await r4.text());
-  }catch{DESCARTE=demoDescarte();}
-  try{
-    const r5=await fetch('horaingreso.csv?'+Date.now());
-    if(!r5.ok)throw 0;
-    HORA_INGRESO=parseHoraIngresoCSV(await r5.text());
-  }catch{HORA_INGRESO={};}
-  try{
-    const r6=await fetch('ingresado.csv?'+Date.now());
-    if(!r6.ok)throw 0;
-    INGRESADO=parseIngresadoCSV(await r6.text());
-  }catch{INGRESADO=demoIngresado();}
-  buildFilters();buildFacturaFiltros();buildDescarteFiltros();buildProcesadoFiltros();buildSeguimientoFiltros();render();
+  buildFilters();render();
 }
-// -- "Inventario procesado": TODO lo que entro a Proceso (columna Neto, Proceso!I),
-// sin importar si ya tiene despacho final o no -- a diferencia de inventario.csv,
-// que solo trae lo que sigue disponible en bodega. --
-function parseProcesadoCSV(t){
-  const lines=t.trim().split('\n');
-  if(!lines.length||!lines[0]) return [];
-  return lines.slice(1).filter(l=>l.trim()!=='').map(function(l){
-    const v=l.split(',');
-    return {
-      Fecha:(v[0]||'').trim(),
-      Calidad:(v[1]||'').trim(),
-      Calibre:(v[2]||'').trim(),
-      Grupo:(v[3]||'').trim(),
-      Neto:parseFloat(v[4])||0
-    };
-  }).filter(r=>r.Fecha!=='' && r.Calidad!=='');
-}
-function demoProcesado(){return[
-  {Fecha:'2026-08-17',Calidad:'AD1',Calibre:'0,0 - 1,0',Grupo:'Grupo 1',Neto:2669},
-  {Fecha:'2026-08-17',Calidad:'AD2',Calibre:'0,0 - 1,0',Grupo:'Grupo 1',Neto:802},
-  {Fecha:'2026-08-18',Calidad:'AD1',Calibre:'1,5 - 2,5',Grupo:'Grupo 2',Neto:288},
-  {Fecha:'2026-08-18',Calidad:'AD-PJUG',Calibre:'3,0 - 4,0',Grupo:'Grupo 2',Neto:255},
-];}
-
-// -- "Descarte": una fila por cada registro de Proceso que SI tuvo descarte
-// (columna "Kilos de descarte" > 0), con su motivo (columna "Motivo descarte",
-// nueva en Proceso). Area y Lugar de descarte son siempre fijos y se agregan
-// al armar la tabla/exportable, no vienen en el CSV. --
-function parseDescarteCSV(t){
-  const lines=t.trim().split('\n');
-  if(!lines.length||!lines[0]) return [];
-  return lines.slice(1).filter(l=>l.trim()!=='').map(function(l){
-    const v=l.split(',');
-    return {
-      Anio:(v[0]||'').trim(),
-      Semana:(v[1]||'').trim(),
-      Mes:(v[2]||'').trim(),
-      Fecha:(v[3]||'').trim(),
-      Grupo:(v[4]||'').trim(),
-      Lote:(v[5]||'').trim(),
-      Bin:(v[6]||'').trim(),
-      // Peso bruto y Peso neto siempre vienen iguales a Kilos de descarte
-      // (ver actualizar.yml) -- Tara se deja vacia a proposito, no aplica
-      // en este reporte, por eso NO se fuerza a numero (se muestra en blanco).
-      Bruto:parseFloat(v[7])||0,
-      Tara:(v[8]!==undefined?v[8].trim():''),
-      Neto:parseFloat(v[9])||0,
-      DescarteKg:parseFloat(v[10])||0,
-      Motivo:(v[11]||'').trim(),
-      Calidad:(v[12]||'').trim()
-    };
-  }).filter(r=>r.Fecha!=='');
-}
-function demoDescarte(){return[
-  {Anio:'2026',Semana:'1',Mes:'enero',Fecha:'2026-01-02',Grupo:'3325',Lote:'66',Bin:'Bin',Bruto:1751,Tara:'',Neto:1751,DescarteKg:1751,Motivo:'Daño por reposo',Calidad:'PE1'},
-  {Anio:'2026',Semana:'1',Mes:'enero',Fecha:'2026-01-02',Grupo:'3325',Lote:'66',Bin:'Canastas',Bruto:173,Tara:'',Neto:173,DescarteKg:173,Motivo:'Daño por reposo',Calidad:'PE1'},
-  {Anio:'2026',Semana:'3',Mes:'enero',Fecha:'2026-01-16',Grupo:'3341',Lote:'70',Bin:'Bin',Bruto:420,Tara:'',Neto:420,DescarteKg:420,Motivo:'Golpes en cosecha',Calidad:'AD1'},
-  {Anio:'2026',Semana:'5',Mes:'febrero',Fecha:'2026-02-02',Grupo:'3360',Lote:'75',Bin:'Bin',Bruto:260,Tara:'',Neto:260,DescarteKg:260,Motivo:'Quemado de sol',Calidad:'PE2'},
-];}
-
-function parseDespachoCSV(t){
-  const lines=t.trim().split('\n');
-  if(!lines.length||!lines[0]) return [];
-  return lines.slice(1).filter(l=>l.trim()!=='').map(function(l){
-    const v=l.split(',');
-    return {
-      FechaDespacho:(v[0]||'').trim(),
-      Factura:(v[1]||'').trim(),
-      Remision:(v[2]||'').trim(),
-      Cliente:(v[3]||'').trim(),
-      Categoria:(v[4]||'').trim(),
-      Calibre:(v[5]||'').trim(),
-      KilosFinal:parseFloat(v[6])||0,
-      ReposicionKilos:parseFloat(v[7])||0,
-      Precio:(v[8]===undefined||v[8].trim()==='')?null:parseFloat(v[8]),
-      KilosDescarte:parseFloat(v[9])||0,
-      // -- Agregados para el boton "Detalle Despacho" de Tarjetas por dia --
-      ID:(v[10]||'').trim(),
-      FechaProceso:(v[11]||'').trim(),
-      Grado:(v[12]||'').trim(),
-      Grupo:(v[13]||'').trim(),
-      Lote:(v[14]||'').trim()
-    };
-  }).filter(r=>r.FechaDespacho!=='');
-}
-
-function demoDespacho(){return[
-  {FechaDespacho:'2026-07-27',Factura:'',Remision:'R-18518',Cliente:'reposicion exito barranquilla',Categoria:'piña special 1ra',Calibre:'3,0 - 4,0',KilosFinal:0,ReposicionKilos:50,Precio:0,KilosDescarte:0,ID:'201480',FechaProceso:'2026-07-26',Grado:'3,0 - 4,0',Grupo:'2426',Lote:'22'},
-  {FechaDespacho:'2026-07-27',Factura:'',Remision:'R-18520',Cliente:'cartagena',Categoria:'piña special 1ra',Calibre:'3,0 - 4,0',KilosFinal:568,ReposicionKilos:432,Precio:3000,KilosDescarte:12,ID:'201481',FechaProceso:'2026-07-26',Grado:'3,0 - 4,0',Grupo:'2426',Lote:'22'},
-  {FechaDespacho:'2026-07-27',Factura:'',Remision:'R-18520',Cliente:'cartagena',Categoria:'piña special 2da',Calibre:'1,5 - 2,5',KilosFinal:988,ReposicionKilos:12,Precio:2800,KilosDescarte:5,ID:'201482',FechaProceso:'2026-07-26',Grado:'1,5 - 2,5',Grupo:'2426',Lote:'22'},
-  {FechaDespacho:'2026-07-27',Factura:'',Remision:'R-18521',Cliente:'local medellin',Categoria:'piña special 1ra',Calibre:'3,0 - 4,0',KilosFinal:3015,ReposicionKilos:0,Precio:2500,KilosDescarte:0,ID:'201483',FechaProceso:'2026-07-26',Grado:'3,0 - 4,0',Grupo:'2426',Lote:'22'},
-];}
-
-// -- "Inventario ingresado" (boton en Tarjetas por dia): TODO lo que entro a
-// Proceso, tomado directo de esa hoja -- sujeto al mismo filtro de fecha que
-// el resto de Tarjetas por dia. --
-function parseIngresadoCSV(t){
-  const lines=t.trim().split('\n');
-  if(!lines.length||!lines[0]) return [];
-  return lines.slice(1).filter(l=>l.trim()!=='').map(function(l){
-    const v=l.split(',');
-    return {
-      ID:(v[0]||'').trim(),
-      FechaProceso:(v[1]||'').trim(),
-      Calibre:(v[2]||'').trim(),
-      Categoria:(v[3]||'').trim(),
-      Grado:(v[4]||'').trim(),
-      PesoNeto:parseFloat(v[5])||0,
-      Lote:(v[6]||'').trim(),
-      Grupo:(v[7]||'').trim()
-    };
-  }).filter(r=>r.ID!=='' && r.FechaProceso!=='');
-}
-function demoIngresado(){return[
-  {ID:'201480',FechaProceso:'2026-07-26',Calibre:'AD1',Categoria:'Piña AD1',Grado:'0,0 - 1,0',PesoNeto:596,Lote:'22',Grupo:'2426'},
-  {ID:'201481',FechaProceso:'2026-07-26',Calibre:'PE1',Categoria:'piña special 1ra',Grado:'1,5 - 2,5',PesoNeto:521,Lote:'22',Grupo:'2426'},
-  {ID:'201482',FechaProceso:'2026-07-27',Calibre:'PE2',Categoria:'piña special 2da',Grado:'3,0 - 4,0',PesoNeto:592,Lote:'23',Grupo:'2427'},
-];}
 
 function parseCSV(t){
   const lines=t.trim().split('\n');
@@ -747,569 +307,80 @@ function parseCSV(t){
     } else {
       hdr.forEach((h,i)=>o[h]=v[i]||'');
     }
-    // -- Los BINES se numeran con un ID corto (1 a 3 digitos: 10, 63, 140...),
-    // las estibas/canastas con IDs de 6 digitos. Si el campo Bin vino vacio o
-    // como "canastas" (porque en Proceso quedo asi) pero el ID es de bin, se
-    // toma el ID como numero de bin -- si no, un bin quedaba contado como estiba. --
-    if(/^\d{1,3}$/.test(String(o.ID||'').trim())){
-      const b=String(o.Bin||'').trim().toLowerCase();
-      if(b===''||b==='canastas'||b==='canasta') o.Bin=String(o.ID).trim();
-    }
     return o;
-  }).filter(r=>r.ID&&r.ID.trim()!=''&&r.Fecha&&r.Fecha.trim()!=''&&r.Calidad&&r.Calidad.trim()!='');
-}
-
-// ── Filtros multi-seleccion ──────────────────────────────────────────────
-const filtros={cal:[],tam:[],fec:[],factFecha:[],factCli:[],factCal:[],descFec:[],descCat:[],procCal:[],procTam:[],procFec:[],procGrupo:[],seguGrupo:[],seguFec:[]};
-const MSEL_DEF={
-  selCal:{key:'cal',placeholder:'Grado de maduración'},
-  selTam:{key:'tam',placeholder:'Calibre'},
-  selFec:{key:'fec',placeholder:'Fecha'},
-  selFactFec:{key:'factFecha',placeholder:'Fecha de despacho'},
-  selFactCli:{key:'factCli',placeholder:'Todos los clientes'},
-  selFactCal:{key:'factCal',placeholder:'Todos los grados de maduración'},
-  selDescFec:{key:'descFec',placeholder:'Todas las fechas'},
-  selDescCat:{key:'descCat',placeholder:'Todos los motivos'},
-  selProcCal:{key:'procCal',placeholder:'Grado de maduración'},
-  selProcTam:{key:'procTam',placeholder:'Calibre'},
-  selProcFec:{key:'procFec',placeholder:'Fecha'},
-  selProcGrupo:{key:'procGrupo',placeholder:'Grupo'},
-  selSeguGrupo:{key:'seguGrupo',placeholder:'Grupo'},
-  selSeguFec:{key:'seguFec',placeholder:'Fecha'}
-};
-// -- Filtros de fecha con arbol Año / Mes / Semana / Fecha (estilo Power BI) --
-const FECHA_TREE_IDS=['selFec','selFactFec','selDescFec','selProcFec','selSeguFec'];
-const MES_NOMBRES=['','Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
-function anioDe(f){ return f.includes('/') ? f.split('/')[2] : f.split('-')[0]; }
-function mesDe(f){ const m = f.includes('/') ? f.split('/')[1] : f.split('-')[1]; return String(parseInt(m,10)).padStart(2,'0'); }
-function isoWeekInfo(f){
-  let y,m,d;
-  if(f.includes('/')){ [d,m,y]=f.split('/'); } else { [y,m,d]=f.split('-'); }
-  const dt=new Date(Date.UTC(parseInt(y),parseInt(m)-1,parseInt(d)));
-  const dayNum=(dt.getUTCDay()+6)%7;
-  dt.setUTCDate(dt.getUTCDate()-dayNum+3);
-  const firstThursday=new Date(Date.UTC(dt.getUTCFullYear(),0,4));
-  const fdDayNum=(firstThursday.getUTCDay()+6)%7;
-  firstThursday.setUTCDate(firstThursday.getUTCDate()-fdDayNum+3);
-  return {week:1+Math.round((dt-firstThursday)/(7*24*3600*1000))};
-}
-
-// -- Helpers de fecha para el filtro de Facturacion (formato YYYY-MM-DD, igual que el CSV) --
-function fechaISO(d){
-  const y=d.getFullYear(), m=String(d.getMonth()+1).padStart(2,'0'), day=String(d.getDate()).padStart(2,'0');
-  return y+'-'+m+'-'+day;
-}
-function ayerISO(){
-  const d=new Date(); d.setDate(d.getDate()-1);
-  return fechaISO(d);
-}
-const CALIBRE_OPCIONES=[
-  {value:'0',label:'0 · Verde'},
-  {value:'0.5',label:'0.5 · Verde'},
-  {value:'1',label:'1 · Verde'},
-  {value:'0,0 - 1,0',label:'0.0-1.0 · Verde'},
-  {value:'1.5',label:'1.5 · Pintona'},
-  {value:'2',label:'2 · Pintona'},
-  {value:'2.5',label:'2.5 · Pintona'},
-  {value:'1,5 - 2,5',label:'1.5-2.5 · Pintona'},
-  {value:'3',label:'3 · Madura'},
-  {value:'4',label:'4 · Madura'},
-  {value:'3,0 - 4,0',label:'3.0-4.0 · Madura'}
-];
-function toggleMsel(id){
-  const el=document.getElementById(id);
-  const wasOpen=el.classList.contains('open');
-  document.querySelectorAll('.msel.open').forEach(function(m){m.classList.remove('open');});
-  if(!wasOpen) el.classList.add('open');
-}
-document.addEventListener('click', function(e){
-  if(!e.target.closest('.msel')) document.querySelectorAll('.msel.open').forEach(function(m){m.classList.remove('open');});
-});
-
-function fillMsel(id,items){
-  const def=MSEL_DEF[id];
-  const panel=document.getElementById(id+'-panel');
-  panel.dataset.values=JSON.stringify(items.map(function(it){return it.value;}));
-  if(!items.length){panel.innerHTML='<div class="msel-empty">Sin opciones</div>';return;}
-  let html='<input type="text" class="msel-search" placeholder="Buscar y Enter para marcar..." oninput="filterMsel(\''+id+'\',this.value)" onclick="event.stopPropagation()" onkeydown="if(event.key===\'Enter\'){event.preventDefault();aceptarBusquedaMsel(\''+id+'\');}">';
-  html+='<div class="msel-actions">';
-  html+='<button type="button" class="msel-btn-todos" onclick="selectAllMsel(\''+id+'\')">Seleccionar todos</button>';
-  html+='<button type="button" onclick="clearMsel(\''+id+'\')">Ninguno</button>';
-  html+='</div>';
-  html+='<div class="msel-opciones">';
-  html+=items.map(function(it){
-    const checked=filtros[def.key].includes(it.value)?'checked':'';
-    const txt=String(it.label).toLowerCase().replace(/"/g,'&quot;');
-    return '<label data-txt="'+txt+'"><input type="checkbox" value="'+it.value.replace(/"/g,'&quot;')+'" '+checked+' onchange="onMselChange(\''+id+'\',this)">'+it.label+'</label>';
-  }).join('');
-  html+='</div>';
-  panel.innerHTML=html;
-  updateMselBtn(id);
-}
-// Igual que fillMsel, pero agrupa las fechas en un arbol Año > Mes > Semana > Fecha
-// (estilo Power BI): marcar un Año, un Mes o una Semana marca de una vez todos
-// los dias que contiene; los dias individuales se pueden seguir marcando sueltos.
-function buildFechaMsel(id,fechas){
-  // -- Filtro de fecha en 4 desplegables (Año / Mes / Semana / Fecha exacta), en cascada.
-  // Cada uno es multi-seleccion; vacio = "Todos". filtros[key] sigue siendo la lista de
-  // dias resultante (vacia = sin filtro), asi el resto de la app no cambia. --
-  const def=MSEL_DEF[id];
-  const el=document.getElementById(id);
-  FDAYS[id]=fechas.slice().sort();
-  FST[id]={A:[],M:[],S:[],D:(filtros[def.key]||[]).filter(function(f){return f!=='__ninguno__';})};
-  el.className='fecha4';
-  el.innerHTML='';
-  [['A','Año','Todos'],['M','Mes','Todos'],['S','Semana','Todas'],['D','Fecha exacta','Todas']].forEach(function(l){
-    const w=document.createElement('div'); w.className='fecha4-item';
-    w.innerHTML='<div class="fecha4-lbl">'+l[1]+'</div><div class="msel" id="'+id+'-'+l[0]+'">'
-      +'<button type="button" class="msel-btn" onclick="toggleMsel(\''+id+'-'+l[0]+'\')"><span class="msel-label">'+l[2]+'</span><span class="msel-arrow">▾</span></button>'
-      +'<div class="msel-panel" id="'+id+'-'+l[0]+'-panel"></div></div>';
-    el.appendChild(w);
-  });
-  fecha4Redraw(id);
-}
-const FDAYS={}, FST={};
-function fecha4Opts(id){
-  const st=FST[id], dias=FDAYS[id];
-  const okA=function(f){return !st.A.length||st.A.indexOf(anioDe(f))!==-1;};
-  const okM=function(f){return !st.M.length||st.M.indexOf(mesDe(f))!==-1;};
-  const okS=function(f){return !st.S.length||st.S.indexOf(String(isoWeekInfo(f).week).padStart(2,'0'))!==-1;};
-  const uniq=function(arr){return Array.from(new Set(arr));};
-  const A=uniq(dias.map(anioDe)).sort().reverse();
-  const M=uniq(dias.filter(okA).map(mesDe)).sort();
-  const S=uniq(dias.filter(okA).filter(okM).map(function(f){return String(isoWeekInfo(f).week).padStart(2,'0');})).sort();
-  const D=dias.filter(okA).filter(okM).filter(okS);
-  return {A:A,M:M,S:S,D:D,okA:okA,okM:okM,okS:okS};
-}
-function fecha4Calc(id){
-  const st=FST[id], key=MSEL_DEF[id].key, o=fecha4Opts(id);
-  if(!st.A.length&&!st.M.length&&!st.S.length&&!st.D.length){ filtros[key]=[]; return; }
-  const dias=o.D.filter(function(f){return !st.D.length||st.D.indexOf(f)!==-1;});
-  filtros[key]=dias.length?dias:['__ninguno__'];
-}
-function fecha4Redraw(id){
-  const st=FST[id];
-  let o=fecha4Opts(id);
-  // quitar selecciones que ya no estan disponibles por un cambio en un nivel anterior
-  st.M=st.M.filter(function(v){return o.M.indexOf(v)!==-1;});
-  o=fecha4Opts(id);
-  st.S=st.S.filter(function(v){return o.S.indexOf(v)!==-1;});
-  o=fecha4Opts(id);
-  st.D=st.D.filter(function(v){return o.D.indexOf(v)!==-1;});
-  fecha4Calc(id);
-  const conHoras=id==='selFec';
-  const lvls={
-    A:o.A.map(function(y){return {v:y,l:y};}),
-    M:o.M.map(function(m){return {v:m,l:MES_NOMBRES[parseInt(m,10)]||m};}),
-    S:o.S.map(function(w){return {v:w,l:'Semana '+w};}),
-    D:o.D.map(function(f){return {v:f,l:fmtF(f)+(conHoras?(' — '+horasLabel(horasDesdeGrupo(f,ALL.filter(function(r){return r.Fecha===f;})))):'')};})
-  };
-  const vacio={A:'Todos',M:'Todos',S:'Todas',D:'Todas'};
-  ['A','M','S','D'].forEach(function(L){
-    const sub=id+'-'+L, panel=document.getElementById(sub+'-panel');
-    if(!panel) return;
-    const sel=st[L], items=lvls[L];
-    let h='<input type="text" class="msel-search" placeholder="Buscar..." oninput="fecha4Buscar(\''+sub+'\',this.value)" onclick="event.stopPropagation()">';
-    h+='<div class="msel-actions"><button type="button" onclick="fecha4Limpiar(\''+id+'\',\''+L+'\')">Todos</button></div><div class="msel-opciones">';
-    h+=items.map(function(it){
-      return '<label data-txt="'+String(it.l).toLowerCase().replace(/"/g,'&quot;')+'"><input type="checkbox" value="'+it.v+'" '+(sel.indexOf(it.v)!==-1?'checked':'')+' onchange="fecha4Cambio(\''+id+'\',\''+L+'\',this)">'+it.l+'</label>';
-    }).join('');
-    h+='</div>';
-    const scroll=panel.scrollTop;
-    panel.innerHTML=h; panel.scrollTop=scroll;
-    const lab=document.querySelector('#'+sub+' .msel-label');
-    lab.textContent = sel.length===0?vacio[L]:(sel.length===1?(items.find(function(i){return i.v===sel[0];})||{l:sel[0]}).l:sel.length+' seleccionados');
-  });
-}
-function fecha4Cambio(id,L,cb){
-  const arr=FST[id][L];
-  if(cb.checked){ if(arr.indexOf(cb.value)===-1) arr.push(cb.value); }
-  else FST[id][L]=arr.filter(function(v){return v!==cb.value;});
-  fecha4Redraw(id); render();
-}
-function fecha4Limpiar(id,L){ FST[id][L]=[]; fecha4Redraw(id); render(); }
-function fecha4Buscar(sub,t){
-  t=String(t||'').trim().toLowerCase();
-  document.querySelectorAll('#'+sub+'-panel label[data-txt]').forEach(function(l){ l.style.display=(!t||l.dataset.txt.indexOf(t)!==-1)?'':'none'; });
-}
-function toggleFechaNode(toggleEl){
-  const hijos=toggleEl.closest('.fecha-node').nextElementSibling;
-  if(!hijos||!hijos.classList.contains('fecha-hijos'))return;
-  const abierto=hijos.style.display!=='none';
-  hijos.style.display=abierto?'none':'';
-  toggleEl.textContent=abierto?'▸':'▾';
-}
-function onFechaGroupChange(id,cb){
-  const def=MSEL_DEF[id];
-  const node=cb.closest('.fecha-node');
-  const dias=(node.dataset.dias||'').split(',').filter(Boolean);
-  const panel=document.getElementById(id+'-panel');
-  if(cb.checked){
-    dias.forEach(function(f){ if(!filtros[def.key].includes(f)) filtros[def.key].push(f); });
-  } else {
-    filtros[def.key]=filtros[def.key].filter(function(f){return dias.indexOf(f)===-1;});
-  }
-  dias.forEach(function(f){
-    panel.querySelectorAll('input[type=checkbox][value="'+f+'"]').forEach(function(leaf){leaf.checked=cb.checked;});
-  });
-  updateMselBtn(id);
-  syncFechaTreeChecks(id);
-  render();
-}
-// Recalcula el check/indeterminado de los nodos Año y Semana segun que dias
-// esten realmente seleccionados en filtros -- se llama tras cualquier cambio
-// (marcar un dia suelto, buscar, limpiar, seleccionar todos, etc.)
-function syncFechaTreeChecks(id){
-  if(FECHA_TREE_IDS.indexOf(id)===-1) return;
-  const def=MSEL_DEF[id];
-  const panel=document.getElementById(id+'-panel');
-  if(!panel) return;
-  panel.querySelectorAll('.fecha-node').forEach(function(node){
-    const dias=(node.dataset.dias||'').split(',').filter(Boolean);
-    const cb=node.querySelector('input[type=checkbox]');
-    if(!cb||!dias.length) return;
-    const n=dias.filter(function(f){return filtros[def.key].includes(f);}).length;
-    cb.checked = n===dias.length;
-    cb.indeterminate = n>0 && n<dias.length;
-  });
-}
-// Filtra en vivo las opciones de un desplegable segun lo que se escriba en su buscador.
-// Aplica igual a todos los desplegables, ya que todos usan fillMsel/este mismo panel.
-function filterMsel(id,texto){
-  const panel=document.getElementById(id+'-panel');
-  const t=String(texto||'').trim().toLowerCase();
-  let visibles=0;
-  panel.querySelectorAll('label[data-txt]').forEach(function(lab){
-    const coincide=(!t || lab.dataset.txt.indexOf(t)!==-1);
-    lab.style.display = coincide?'':'none';
-    if(coincide) visibles++;
-  });
-  if(FECHA_TREE_IDS.indexOf(id)!==-1){
-    // Al escribir, expandir los grupos que tengan alguna coincidencia y ocultar
-    // los que no; al borrar la busqueda, volver a colapsar todo como al inicio.
-    panel.querySelectorAll('.fecha-nivel-semana').forEach(function(node){
-      const hijos=node.nextElementSibling;
-      const algunoVisible=!!hijos && Array.from(hijos.querySelectorAll('label[data-txt]')).some(function(l){return l.style.display!=='none';});
-      node.style.display = (!t || algunoVisible) ? '' : 'none';
-      if(hijos) hijos.style.display = (t && algunoVisible) ? '' : 'none';
-      const arrow=node.querySelector('.fecha-toggle');
-      if(arrow) arrow.textContent = (t && algunoVisible) ? '▾' : '▸';
-    });
-    panel.querySelectorAll('.fecha-nivel-mes').forEach(function(node){
-      const hijos=node.nextElementSibling;
-      const algunaVisible=!!hijos && Array.from(hijos.querySelectorAll('.fecha-nivel-semana')).some(function(s){return s.style.display!=='none';});
-      node.style.display = (!t || algunaVisible) ? '' : 'none';
-      if(hijos) hijos.style.display = (t && algunaVisible) ? '' : 'none';
-      const arrow=node.querySelector('.fecha-toggle');
-      if(arrow) arrow.textContent = (t && algunaVisible) ? '▾' : '▸';
-    });
-    panel.querySelectorAll('.fecha-nivel-anio').forEach(function(node){
-      const hijos=node.nextElementSibling;
-      const algunaVisible=!!hijos && Array.from(hijos.querySelectorAll('.fecha-nivel-mes')).some(function(s){return s.style.display!=='none';});
-      node.style.display = (!t || algunaVisible) ? '' : 'none';
-      if(hijos) hijos.style.display = (t && algunaVisible) ? '' : 'none';
-      const arrow=node.querySelector('.fecha-toggle');
-      if(arrow) arrow.textContent = (t && algunaVisible) ? '▾' : '▸';
-    });
-  }
-  // -- El boton "Seleccionar todos" pasa a marcar solo lo que coincide con la busqueda --
-  const btnTodos=panel.querySelector('.msel-btn-todos');
-  if(btnTodos) btnTodos.textContent = t ? ('Marcar '+visibles+' coincidencia'+(visibles===1?'':'s')) : 'Seleccionar todos';
-}
-function onMselChange(id,cb){
-  const key=MSEL_DEF[id].key, v=cb.value;
-  if(cb.checked){ if(!filtros[key].includes(v)) filtros[key].push(v); }
-  else { filtros[key]=filtros[key].filter(function(x){return x!==v;}); }
-  updateMselBtn(id);
-  syncFechaTreeChecks(id);
-  render();
-}
-function selectAllMsel(id){
-  const def=MSEL_DEF[id];
-  const panel=document.getElementById(id+'-panel');
-  // -- Si hay busqueda activa, solo marca las opciones visibles (las que coinciden) --
-  // -- Si no hay busqueda, marca todas, como antes --
-  const labels=Array.from(panel.querySelectorAll('label[data-txt]'));
-  const labelsVisibles=labels.filter(function(lab){return lab.style.display!=='none';});
-  const objetivo=labelsVisibles.length?labelsVisibles:labels;
-  objetivo.forEach(function(lab){
-    const cb=lab.querySelector('input[type=checkbox]');
-    cb.checked=true;
-    if(!filtros[def.key].includes(cb.value)) filtros[def.key].push(cb.value);
-  });
-  updateMselBtn(id);
-  syncFechaTreeChecks(id);
-  render();
-}
-// Igual que en Excel: escribes en el buscador y con Enter marca de una vez
-// las coincidencias y cierra el desplegable, sin tener que hacer clic en nada mas.
-function aceptarBusquedaMsel(id){
-  const panel=document.getElementById(id+'-panel');
-  const texto=panel.querySelector('.msel-search');
-  const t=texto?texto.value.trim():'';
-  if(!t) return; // Enter sin texto escrito no hace nada
-  selectAllMsel(id);
-  const cont=document.getElementById(id);
-  if(cont) cont.classList.remove('open');
-}
-function clearMsel(id){
-  const def=MSEL_DEF[id];
-  filtros[def.key]=[];
-  document.getElementById(id+'-panel').querySelectorAll('input[type=checkbox]').forEach(function(cb){cb.checked=false;});
-  updateMselBtn(id);
-  syncFechaTreeChecks(id);
-  render();
-}
-function updateMselBtn(id){
-  if(FECHA_TREE_IDS.indexOf(id)!==-1) return;
-  const def=MSEL_DEF[id];
-  const n=filtros[def.key].length;
-  document.querySelector('#'+id+' .msel-label').textContent = n===0?def.placeholder:(n+' seleccionados');
+  }).filter(r=>r.ID&&r.ID.trim()!='');
 }
 
 function buildFilters(){
   const tams=[...new Set(ALL.map(r=>r.Calidad))].sort();
   const fechas=[...new Set(ALL.map(r=>r.Fecha))].sort();
-  fillMsel('selCal',CALIBRE_OPCIONES);
-  fillMsel('selTam',tams.map(c=>({value:c,label:(TAM_NAMES[c]||c)+' ('+c+')'})));
-  buildFechaMsel('selFec',fechas);
+  fillSel('fTam',tams,c=>(TAM_NAMES[c]||c)+' ('+c+')');
+  fillSel('fFec',fechas,f=>fmtF(f)+' — '+horasLabel(horasDesde(f)));
+  ['fMad','fCalibr','fTam','fFec','fCli'].forEach(id=>document.getElementById(id).onchange=render);
 }
-// -- Todos los dias de cada año (enero a diciembre) de los años que aparecen en
-// los datos + el año actual, para que el menu de fechas de Facturacion deje
-// elegir cualquier dia, tenga o no despachos. --
-function diasDelAnio(fechasConDatos){
-  const anios=new Set([new Date().getFullYear()]);
-  fechasConDatos.forEach(function(f){const y=parseInt(String(f).slice(0,4),10); if(y>=2000&&y<=2100) anios.add(y);});
-  const out=new Set(fechasConDatos);
-  anios.forEach(function(y){
-    for(let m=0;m<12;m++){
-      const n=new Date(Date.UTC(y,m+1,0)).getUTCDate();
-      for(let d=1;d<=n;d++) out.add(y+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0'));
-    }
-  });
-  return [...out].sort();
-}
-function buildFacturaFiltros(){
-  const clientes=[...new Set(DESPACHO.map(r=>r.Cliente).filter(c=>c))].sort();
-  const calibres=[...new Set(DESPACHO.map(r=>r.Calibre).filter(c=>c))].sort(function(a,b){return parseFloat(a.replace(',','.'))-parseFloat(b.replace(',','.'));});
-  const fechas=[...new Set(DESPACHO.map(r=>r.FechaDespacho).filter(f=>f))].sort();
-  fillMsel('selFactCli',clientes.map(c=>({value:c,label:c})));
-  fillMsel('selFactCal',calibres.map(c=>({value:c,label:c.replace(',','.')})));
-
-  // -- Fecha: por defecto el dia anterior a hoy, solo la primera vez (no pisar la eleccion del usuario en recargas automaticas) --
-  if(!filtros.factFecha.length){
-    const y=ayerISO();
-    if(fechas.includes(y)) filtros.factFecha=[y];
-  }
-  buildFechaMsel('selFactFec',diasDelAnio(fechas));
-}
-function reset(){
-  ['cal','tam','fec'].forEach(k=>filtros[k]=[]);
-  ['selCal','selTam','selFec'].forEach(id=>{fillMselKeep(id);});
-  render();
-}
-function resetFactura(){
-  ['factCli','factCal'].forEach(k=>filtros[k]=[]);
-  ['selFactCli','selFactCal'].forEach(id=>{fillMselKeep(id);});
-  const fechas=[...new Set(DESPACHO.map(r=>r.FechaDespacho).filter(f=>f))].sort();
-  const y=ayerISO();
-  filtros.factFecha = fechas.includes(y) ? [y] : [];
-  buildFechaMsel('selFactFec',diasDelAnio(fechas));
-  render();
-}
-function buildDescarteFiltros(){
-  const fechas=[...new Set(DESCARTE.map(r=>r.Fecha).filter(f=>f))].sort();
-  const motivos=[...new Set(DESCARTE.map(r=>r.Motivo).filter(m=>m))].sort();
-  buildFechaMsel('selDescFec',fechas);
-  fillMsel('selDescCat',motivos.map(m=>({value:m,label:m})));
-}
-function resetDescarte(){
-  ['descFec','descCat'].forEach(k=>filtros[k]=[]);
-  ['selDescFec','selDescCat'].forEach(id=>{fillMselKeep(id);});
-  render();
-}
-function buildProcesadoFiltros(){
-  const tams=[...new Set(PROCESADO.map(r=>r.Calidad))].sort();
-  const fechas=[...new Set(PROCESADO.map(r=>r.Fecha))].sort();
-  const grupos=[...new Set(PROCESADO.map(r=>r.Grupo).filter(g=>g))].sort();
-  fillMsel('selProcCal',CALIBRE_OPCIONES);
-  fillMsel('selProcTam',tams.map(c=>({value:c,label:(TAM_NAMES[c]||c)+' ('+c+')'})));
-  buildFechaMsel('selProcFec',fechas);
-  fillMsel('selProcGrupo',grupos.map(g=>({value:g,label:g})));
-}
-function resetProcesado(){
-  ['procCal','procTam','procFec','procGrupo'].forEach(k=>filtros[k]=[]);
-  ['selProcCal','selProcTam','selProcFec','selProcGrupo'].forEach(id=>{fillMselKeep(id);});
-  render();
-}
-function buildSeguimientoFiltros(){
-  const fechas=[...new Set(PROCESADO.map(r=>r.Fecha))].sort();
-  const grupos=[...new Set(PROCESADO.map(r=>r.Grupo).filter(g=>g))].sort();
-  buildFechaMsel('selSeguFec',fechas);
-  fillMsel('selSeguGrupo',grupos.map(g=>({value:g,label:g})));
-}
-function resetSeguimiento(){
-  ['seguGrupo','seguFec'].forEach(k=>filtros[k]=[]);
-  ['selSeguGrupo','selSeguFec'].forEach(id=>{fillMselKeep(id);});
-  render();
-}
-function fillMselKeep(id){
-  if(FECHA_TREE_IDS.indexOf(id)!==-1){ FST[id]={A:[],M:[],S:[],D:(filtros[MSEL_DEF[id].key]||[]).slice()}; fecha4Redraw(id); return; }
-  // Vuelve a pintar el panel actual (checkboxes) sin recalcular las opciones
-  document.querySelectorAll('#'+id+'-panel input[type=checkbox]').forEach(function(cb){cb.checked=false;});
-  updateMselBtn(id);
-  syncFechaTreeChecks(id);
-}
-// -- Normaliza un grado de maduracion para COMPARAR: las opciones del filtro
-// vienen con coma ("0,0 - 1,0") y los datos con punto ("0.0 - 1.0") -- antes se
-// comparaba el texto exacto y los rangos nunca coincidian, por eso el filtro de
-// Grado de maduracion no mostraba lo elegido. Aqui "0,0 - 1,0", "0.0-1.0" y
-// "0.0 - 1.0" son lo mismo, y "1", "1.0" y "1,0" tambien. --
-function normCal(c){
-  const s=String(c==null?'':c).trim().replace(/,/g,'.');
-  if(s==='') return '';
-  if(s.includes('-')&&!s.startsWith('-')) return s.split('-').map(function(p){const n=parseFloat(p.trim());return isNaN(n)?p.trim():String(n);}).join('-');
-  const n=parseFloat(s); return isNaN(n)?s:String(n);
-}
-function calCoincide(sel,valor){
-  if(!sel.length) return true;
-  const v=normCal(valor);
-  return sel.some(function(x){return normCal(x)===v;});
-}
+function fillSel(id,items,fn){const s=document.getElementById(id);while(s.options.length>1)s.remove(1);items.forEach(function(v){const o=document.createElement('option');o.value=v;o.textContent=fn(v);s.appendChild(o);});}
+function reset(){['fMad','fCalibr','fTam','fFec','fCli'].forEach(id=>document.getElementById(id).value='');render();}
 function filtered(){
-  const cal=filtros.cal,t=filtros.tam,f=filtros.fec;
-  return ALL.filter(r=>calCoincide(cal,r.Calibre)&&(!t.length||t.includes(r.Calidad))&&(!f.length||f.includes(r.Fecha)));
+  const m=document.getElementById('fMad').value,cal=document.getElementById('fCalibr').value,t=document.getElementById('fTam').value,f=document.getElementById('fFec').value,cli=document.getElementById('fCli').value;
+  return ALL.filter(r=>(!m||getMadurez(r.Calibre)===m)&&(!cal||r.Calibre===cal)&&(!t||r.Calidad===t)&&(!f||r.Fecha===f)&&(!cli||(cli==='__esp'?getCliente(r.Calidad,r.Calibre)!=='':getCliente(r.Calidad,r.Calibre)===cli)));
 }
-// -- Los dos botones de descarga de Tarjetas por dia usan el MISMO filtro de
-// fecha (filtros.fec) que ya se ve en esa vista, comparado contra FechaProceso
-// (que es lo que ese filtro representa en toda la app). --
-function filteredIngresado(){
-  const f=filtros.factFecha;  // ahora viven en Facturacion: usan su filtro de fecha
-  return INGRESADO.filter(r=>(!f.length||f.includes(r.FechaProceso)));
-}
-function filteredDespachoDetalle(){
-  // -- Igual que en Descarte: el reporte de Despacho se filtra por la fecha en
-  // que se DESPACHO (no la de Proceso). Filtrar por FechaProceso traia filas
-  // de otro dia (cuando un lote procesado un dia se despacha otro) y ademas
-  // excluia filas de reposicion sin ID (su FechaProceso queda vacia porque esa
-  // columna es una formula que depende del ID). --
-  const f=filtros.factFecha;
-  return DESPACHO.filter(r=>(!f.length||f.includes(r.FechaDespacho)));
-}
-function filteredFacturacion(){
-  const fecha=filtros.factFecha,c=filtros.factCli,cal=filtros.factCal;
-  return DESPACHO.filter(r=>(!fecha.length||fecha.includes(r.FechaDespacho))&&(!c.length||c.includes(r.Cliente))&&(!cal.length||cal.includes(r.Calibre)));
-}
-function filteredDescarte(){
-  const f=filtros.descFec,mot=filtros.descCat;
-  return DESCARTE.filter(r=>(!f.length||f.includes(r.Fecha))&&(!mot.length||mot.includes(r.Motivo)));
-}
-function filteredProcesado(){
-  const cal=filtros.procCal,t=filtros.procTam,f=filtros.procFec,g=filtros.procGrupo;
-  return PROCESADO.filter(r=>calCoincide(cal,r.Calibre)&&(!t.length||t.includes(r.Calidad))&&(!f.length||f.includes(r.Fecha))&&(!g.length||g.includes(r.Grupo)));
-}
-function filteredSeguimiento(){
-  const g=filtros.seguGrupo,f=filtros.seguFec;
-  return PROCESADO.filter(r=>(!g.length||g.includes(r.Grupo))&&(!f.length||f.includes(r.Fecha)));
-}
-function setView(v){
-  currentView=v;
-  ['tarjetas','tabla','bodega','bines','facturacion','descarte','procesado','seguimiento'].forEach(x=>{document.getElementById('v-'+x).style.display=x===v?'':'none';document.getElementById('btn-'+x).classList.toggle('active',x===v);});
-  const esFact = v==='facturacion';
-  const esDesc = v==='descarte';
-  const esProc = v==='procesado';
-  const esSegu = v==='seguimiento';
-  document.getElementById('barInv').style.display = (esFact||esDesc||esProc||esSegu)?'none':'';
-  document.getElementById('barFact').style.display = esFact?'':'none';
-  document.getElementById('barDescarte').style.display = esDesc?'':'none';
-  document.getElementById('barProcesado').style.display = esProc?'':'none';
-  document.getElementById('barSeguimiento').style.display = esSegu?'':'none';
-  document.getElementById('legendInv').style.display = (esFact||esDesc||esProc||esSegu)?'none':'';
-  render();
-}
+function setView(v){currentView=v;['tarjetas','tabla','bodega'].forEach(x=>{document.getElementById('v-'+x).style.display=x===v?'':'none';document.getElementById('btn-'+x).classList.toggle('active',x===v);});render();}
 
 function render(){
   const data=filtered();
   const kg=data.reduce((s,r)=>s+(parseFloat(r.KgDisponibles)||0),0);
-  const rBines=data.filter(r=>isBin(r));
-  const rEstibas=data.filter(r=>!isBin(r));
-  const nBines=rBines.length;
-  const nEstibas=rEstibas.length;
-  const kgBines=rBines.reduce((s,r)=>s+(parseFloat(r.KgDisponibles)||0),0);
-  const kgEstibas=rEstibas.reduce((s,r)=>s+(parseFloat(r.KgDisponibles)||0),0);
-  const pctBines=kg>0?Math.round(kgBines/kg*100):0;
-  const pctEstibas=kg>0?Math.round(kgEstibas/kg*100):0;
-  const rCriticas=data.filter(r=>horasDesdeItem(r)>=48);
-  const rCriticasEstibas=rCriticas.filter(r=>!isBin(r));
-  const rCriticasBines=rCriticas.filter(r=>isBin(r));
-  const kgCriticasEstibas=rCriticasEstibas.reduce((s,r)=>s+(parseFloat(r.KgDisponibles)||0),0);
-  const kgCriticasBines=rCriticasBines.reduce((s,r)=>s+(parseFloat(r.KgDisponibles)||0),0);
-  document.getElementById('kUrgEstibas').textContent=rCriticasEstibas.length.toLocaleString('es-CO');
-  document.getElementById('kUrgEstibasKg').textContent='estibas = '+Math.round(kgCriticasEstibas).toLocaleString('es-CO')+' kilos';
-  document.getElementById('kUrgBines').textContent=rCriticasBines.length.toLocaleString('es-CO');
-  document.getElementById('kUrgBinesKg').textContent='bines = '+Math.round(kgCriticasBines).toLocaleString('es-CO')+' kilos';
+  const nBines=data.filter(r=>isBin(r)).length;
+  const nEstibas=data.filter(r=>!isBin(r)).length;
+  document.getElementById('kUrg').textContent=data.filter(r=>horasDesde(r.Fecha)>=48).length;
   document.getElementById('kE').textContent=nEstibas.toLocaleString('es-CO');
   document.getElementById('kBin').textContent=nBines.toLocaleString('es-CO');
-  document.getElementById('kEKg').textContent=Math.round(kgEstibas).toLocaleString('es-CO')+' kg · '+pctEstibas+'%';
-  document.getElementById('kBinKg').textContent=Math.round(kgBines).toLocaleString('es-CO')+' kg · '+pctBines+'%';
   document.getElementById('kK').textContent=Math.round(kg).toLocaleString('es-CO')+' kg';
   document.getElementById('kF').textContent=[...new Set(data.map(r=>r.Fecha))].length;
   if(currentView==='tarjetas')renderTarjetas(data);
   if(currentView==='tabla')renderTabla(data);
   if(currentView==='bodega')renderBodega(data);
-  if(currentView==='bines')renderBines(data);
-  if(currentView==='facturacion')renderFacturacion(filteredFacturacion());
-  if(currentView==='descarte')renderDescarte(filteredDescarte());
-  if(currentView==='procesado')renderInventarioProcesado(filteredProcesado());
-  if(currentView==='seguimiento')renderSeguimientoGrupos(filteredSeguimiento());
 }
 
 function renderTarjetas(data){
   const el=document.getElementById('v-tarjetas');
   if(!data.length){el.innerHTML='<div class="empty">Sin estibas disponibles.</div>';return;}
   const fechas=[...new Set(data.map(function(r){return r.Fecha;}))].sort();
-  const kgGlobal=data.reduce(function(s,r){return s+(parseFloat(r.KgDisponibles)||0);},0);
   let html='';
   fechas.forEach(function(fecha){
+    const h=horasDesde(fecha);
     const bloque=data.filter(function(r){return r.Fecha===fecha;});
-    const h=horasDesdeGrupo(fecha,bloque);
     const kgB=bloque.reduce(function(s,r){return s+(parseFloat(r.KgDisponibles)||0);},0);
-    const pct=kgGlobal>0?Math.round(kgB/kgGlobal*100):0;
     html+='<div class="dia-block">';
     html+='<div class="dia-hdr"><span class="'+urgClass(h)+'">'+horasLabel(h)+' en bodega</span>';
     html+='<h2>'+fmtF(fecha)+'</h2>';
-    html+='<span class="dia-pct">'+pct+'% del inventario</span>';
     html+='<div class="dia-kg">Total: <strong>'+Math.round(kgB).toLocaleString('es-CO')+' kg</strong></div></div>';
-    const calibresPresentes=[...new Set(bloque.map(function(r){return r.Calibre;}))].sort(function(a,b){
-      return parseFloat(String(a).replace(',','.'))-parseFloat(String(b).replace(',','.'));
-    });
-    calibresPresentes.forEach(function(calVal){
-      const filas=bloque.filter(function(r){return r.Calibre===calVal;});
+    ['madura','pintona','verde'].forEach(function(mad){
+      const filas=bloque.filter(function(r){return getMadurez(r.Calibre)===mad;});
       if(!filas.length) return;
-      const mad=getMadurez(calVal);
       const C=getMadClasses(mad);
       const kgM=filas.reduce(function(s,r){return s+(parseFloat(r.KgDisponibles)||0);},0);
-      const clientesGrupo=[...new Set(filas.map(function(r){return getClienteEspecial(r.Calidad, calVal);}).filter(Boolean))];
       html+='<div class="mad-section">';
       html+='<div class="mad-hdr '+C.hdr+'">';
       html+='<span class="'+C.badge+'">'+C.label+'</span>';
-      html+='<span class="'+C.badge+'" style="font-size:1.15rem">Grado de maduración '+calValLabel(calVal)+'</span>';
-      if(clientesGrupo.length) html+='<span class="'+C.badge+'">'+clientesGrupo.join(', ')+'</span>';
+      html+='<span style="font-size:.73rem;opacity:.8">Calibre '+C.calib+'</span>';
       html+='<span style="margin-left:auto;background:rgba(0,0,0,0.35);color:#fff;padding:3px 12px;border-radius:20px;font-size:.85rem;font-weight:800">'+Math.round(kgM).toLocaleString('es-CO')+' kg</span>';
       html+='</div>';
       html+='<div class="tam-grid '+C.bg+'">';
-      const tamsSet=[...new Set(filas.map(function(r){return r.Calidad;}))];
-      const tamsOrdenados=tamsSet.map(function(tam){
-        const ft=filas.filter(function(r){return r.Calidad===tam;});
+      const tams=[...new Set(filas.map(function(r){var c=getCliente(r.Calidad,r.Calibre);return r.Calidad+'|'+c;}))].sort();
+      tams.forEach(function(tk){
+        const tam=tk.split('|')[0],cliN=tk.split('|')[1];
+        const ft=filas.filter(function(r){return r.Calidad===tam&&getCliente(r.Calidad,r.Calibre)===cliN;});
         const kgT=ft.reduce(function(s,r){return s+(parseFloat(r.KgDisponibles)||0);},0);
-        return {tam:tam,ft:ft,kgT:kgT};
-      }).sort(function(a,b){return b.kgT-a.kgT;});
-      tamsOrdenados.forEach(function(to){
-        const clienteEsp=getClienteEspecial(to.tam, calVal);
+        const calibres=[...new Set(ft.map(function(r){return r.Calibre;}))].sort(function(a,b){return parseFloat(a)-parseFloat(b);});
+        const calStr=calibres.map(function(c){
+          const kgC=ft.filter(function(r){return r.Calibre===c;}).reduce(function(s,r){return s+(parseFloat(r.KgDisponibles)||0);},0);
+          return getCalibreLabel(c)+': '+Math.round(kgC).toLocaleString('es-CO')+' kg';
+        }).join(' | ');
         html+='<div class="tam-card '+C.card+'">';
-        html+='<div class="tam-name" style="font-size:1.15rem;font-weight:800;color:#0f172a;margin-bottom:3px">'+(TAM_NAMES[to.tam]||to.tam)+clienteBadgeHtml(clienteEsp)+'</div>';
-        html+='<div style="font-size:1.35rem;font-weight:800;color:#1e293b;margin-top:4px">'+Math.round(to.kgT).toLocaleString('es-CO')+' kg</div>';
-        html+='<div style="font-size:.92rem;font-weight:800;color:#1e293b;margin-top:5px">'+to.ft.length+' estiba'+(to.ft.length>1?'s':'')+'</div>';
+        html+='<div class="tam-name" style="font-size:.68rem;color:#64748b;margin-bottom:2px">'+(TAM_NAMES[tam]||tam)+'</div>'+cliBadge(cliN);
+        html+='<div style="font-size:1.4rem;font-weight:900;color:#0f172a;line-height:1">'+calibres.map(function(c){return String(c).replace(',','.');}).join(' &middot; ')+'</div>';
+        html+='<div style="font-size:1rem;font-weight:700;color:#1e293b;margin-top:4px">'+Math.round(kgT).toLocaleString('es-CO')+' kg</div>';
+        html+='<div style="font-size:.65rem;color:#64748b;margin-top:3px">'+ft.length+' estiba'+(ft.length>1?'s':'')+'</div>';
         html+='</div>';
       });
       html+='</div></div>';
@@ -1319,341 +390,93 @@ function renderTarjetas(data){
   el.innerHTML=html;
 }
 
-function renderTabla(dataOriginal){
+function renderTabla(data){
   const el=document.getElementById('v-tabla');
-  // Solo filas con fecha de ingreso a inventario y kilos final validos
-  const data=dataOriginal.filter(function(r){return r.Fecha && r.Fecha.trim()!=='' && (parseFloat(r.KgDisponibles)||0)>0;});
   if(!data.length){el.innerHTML='<div class="empty">Sin estibas disponibles.</div>';return;}
   const fechas=[...new Set(data.map(function(r){return r.Fecha;}))].sort();
-  const tams=[...new Set(data.map(function(r){return r.Calidad;}))].sort();
+  const tams=[...new Set(data.map(function(r){return r.Calidad+'|'+getCliente(r.Calidad,r.Calibre);}))].sort();
   const agg={};
   data.forEach(function(r){
-    const cal=r.Calibre;
+    const mad=getMadurez(r.Calibre);
     if(!agg[r.Fecha]) agg[r.Fecha]={};
-    if(!agg[r.Fecha][cal]) agg[r.Fecha][cal]={};
-    agg[r.Fecha][cal][r.Calidad]=(agg[r.Fecha][cal][r.Calidad]||0)+(parseFloat(r.KgDisponibles)||0);
+    if(!agg[r.Fecha][mad]) agg[r.Fecha][mad]={};
+    var tk=r.Calidad+'|'+getCliente(r.Calidad,r.Calibre);
+    agg[r.Fecha][mad][tk]=(agg[r.Fecha][mad][tk]||0)+(parseFloat(r.KgDisponibles)||0);
   });
-  // -- Total de kg por fecha (todos los colores) y total del periodo, para calcular
-  // el % de participacion DIARIA de cada color (verde/pintona/madura) mas abajo --
-  const totalesPorFecha={};
+  let html='<table class="ctable"><thead><tr><th class="left">Madurez / Tamano</th>';
   fechas.forEach(function(f){
-    totalesPorFecha[f]=Object.values(agg[f]||{}).reduce(function(s,m){return s+Object.values(m).reduce(function(a,b){return a+b;},0);},0);
-  });
-  const grandTotalPeriodo=fechas.reduce(function(s,f){return s+totalesPorFecha[f];},0);
-  let html='<table class="ctable"><thead><tr><th class="left">Grado de maduración / Calibre</th>';
-  fechas.forEach(function(f){
-    const h=horasDesdeGrupo(f, data.filter(function(r){return r.Fecha===f;}));
+    const h=horasDesde(f);
     html+='<th>'+fmtF(f)+'<br><small style="color:'+urgColor(h)+'">'+horasLabel(h)+'</small></th>';
   });
-  html+='<th>Total kg</th><th style="width:1%">%</th></tr></thead><tbody>';
-  const calibresPresentes=[...new Set(data.map(function(r){return r.Calibre;}))].sort(function(a,b){
-    return parseFloat(String(a).replace(',','.'))-parseFloat(String(b).replace(',','.'));
-  });
-  // -- % de participacion AGRUPADO por color (verde/pintona/madura), sumando TODOS
-  // los calibres que caen en ese color (ej. "0", "0.5", "1" y "0,0 - 1,0" son todos
-  // verde) -- no un % distinto por cada valor de calibre. --
-  const madTotalPorFecha={};
-  calibresPresentes.forEach(function(calVal){
-    const mad=getMadurez(calVal);
-    if(!madTotalPorFecha[mad]) madTotalPorFecha[mad]={};
-    fechas.forEach(function(f){
-      const kg=Object.values((agg[f]&&agg[f][calVal])||{}).reduce(function(s,v){return s+v;},0);
-      madTotalPorFecha[mad][f]=(madTotalPorFecha[mad][f]||0)+kg;
-    });
-  });
-  const madGrandTotal={};
-  Object.keys(madTotalPorFecha).forEach(function(mad){
-    madGrandTotal[mad]=fechas.reduce(function(s,f){return s+(madTotalPorFecha[mad][f]||0);},0);
-  });
-  const madPctMostrado=new Set(); // el % solo se muestra en la primera banda de cada color
-  calibresPresentes.forEach(function(calVal){
-    const mad=getMadurez(calVal);
+  html+='<th>Total kg</th></tr></thead><tbody>';
+  ['madura','pintona','verde'].forEach(function(mad){
     const C=getMadClasses(mad);
-    const bgH=madBg(mad), fgH=madFg(mad);
-    // -- Precalcular totales por tam y ordenar de mayor a menor --
-    const filas=tams.map(function(tam){
+    const bgH=mad==='verde'?'#166534':mad==='pintona'?'#854d0e':'#9a3412';
+    html+='<tr class="mad-group-hdr"><td class="left" colspan="'+(fechas.length+2)+'" style="background:'+bgH+';color:#fff">'+C.label+' &mdash; calibre '+C.calib+'</td></tr>';
+    tams.forEach(function(tam){
       let total=0,hasData=false;
-      const kgPorFecha={};
+      var tp=tam.split('|');
+      let row='<tr><td class="left" style="padding-left:20px;color:#1e293b;font-weight:700">'+(TAM_NAMES[tp[0]]||tp[0])+(tp[1]?' <span class="cli-badge">&#9733; '+tp[1]+'</span>':'')+'</td>';
       fechas.forEach(function(f){
-        const kg=(agg[f]&&agg[f][calVal]&&agg[f][calVal][tam])||0;
-        kgPorFecha[f]=kg;
-        if(kg>0) hasData=true;
+        const kg=(agg[f]&&agg[f][mad]&&agg[f][mad][tam])||0;
         total+=kg;
-      });
-      return {tam:tam,total:total,hasData:hasData,kgPorFecha:kgPorFecha};
-    }).filter(function(x){return x.hasData;}).sort(function(a,b){return b.total-a.total;});
-    if(!filas.length) return;
-    // -- % y total en kg del color completo (verde/pintona/madura), no de este
-    // calibre puntual -- el % solo se muestra una vez, en la primera banda de ese
-    // color; el total en kg si se repite en todas sus bandas. --
-    const esPrimeraDelColor=!madPctMostrado.has(mad);
-    if(esPrimeraDelColor) madPctMostrado.add(mad);
-    // Un decimal para que los 3 colores sumen ~100% (redondeando a entero, verde+pintona+madura solia dar 99%)
-    const pctTotal=grandTotalPeriodo>0?(((madGrandTotal[mad]||0)/grandTotalPeriodo)*100).toFixed(1).replace('.',','):null;
-    const kgTotalColor=Math.round(madGrandTotal[mad]||0).toLocaleString('es-CO');
-    // -- El % va aparte, en la columna "Total kg" (solo en la primera banda de cada
-    // color) -- el resto de la banda (titulo + total en kg) sigue igual a la izquierda. --
-    html+='<tr class="mad-group-hdr"><td class="left" colspan="'+(fechas.length+1)+'" style="background:'+bgH+';color:'+fgH+'">';
-    html+='<span style="font-weight:800">'+C.label+' &mdash; grado de maduración '+calValLabel(calVal)+'</span>';
-    html+='<span style="margin-left:14px;font-weight:800;font-size:1.05rem">'+kgTotalColor+' kg</span>';
-    html+='</td>';
-    html+='<td style="background:'+bgH+';color:'+fgH+'"></td>';
-    html+='<td style="background:'+bgH+';color:'+fgH+'">'+(esPrimeraDelColor&&pctTotal!==null?'<span style="font-weight:800;font-size:1.3rem">'+pctTotal+'%</span>':'')+'</td>';
-    html+='</tr>';
-    filas.forEach(function(fi){
-      const clienteEsp=getClienteEspecial(fi.tam, calVal);
-      let row='<tr><td class="left" style="padding-left:20px;color:#1e293b;font-weight:700">'+(TAM_NAMES[fi.tam]||fi.tam)+clienteBadgeHtml(clienteEsp)+'</td>';
-      fechas.forEach(function(f){
-        const kg=fi.kgPorFecha[f];
-        if(kg>0) row+='<td class="'+C.cell+'">'+Math.round(kg).toLocaleString('es-CO')+'</td>';
+        if(kg>0){hasData=true;row+='<td class="'+C.cell+'">'+Math.round(kg).toLocaleString('es-CO')+'</td>';}
         else row+='<td style="color:#ccc">&mdash;</td>';
       });
-      // -- % de participacion de ESTA categoria (tam) sobre el total general del
-      // periodo (todas las fechas, todos los colores) -- va al lado derecho del
-      // total en kg de la fila. --
-      const pctTam=grandTotalPeriodo>0?((fi.total/grandTotalPeriodo)*100).toFixed(1).replace('.',','):'0,0';
-      row+='<td class="'+C.txt+'">'+Math.round(fi.total).toLocaleString('es-CO')+'</td>';
-      row+='<td class="'+C.txt+'">'+pctTam+'%</td></tr>';
-      html+=row;
+      row+='<td class="'+C.txt+'">'+(total>0?Math.round(total).toLocaleString('es-CO'):'&mdash;')+'</td></tr>';
+      if(hasData) html+=row;
     });
   });
+  let grand=0;
   html+='<tr class="tfoot-row"><td class="left">TOTAL GENERAL</td>';
   fechas.forEach(function(f){
-    html+='<td>'+Math.round(totalesPorFecha[f]||0).toLocaleString('es-CO')+'</td>';
+    const kg=Object.values(agg[f]||{}).reduce(function(s,m){return s+Object.values(m).reduce(function(a,b){return a+b;},0);},0);
+    grand+=kg;
+    html+='<td>'+Math.round(kg).toLocaleString('es-CO')+'</td>';
   });
-  html+='<td>'+Math.round(grandTotalPeriodo).toLocaleString('es-CO')+'</td>';
-  html+='<td>'+(grandTotalPeriodo>0?'100,0':'0,0')+'%</td></tr></tbody></table>';
-  el.innerHTML=html;
-}
-
-// -- INVENTARIO PROCESADO: TODO lo que entro a Proceso (columna Neto), sin importar si
-// ya tiene despacho final o no -- es el "espejo" de Tabla Inventario pero transpuesto:
-// Grupo encima de Calibre (tamaño) en filas -- como una tabla dinamica, cada Grupo
-// de mayor a menor y dentro de el sus Calibres de mayor a menor -- y Grado de
-// maduración en columnas, agrupadas y coloreadas por color igual que Tabla Inventario. --
-// -- Exportar Inventario procesado a Excel: dia a dia, para poder validar el avance
-// de color (verde/pintona/madura) de cada Grupo. Si un mismo Grupo tiene dias en
-// mas de una semana, cada dia sale con su propia Semana (no se mezclan). --
-// Filtro interno (solo aplica a este descargable, no a la tabla en pantalla ni a
-// los demas filtros): estas categorias de Calibre (tamaño/Calidad) se excluyen.
-const PROC_EXPORT_EXCLUIR=['AD1','AD2','AD3','ADGUA','ADBABY','AD-PIND','AD-PJUG'];
-function construirFilasExportProcesado(data){
-  const dataValida=data.filter(function(r){
-    return r.Fecha && r.Fecha.trim()!=='' && PROC_EXPORT_EXCLUIR.indexOf(String(r.Calidad||'').trim().toUpperCase())===-1;
-  });
-  const grupos={};
-  const orden=[];
-  dataValida.forEach(function(r){
-    const grp=r.Grupo||'(Sin grupo)';
-    const key=r.Fecha+'||'+grp;
-    if(!grupos[key]){ grupos[key]={fecha:r.Fecha,grupo:grp,verde:0,pintona:0,madura:0}; orden.push(key); }
-    const mad=getMadurez(r.Calibre);
-    grupos[key][mad]=(grupos[key][mad]||0)+(parseFloat(r.Neto)||0);
-  });
-  const filas=orden.map(function(k){return grupos[k];}).sort(function(a,b){
-    if(a.grupo!==b.grupo) return a.grupo<b.grupo?-1:1;
-    return a.fecha<b.fecha?-1:(a.fecha>b.fecha?1:0);
-  });
-  return filas.map(function(f){
-    const total=f.verde+f.pintona+f.madura;
-    const pct=function(v){return total>0?Math.round((v/total)*1000)/10:0;};
-    const semana='Semana '+String(isoWeekInfo(f.fecha).week).padStart(2,'0');
-    return [semana,f.fecha,f.grupo,Math.round(f.verde),pct(f.verde),Math.round(f.pintona),pct(f.pintona),Math.round(f.madura),pct(f.madura),Math.round(total)];
-  });
-}
-const PROC_EXPORT_HEADERS=['Semana','Fecha','Grupo','Kg Verde','% Verde','Kg Pintona','% Pintona','Kg Madura','% Madura','Total Kg'];
-
-function exportExcelProcesado(){
-  // -- Se movio de Inventario procesado a Seguimiento Grupos: ahora toma los datos
-  // con los filtros de ESA vista (Grupo/Fecha), no los de Inventario procesado. --
-  const filas=construirFilasExportProcesado(filteredSeguimiento());
-  if(!filas.length){ alert('No hay datos de seguimiento para exportar.'); return; }
-  const ws=XLSX.utils.aoa_to_sheet([PROC_EXPORT_HEADERS].concat(filas));
-  const wb=XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb,ws,'Seguimiento grupos');
-  guardarXLSX(wb,'SeguimientoGrupos.xlsx');
-}
-
-// -- SEGUIMIENTO GRUPOS: la misma informacion del descargable de Inventario procesado
-// (Semana, Fecha, Grupo, Kg y % por color) pero en pantalla, como tabla, con filtros
-// propios de Grupo y Fecha -- ordenada por Semana/Fecha de menor a mayor y Grupo. --
-function renderSeguimientoGrupos(data){
-  const el=document.getElementById('v-seguimiento');
-  // -- Mismo filtro interno que el descargable: estas categorias no se muestran ni
-  // en esta tabla ni en el Excel de Seguimiento Grupos --
-  const dataValida=data.filter(function(r){
-    return r.Fecha && r.Fecha.trim()!=='' && PROC_EXPORT_EXCLUIR.indexOf(String(r.Calidad||'').trim().toUpperCase())===-1;
-  });
-  if(!dataValida.length){el.innerHTML='<div class="empty">Sin datos de seguimiento en el periodo seleccionado.</div>';return;}
-  const grupos={};
-  const orden=[];
-  dataValida.forEach(function(r){
-    const grp=r.Grupo||'(Sin grupo)';
-    const key=r.Fecha+'||'+grp;
-    if(!grupos[key]){ grupos[key]={fecha:r.Fecha,grupo:grp,verde:0,pintona:0,madura:0}; orden.push(key); }
-    const mad=getMadurez(r.Calibre);
-    grupos[key][mad]=(grupos[key][mad]||0)+(parseFloat(r.Neto)||0);
-  });
-  // -- Orden: Semana (se deriva de la Fecha) y Fecha de menor a mayor, y Grupo --
-  const filas=orden.map(function(k){return grupos[k];}).sort(function(a,b){
-    if(a.fecha!==b.fecha) return a.fecha<b.fecha?-1:1;
-    return String(a.grupo).localeCompare(String(b.grupo),'es',{numeric:true});
-  });
-
-  const Cv=getMadClasses('verde'), Cp=getMadClasses('pintona'), Cm=getMadClasses('madura');
-  const bgV=madBg('verde'), fgV=madFg('verde');
-  const bgP=madBg('pintona'), fgP=madFg('pintona');
-  const bgM=madBg('madura'), fgM=madFg('madura');
-
-  // -- Total recuperado de TODAS las fechas/grupos filtrados: kg y % de cada color --
-  let granVerde=0, granPintona=0, granMadura=0;
-  filas.forEach(function(f){ granVerde+=f.verde; granPintona+=f.pintona; granMadura+=f.madura; });
-  const granTotal=granVerde+granPintona+granMadura;
-  const pctG=function(v){return granTotal>0?(v/granTotal*100).toFixed(1).replace('.',','):'0,0';};
-
-  let html='<table class="ctable"><thead>';
-  html+='<tr><th class="left" rowspan="2">Semana</th><th class="left" rowspan="2">Fecha</th><th class="left" rowspan="2">Grupo</th>';
-  html+='<th colspan="2" style="background:'+bgV+';color:'+fgV+'">VERDE</th>';
-  html+='<th colspan="2" style="background:'+bgP+';color:'+fgP+'">PINTONA</th>';
-  html+='<th colspan="2" style="background:'+bgM+';color:'+fgM+'">MADURA</th>';
-  html+='</tr><tr>';
-  // -- Total recuperado de TODAS las fechas/grupos filtrados, puesto directamente en
-  // la fila de encabezado KG/%, debajo de cada color (donde se pidio, no en un banner aparte) --
-  html+='<th style="background:'+bgV+';color:'+fgV+'">'+Math.round(granVerde).toLocaleString('es-CO')+' kg</th><th style="background:'+bgV+';color:'+fgV+'">'+pctG(granVerde)+'%</th>';
-  html+='<th style="background:'+bgP+';color:'+fgP+'">'+Math.round(granPintona).toLocaleString('es-CO')+' kg</th><th style="background:'+bgP+';color:'+fgP+'">'+pctG(granPintona)+'%</th>';
-  html+='<th style="background:'+bgM+';color:'+fgM+'">'+Math.round(granMadura).toLocaleString('es-CO')+' kg</th><th style="background:'+bgM+';color:'+fgM+'">'+pctG(granMadura)+'%</th>';
-  html+='</tr></thead><tbody>';
-
-  filas.forEach(function(f){
-    const total=f.verde+f.pintona+f.madura;
-    const pct=function(v){return total>0?(v/total*100).toFixed(1).replace('.',','):'0,0';};
-    const semana='Semana '+String(isoWeekInfo(f.fecha).week).padStart(2,'0');
-    let row='<tr><td class="left">'+semana+'</td><td class="left">'+fmtF(f.fecha)+'</td><td class="left" style="font-weight:700">'+f.grupo+'</td>';
-    row+= f.verde>0 ? ('<td class="'+Cv.cell+'">'+Math.round(f.verde).toLocaleString('es-CO')+'</td><td class="'+Cv.cell+'">'+pct(f.verde)+'%</td>') : '<td style="color:#ccc">&mdash;</td><td style="color:#ccc">&mdash;</td>';
-    row+= f.pintona>0 ? ('<td class="'+Cp.cell+'">'+Math.round(f.pintona).toLocaleString('es-CO')+'</td><td class="'+Cp.cell+'">'+pct(f.pintona)+'%</td>') : '<td style="color:#ccc">&mdash;</td><td style="color:#ccc">&mdash;</td>';
-    row+= f.madura>0 ? ('<td class="'+Cm.cell+'">'+Math.round(f.madura).toLocaleString('es-CO')+'</td><td class="'+Cm.cell+'">'+pct(f.madura)+'%</td>') : '<td style="color:#ccc">&mdash;</td><td style="color:#ccc">&mdash;</td>';
-    row+='</tr>';
-    html+=row;
-  });
-  html+='</tbody></table>';
-  el.innerHTML=html;
-}
-
-function renderInventarioProcesado(data){
-  const el=document.getElementById('v-procesado');
-  const dataValida=data.filter(function(r){return r.Fecha && r.Fecha.trim()!=='' && r.Calidad && r.Calidad.trim()!=='';});
-  if(!dataValida.length){el.innerHTML='<div class="empty">Sin inventario procesado en el periodo seleccionado.</div>';return;}
-  const agg={};            // agg[grupo][calVal][tam] = neto
-  const totalPorCal={};    // total por columna (Grado de maduración), global
-  const totalPorGrupo={};  // total por grupo (banda superior)
-  dataValida.forEach(function(r){
-    const grp=r.Grupo||'(Sin grupo)', cal=r.Calibre, neto=parseFloat(r.Neto)||0;
-    if(!agg[grp]) agg[grp]={};
-    if(!agg[grp][cal]) agg[grp][cal]={};
-    agg[grp][cal][r.Calidad]=(agg[grp][cal][r.Calidad]||0)+neto;
-    totalPorCal[cal]=(totalPorCal[cal]||0)+neto;
-    totalPorGrupo[grp]=(totalPorGrupo[grp]||0)+neto;
-  });
-  // -- Columnas (Grado de maduración) GLOBALES, orden ascendente, agrupadas por color como en Tabla Inventario --
-  const calibresPresentes=[...new Set(dataValida.map(function(r){return r.Calibre;}))].sort(function(a,b){
-    return parseFloat(String(a).replace(',','.'))-parseFloat(String(b).replace(',','.'));
-  });
-  const grandTotal=calibresPresentes.reduce(function(s,c){return s+(totalPorCal[c]||0);},0);
-
-  // -- Agrupar las columnas consecutivas del mismo color para el encabezado superior --
-  const gruposColor=[];
-  calibresPresentes.forEach(function(calVal){
-    const mad=getMadurez(calVal);
-    const ultimo=gruposColor[gruposColor.length-1];
-    if(ultimo&&ultimo.mad===mad) ultimo.cols.push(calVal);
-    else gruposColor.push({mad:mad,cols:[calVal]});
-  });
-  const madTotal={};
-  calibresPresentes.forEach(function(calVal){
-    const mad=getMadurez(calVal);
-    madTotal[mad]=(madTotal[mad]||0)+(totalPorCal[calVal]||0);
-  });
-  const madPctMostrado=new Set();
-
-  let html='<table class="ctable"><thead>';
-  html+='<tr><th class="left" rowspan="2">Grupo / Calibre / Grado de maduración</th>';
-  gruposColor.forEach(function(gc){
-    const C=getMadClasses(gc.mad);
-    const bgH=madBg(gc.mad), fgH=madFg(gc.mad);
-    const esPrimeraDelColor=!madPctMostrado.has(gc.mad);
-    if(esPrimeraDelColor) madPctMostrado.add(gc.mad);
-    const pctColor=grandTotal>0?(((madTotal[gc.mad]||0)/grandTotal)*100).toFixed(1).replace('.',','):null;
-    const kgTotalColor=Math.round(madTotal[gc.mad]||0).toLocaleString('es-CO');
-    html+='<th colspan="'+gc.cols.length+'" style="background:'+bgH+';color:'+fgH+'">';
-    html+='<div style="font-size:.78rem">'+C.label+'</div>';
-    html+='<div style="font-size:.75rem;font-weight:800;text-transform:none;letter-spacing:0">'+kgTotalColor+' kg'+(esPrimeraDelColor&&pctColor!==null?' &middot; <span style="font-size:.95rem">'+pctColor+'%</span>':'')+'</div>';
-    html+='</th>';
-  });
-  html+='<th rowspan="2">Total general</th><th rowspan="2" style="width:1%">%</th></tr><tr>';
-  calibresPresentes.forEach(function(calVal){
-    const mad=getMadurez(calVal);
-    const bgH=madBg(mad), fgH=madFg(mad);
-    html+='<th style="background:'+bgH+';color:'+fgH+'">'+calValLabel(calVal)+'</th>';
-  });
-  html+='</tr></thead><tbody>';
-
-  // -- Grupos (banda superior, como filas de una tabla dinamica): de mayor a menor por su Neto total --
-  const grupos=Object.keys(totalPorGrupo).sort(function(a,b){return totalPorGrupo[b]-totalPorGrupo[a];});
-  grupos.forEach(function(grp){
-    html+='<tr class="mad-group-hdr"><td class="left" colspan="'+(calibresPresentes.length+1)+'" style="background:#1e293b;color:#fff">';
-    // -- "GF" antes del numero de grupo: solo se muestra asi en esta tabla, no cambia
-    // el dato ni el filtro (el "(Sin grupo)" de las filas sin dato se deja tal cual). --
-    const grpLabel=grp==='(Sin grupo)'?grp:'GF'+grp;
-    html+='<span style="font-weight:800">'+grpLabel+'</span>';
-    html+='<span style="margin-left:14px;font-weight:800;font-size:1.05rem">'+Math.round(totalPorGrupo[grp]).toLocaleString('es-CO')+' kg</span>';
-    html+='</td></tr>';
-
-    // -- Calibres (tamaño) de ESTE grupo, de mayor a menor por su total dentro del grupo --
-    const totalPorTamGrupo={};
-    calibresPresentes.forEach(function(calVal){
-      Object.keys((agg[grp]&&agg[grp][calVal])||{}).forEach(function(t){
-        totalPorTamGrupo[t]=(totalPorTamGrupo[t]||0)+agg[grp][calVal][t];
-      });
-    });
-    const tamsGrupo=Object.keys(totalPorTamGrupo).sort(function(a,b){return totalPorTamGrupo[b]-totalPorTamGrupo[a];});
-
-    tamsGrupo.forEach(function(t){
-      let row='<tr><td class="left" style="padding-left:20px;font-weight:700;color:#1e293b">'+(TAM_NAMES[t]||t)+'</td>';
-      calibresPresentes.forEach(function(calVal){
-        const mad=getMadurez(calVal);
-        const C=getMadClasses(mad);
-        const v=(agg[grp]&&agg[grp][calVal]&&agg[grp][calVal][t])||0;
-        if(v>0) row+='<td class="'+C.cell+'">'+Math.round(v).toLocaleString('es-CO')+'</td>';
-        else row+='<td style="color:#ccc">&mdash;</td>';
-      });
-      const pctTam=grandTotal>0?((totalPorTamGrupo[t]/grandTotal)*100).toFixed(1).replace('.',','):'0,0';
-      row+='<td>'+Math.round(totalPorTamGrupo[t]||0).toLocaleString('es-CO')+'</td>';
-      row+='<td>'+pctTam+'%</td></tr>';
-      html+=row;
-    });
-  });
-
-  html+='<tr class="tfoot-row"><td class="left">TOTAL GENERAL</td>';
-  calibresPresentes.forEach(function(calVal){ html+='<td>'+Math.round(totalPorCal[calVal]||0).toLocaleString('es-CO')+'</td>'; });
-  html+='<td>'+Math.round(grandTotal).toLocaleString('es-CO')+'</td>';
-  html+='<td>'+(grandTotal>0?'100,0':'0,0')+'%</td></tr></tbody></table>';
+  html+='<td>'+Math.round(grand).toLocaleString('es-CO')+'</td></tr></tbody></table>';
   el.innerHTML=html;
 }
 
 function renderBodega(data){
   const el=document.getElementById('v-bodega');
+  if(!data.length){el.innerHTML='<div class="empty">Sin estibas disponibles.</div>';return;}
+
+  const bines   = data.filter(r=>isBin(r));
   const estibas = data.filter(r=>!isBin(r));
-  if(!estibas.length){el.innerHTML='<div class="empty">Sin estibas disponibles.</div>';return;}
   let html = '';
+
+  // ── BINES ─────────────────────────────────────────────────────────────────
+  if(bines.length>0){
+    html += '<div style="background:#f5f3ff;border:2px solid #8b5cf6;border-radius:12px;overflow:hidden;margin-bottom:12px">';
+    html += '<div style="background:#7c3aed;padding:10px 16px;display:flex;align-items:center;gap:10px">';
+    html += '<span style="font-size:.9rem;font-weight:700;color:#fff">BINES EN BODEGA</span>';
+    html += '<span style="background:#fff;color:#7c3aed;padding:2px 10px;border-radius:20px;font-size:.72rem;font-weight:800">'+bines.length+' bines</span>';
+    html += '</div><div style="display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px">';
+    bines.forEach(function(r){
+      const h   = horasDesde(r.Fecha);
+      const mad = getMadurez(r.Calibre);
+      const dot = mad==='verde'?'#16a34a':mad==='pintona'?'#ca8a04':'#ea580c';
+      const lbl = mad==='verde'?'Verde':mad==='pintona'?'Pintona':'Madura';
+      html += '<div style="background:#fff;border:1px solid #ddd6fe;border-left:4px solid '+dot+';border-radius:8px;padding:8px 12px;min-width:130px">';
+      html += '<div style="font-size:.78rem;font-weight:800;color:#5b21b6">Bin '+r.Bin+'</div>';
+      html += '<div style="font-size:.72rem;color:#475569;margin-top:2px">'+r.Calidad+' &middot; '+r.Nombre+'</div>'+cliBadge(getCliente(r.Calidad,r.Calibre));
+      html += '<div style="font-size:.72rem;font-weight:700;margin-top:3px;color:'+dot+'">'+lbl+' &middot; Calibre '+r.Calibre+'</div>';
+      html += '<div style="font-size:.7rem;color:#64748b;margin-top:2px">'+Math.round(parseFloat(r.KgDisponibles)||0).toLocaleString('es-CO')+' kg</div>';
+      html += '<div style="font-size:.68rem;font-weight:700;margin-top:3px;color:'+urgColor(h)+'">'+horasLabel(h)+' en reposo</div>';
+      html += '</div>';
+    });
+    html += '</div></div>';
+  }
 
   // ── ESTIBAS ───────────────────────────────────────────────────────────────
   const fechas = [...new Set(estibas.map(function(r){return r.Fecha;}))].sort();
-  const maxH   = fechas.length ? Math.max.apply(null, fechas.map(function(f){return horasDesdeGrupo(f, estibas.filter(function(r){return r.Fecha===f;}));})) : 0;
+  const maxH   = fechas.length ? Math.max.apply(null, fechas.map(function(f){return horasDesde(f);})) : 0;
 
   html += '<div class="bod-grid">';
   fechas.forEach(function(fecha){
+    const h      = horasDesde(fecha);
     const bloque = estibas.filter(function(r){return r.Fecha===fecha;});
-    const h      = horasDesdeGrupo(fecha, bloque);
     const kgT    = bloque.reduce(function(s,r){return s+(parseFloat(r.KgDisponibles)||0);},0);
     const pct    = Math.min(100, Math.round((h/Math.max(maxH,1))*100));
 
@@ -1665,30 +488,24 @@ function renderBodega(data){
     html += '<div class="urg-txt" style="color:'+urgColor(h)+'">'+h+'h en bodega &mdash; '+pct+'% urgencia</div></div>';
     html += '<div class="bod-items">';
 
-    const calibresPresentes=[...new Set(bloque.map(function(r){return r.Calibre;}))].sort(function(a,b){
-      return parseFloat(String(a).replace(',','.'))-parseFloat(String(b).replace(',','.'));
-    });
-    calibresPresentes.forEach(function(calVal){
-      const fm = bloque.filter(function(r){return r.Calibre===calVal;});
+    ['madura','pintona','verde'].forEach(function(mad){
+      const fm = bloque.filter(function(r){return getMadurez(r.Calibre)===mad;});
       if(!fm.length) return;
-      const mad = getMadurez(calVal);
       const C    = getMadClasses(mad);
-      const tamsSet = [...new Set(fm.map(function(r){return r.Calidad;}))];
-      const tamsOrdenados = tamsSet.map(function(tam){
-        const ft  = fm.filter(function(r){return r.Calidad===tam;});
+      const tams = [...new Set(fm.map(function(r){return r.Calidad+'|'+getCliente(r.Calidad,r.Calibre);}))].sort();
+      tams.forEach(function(tk){
+        const tam=tk.split('|')[0],cliN=tk.split('|')[1];
+        const ft  = fm.filter(function(r){return r.Calidad===tam&&getCliente(r.Calidad,r.Calibre)===cliN;});
         const kg  = ft.reduce(function(s,r){return s+(parseFloat(r.KgDisponibles)||0);},0);
-        return {tam:tam,kg:kg};
-      }).sort(function(a,b){return b.kg-a.kg;});
-      const bgC = madBg(mad), fgC = madFg(mad);
-      tamsOrdenados.forEach(function(to){
-        const clienteEsp=getClienteEspecial(to.tam, calVal);
+        const cals= [...new Set(ft.map(function(r){return r.Calibre;}))].sort(function(a,b){return parseFloat(a)-parseFloat(b);});
+        const bgC = mad==='verde'?'#166534':mad==='pintona'?'#854d0e':'#9a3412';
         html += '<div class="bod-item" style="background:'+bgC+';border-radius:6px;padding:6px 8px;display:flex;align-items:center;gap:8px">';
-        html += '<div class="bod-dot" style="background:'+fgC+';width:9px;height:9px;border-radius:50%;flex-shrink:0"></div>';
-        html += '<div style="flex:1;font-size:.74rem;font-weight:600;color:'+fgC+'">';
-        html += '<div>'+C.label+' &middot; '+(TAM_NAMES[to.tam]||to.tam)+clienteBadgeHtml(clienteEsp)+'</div>';
-        html += '<div style="font-size:.68rem;font-weight:800;opacity:.9">Grado de maduración '+calValLabel(calVal)+'</div>';
+        html += '<div class="bod-dot" style="background:#fff;width:9px;height:9px;border-radius:50%;flex-shrink:0"></div>';
+        html += '<div style="flex:1;font-size:.74rem;font-weight:600;color:#fff">';
+        html += '<div>'+C.label+' &middot; '+(TAM_NAMES[tam]||tam)+(cliN?' <span style="background:#fff;color:#1d4ed8;padding:1px 7px;border-radius:12px;font-size:.62rem;font-weight:800">&#9733; '+cliN+'</span>':'')+'</div>';
+        html += '<div style="font-size:.68rem;font-weight:800;opacity:.9">'+cals.map(function(c){return String(c).replace(',','.');}).join(' &middot; ')+'</div>';
         html += '</div>';
-        html += '<div style="font-size:.82rem;font-weight:800;color:'+fgC+'">'+Math.round(to.kg).toLocaleString('es-CO')+' kg</div>';
+        html += '<div style="font-size:.82rem;font-weight:800;color:#fff">'+Math.round(kg).toLocaleString('es-CO')+' kg</div>';
         html += '</div>';
       });
     });
@@ -1696,506 +513,6 @@ function renderBodega(data){
   });
   html += '</div>';
   el.innerHTML = html;
-}
-
-function madTextColor(mad){return mad==='verde'?'#15803d':mad==='pintona'?'#a16207':'#c2410c';}
-
-function renderBines(data){
-  const el=document.getElementById('v-bines');
-  const bines = data.filter(r=>isBin(r)).slice().sort(function(a,b){return (parseFloat(b.KgDisponibles)||0)-(parseFloat(a.KgDisponibles)||0);});
-  if(!bines.length){el.innerHTML='<div class="empty">Sin bines disponibles.</div>';return;}
-
-  const kgTotal = bines.reduce(function(s,r){return s+(parseFloat(r.KgDisponibles)||0);},0);
-  let html = '<div style="background:#f8fafc;border:2px solid #e2e8f0;border-radius:12px;overflow:hidden">';
-  html += '<div style="background:#1e293b;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">';
-  html += '<span style="font-size:1.1rem;font-weight:800;color:#fff">BINES EN BODEGA</span>';
-  html += '<span style="background:#fff;color:#1e293b;padding:3px 12px;border-radius:20px;font-size:.85rem;font-weight:800">'+bines.length+' bines</span>';
-  html += '<span style="margin-left:auto;background:rgba(255,255,255,0.2);color:#fff;padding:3px 12px;border-radius:20px;font-size:.85rem;font-weight:800">'+Math.round(kgTotal).toLocaleString('es-CO')+' kg</span>';
-  html += '</div><div style="display:flex;flex-wrap:wrap;gap:10px;padding:16px 18px">';
-  bines.forEach(function(r){
-    const h   = horasDesdeItem(r);
-    const mad = getMadurez(r.Calibre);
-    const accent = madBg(mad)==='#166534'?'#16a34a':madBg(mad);
-    const txt = madTextColor(mad);
-    const lbl = mad==='verde'?'Verde':mad==='pintona'?'Pintona':'Madura';
-    const clienteEsp = getClienteEspecial(r.Calidad, r.Calibre);
-    html += '<div style="background:#fff;border:1px solid #e2e8f0;border-left:4px solid '+accent+';border-radius:8px;padding:10px 14px;min-width:160px">';
-    html += '<div style="font-size:.95rem;font-weight:800;color:#1e293b">Bin '+r.Bin+'</div>';
-    html += '<div style="font-size:.85rem;color:#475569;margin-top:2px">'+r.Calidad+' &middot; '+r.Nombre+clienteBadgeHtml(clienteEsp)+'</div>';
-    html += '<div style="font-size:.78rem;color:#64748b;margin-top:2px">Proceso: '+fmtF(r.Fecha)+'</div>';
-    html += '<div style="font-size:.85rem;font-weight:700;margin-top:3px;color:'+txt+'">'+lbl+' &middot; Grado de maduración '+r.Calibre+'</div>';
-    html += '<div style="font-size:.85rem;font-weight:700;color:#1e293b;margin-top:2px">'+Math.round(parseFloat(r.KgDisponibles)||0).toLocaleString('es-CO')+' kg</div>';
-    html += '<div style="font-size:.78rem;font-weight:700;margin-top:3px;color:'+urgColor(h)+'">'+horasLabel(h)+' en reposo</div>';
-    html += '</div>';
-  });
-  html += '</div></div>';
-  el.innerHTML = html;
-}
-
-// -- Agrupa los despachos ya filtrados: Remision > Factura > Cliente > Categoria --
-// Un unico recorrido del arreglo (nada de recorridos repetidos), reutilizado tanto por
-// el render de la tabla como por las exportaciones a Excel/PDF.
-function agruparFacturacion(data){
-  const remisiones={};
-  const ordenRemisiones=[];
-  const grand={kilos:0,reposicion:0,precioSum:0,precioN:0};
-
-  data.forEach(function(r){
-    const tienePrecio = r.Precio!==null && r.Precio!==undefined && !isNaN(r.Precio);
-
-    grand.kilos+=r.KilosFinal; grand.reposicion+=r.ReposicionKilos;
-    if(tienePrecio){ grand.precioSum+=r.Precio; grand.precioN++; }
-
-    const rk=r.Remision||'(Sin remision)';
-    if(!remisiones[rk]){ remisiones[rk]={facturas:{},ordenFacturas:[],kilos:0,reposicion:0,precioSum:0,precioN:0}; ordenRemisiones.push(rk); }
-    const R=remisiones[rk];
-    R.kilos+=r.KilosFinal; R.reposicion+=r.ReposicionKilos;
-    if(tienePrecio){ R.precioSum+=r.Precio; R.precioN++; }
-
-    const fk=r.Factura||'(Sin factura)';
-    if(!R.facturas[fk]){ R.facturas[fk]={clientes:{},ordenClientes:[],kilos:0,reposicion:0,precioSum:0,precioN:0}; R.ordenFacturas.push(fk); }
-    const F=R.facturas[fk];
-    F.kilos+=r.KilosFinal; F.reposicion+=r.ReposicionKilos;
-    if(tienePrecio){ F.precioSum+=r.Precio; F.precioN++; }
-
-    const ck=r.Cliente||'(Sin cliente)';
-    if(!F.clientes[ck]){ F.clientes[ck]={categorias:{},ordenCategorias:[],kilos:0,reposicion:0,precioSum:0,precioN:0}; F.ordenClientes.push(ck); }
-    const C=F.clientes[ck];
-    C.kilos+=r.KilosFinal; C.reposicion+=r.ReposicionKilos;
-    if(tienePrecio){ C.precioSum+=r.Precio; C.precioN++; }
-
-    const cat=r.Categoria||'(Sin categoria)';
-    if(!C.categorias[cat]){ C.categorias[cat]={kilos:0,reposicion:0,precioSum:0,precioN:0}; C.ordenCategorias.push(cat); }
-    const Cat=C.categorias[cat];
-    Cat.kilos+=r.KilosFinal; Cat.reposicion+=r.ReposicionKilos;
-    if(tienePrecio){ Cat.precioSum+=r.Precio; Cat.precioN++; }
-  });
-
-  ordenRemisiones.sort();
-  ordenRemisiones.forEach(function(rk){
-    const R=remisiones[rk];
-    R.ordenFacturas.sort();
-    R.ordenFacturas.forEach(function(fk){
-      const F=R.facturas[fk];
-      F.ordenClientes.sort();
-      F.ordenClientes.forEach(function(ck){
-        F.clientes[ck].ordenCategorias.sort();
-      });
-    });
-  });
-
-  return {remisiones:remisiones, ordenRemisiones:ordenRemisiones, grand:grand};
-}
-
-function promedioTxt(sum,n){ return n?Math.round(sum/n).toLocaleString('es-CO'):'—'; }
-
-function renderFacturacion(data){
-  const el=document.getElementById('v-facturacion');
-  if(!data.length){el.innerHTML='<div class="empty">Sin despachos en la fecha seleccionada.</div>';return;}
-
-  const G=agruparFacturacion(data);
-  const grand=G.grand;
-
-  let html='<div style="background:#1e293b;border-radius:12px 12px 0 0;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">';
-  html+='<span style="font-size:1.1rem;font-weight:800;color:#fff">FACTURACION</span>';
-  html+='<span style="background:#fff;color:#1e293b;padding:3px 12px;border-radius:20px;font-size:.85rem;font-weight:800">'+G.ordenRemisiones.length+' remisiones</span>';
-  html+='<span style="margin-left:auto;background:rgba(255,255,255,0.2);color:#fff;padding:3px 12px;border-radius:20px;font-size:.85rem;font-weight:800">'+Math.round(grand.kilos).toLocaleString('es-CO')+' kg final</span>';
-  html+='<span style="background:rgba(255,255,255,0.2);color:#fff;padding:3px 12px;border-radius:20px;font-size:.85rem;font-weight:800">'+Math.round(grand.reposicion).toLocaleString('es-CO')+' kg reposicion</span>';
-  html+='</div>';
-
-  html+='<table class="ftable"><thead><tr>';
-  html+='<th class="left">Remision</th><th class="left">Factura</th><th class="left">Cliente</th><th class="left">Categoria</th>';
-  html+='<th>Kilos Final</th><th>Reposicion Kilos</th><th>Promedio Precio</th>';
-  html+='</tr></thead><tbody>';
-
-  let gid=0;
-  G.ordenRemisiones.forEach(function(rk){
-    const R=G.remisiones[rk];
-    const rgid='fr'+(gid++);
-    html+='<tr class="frow-remision" onclick="toggleGroup(\''+rgid+'\',this)">';
-    html+='<td class="left"><span class="ftog">▾</span>'+rk+'</td><td class="left"></td><td class="left"></td><td class="left"></td>';
-    html+='<td>'+Math.round(R.kilos).toLocaleString('es-CO')+'</td><td>'+Math.round(R.reposicion).toLocaleString('es-CO')+'</td><td>'+promedioTxt(R.precioSum,R.precioN)+'</td></tr>';
-
-    R.ordenFacturas.forEach(function(fk){
-      const F=R.facturas[fk];
-      const fgid='ff'+(gid++);
-      html+='<tr class="frow-factura '+rgid+'" onclick="toggleGroup(\''+fgid+'\',this)">';
-      html+='<td class="left"></td><td class="left"><span class="ftog">▾</span>'+fk+'</td><td class="left"></td><td class="left"></td>';
-      html+='<td>'+Math.round(F.kilos).toLocaleString('es-CO')+'</td><td>'+Math.round(F.reposicion).toLocaleString('es-CO')+'</td><td>'+promedioTxt(F.precioSum,F.precioN)+'</td></tr>';
-
-      F.ordenClientes.forEach(function(ck){
-        const C=F.clientes[ck];
-        const cgid='fc'+(gid++);
-        html+='<tr class="frow-cliente '+rgid+' '+fgid+'" onclick="toggleGroup(\''+cgid+'\',this)">';
-        html+='<td class="left"></td><td class="left"></td><td class="left"><span class="ftog">▾</span>'+ck+'</td><td class="left"></td>';
-        html+='<td>'+Math.round(C.kilos).toLocaleString('es-CO')+'</td><td>'+Math.round(C.reposicion).toLocaleString('es-CO')+'</td><td>'+promedioTxt(C.precioSum,C.precioN)+'</td></tr>';
-
-        C.ordenCategorias.forEach(function(cat){
-          const Cat=C.categorias[cat];
-          html+='<tr class="frow-cat '+rgid+' '+fgid+' '+cgid+'">';
-          html+='<td class="left"></td><td class="left"></td><td class="left"></td><td class="left">'+cat+'</td>';
-          html+='<td>'+Math.round(Cat.kilos).toLocaleString('es-CO')+'</td><td>'+Math.round(Cat.reposicion).toLocaleString('es-CO')+'</td><td>'+promedioTxt(Cat.precioSum,Cat.precioN)+'</td></tr>';
-        });
-      });
-    });
-  });
-
-  html+='<tr class="ftotal-row"><td class="left">TOTAL GENERAL</td><td class="left"></td><td class="left"></td><td class="left"></td>';
-  html+='<td>'+Math.round(grand.kilos).toLocaleString('es-CO')+'</td><td>'+Math.round(grand.reposicion).toLocaleString('es-CO')+'</td><td>'+promedioTxt(grand.precioSum,grand.precioN)+'</td></tr>';
-  html+='</tbody></table>';
-  el.innerHTML=html;
-}
-function toggleGroup(gid, headerRow){
-  const rows=document.querySelectorAll('.'+gid);
-  if(!rows.length) return;
-  const hidden = rows[0].style.display==='none';
-  rows.forEach(function(r){r.style.display = hidden?'':'none';});
-  const icon = headerRow.querySelector('.ftog');
-  if(icon) icon.textContent = hidden?'▾':'▸';
-}
-
-// -- Exportar (Excel / PDF): reutiliza la misma agrupacion, aplanada a filas de detalle --
-function construirFilasExportFacturacion(data){
-  const G=agruparFacturacion(data);
-  const filas=[];
-  G.ordenRemisiones.forEach(function(rk){
-    const R=G.remisiones[rk];
-    R.ordenFacturas.forEach(function(fk){
-      const F=R.facturas[fk];
-      F.ordenClientes.forEach(function(ck){
-        const C=F.clientes[ck];
-        C.ordenCategorias.forEach(function(cat){
-          const Cat=C.categorias[cat];
-          filas.push([rk,fk,ck,cat,Math.round(Cat.kilos),Math.round(Cat.reposicion),Cat.precioN?Math.round(Cat.precioSum/Cat.precioN):0]);
-        });
-      });
-    });
-  });
-  filas.push(['TOTAL GENERAL','','','',Math.round(G.grand.kilos),Math.round(G.grand.reposicion),G.grand.precioN?Math.round(G.grand.precioSum/G.grand.precioN):0]);
-  return filas;
-}
-const FACT_EXPORT_HEADERS=['Remision','Factura','Cliente','Categoria','Kilos Final','Reposicion Kilos','Promedio Precio'];
-// -- Ahora factFecha es multi-seleccion (arbol Año/Mes/Semana/Fecha) en vez de un solo dia --
-function factFechaEtiqueta(){
-  const f=filtros.factFecha;
-  if(!f.length) return 'todas las fechas';
-  if(f.length===1) return fmtF(f[0]);
-  return f.length+' fechas seleccionadas';
-}
-function factFechaArchivo(){
-  const f=filtros.factFecha;
-  if(!f.length) return 'todas';
-  if(f.length===1) return f[0];
-  return 'multiples-fechas';
-}
-
-// -- Botones de Tarjetas por dia: "Inventario ingresado" (de Proceso) y
-// "Detalle Despacho" (de Despacho) -- ambos sujetos al filtro de fecha activo.
-// Se descargan como .csv (separado por comas), no .xlsx. --
-function csvEscape(v){
-  if(v===null||v===undefined) v='';
-  v=String(v);
-  if(/[",;\n\r]/.test(v)) v='"'+v.replace(/"/g,'""')+'"';
-  return v;
-}
-function filasACSV(headers, filas){
-  const lineas=[headers.map(csvEscape).join(',')];
-  filas.forEach(function(r){ lineas.push(r.map(csvEscape).join(',')); });
-  return lineas.join('\r\n');
-}
-// -- Guardar archivo con "Guardar como": en Chrome/Edge abre la ventana para
-// elegir carpeta y nombre, y si el archivo ya existe Windows pregunta si se
-// quiere REEMPLAZAR (asi no se llena la carpeta de "archivo (1)", "(2)"...).
-// Si el navegador no lo soporta, o si hay un error, cae a la descarga normal. --
-const TIPOS_ARCHIVO={
-  xlsx:{description:'Excel',accept:{'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet':['.xlsx']}},
-  pdf:{description:'PDF',accept:{'application/pdf':['.pdf']}},
-  csv:{description:'CSV',accept:{'text/csv':['.csv']}}
-};
-function descargaNormal(blob,nombre){
-  const url=URL.createObjectURL(blob);
-  const a=document.createElement('a');
-  a.href=url; a.download=nombre;
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  setTimeout(function(){URL.revokeObjectURL(url);},1000);
-}
-async function guardarBlob(blob,nombre){
-  const ext=nombre.split('.').pop().toLowerCase();
-  if(typeof window.showSaveFilePicker==='function' && TIPOS_ARCHIVO[ext]){
-    try{
-      const h=await window.showSaveFilePicker({suggestedName:nombre,id:'inventario-guapa',startIn:'downloads',types:[TIPOS_ARCHIVO[ext]]});
-      const w=await h.createWritable();
-      await w.write(blob); await w.close();
-      return;
-    }catch(e){
-      if(e&&e.name==='AbortError') return;   // el usuario cancelo: no descargar nada
-      // cualquier otro error: seguir a la descarga normal
-    }
-  }
-  descargaNormal(blob,nombre);
-}
-function guardarXLSX(wb,nombre){
-  const data=XLSX.write(wb,{bookType:'xlsx',type:'array'});
-  return guardarBlob(new Blob([data],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),nombre);
-}
-function guardarPDF(doc,nombre){
-  return guardarBlob(doc.output('blob'),nombre);
-}
-function descargarCSV(nombreArchivo, contenido){
-  // ﻿ (BOM UTF-8) al inicio para que Excel reconozca bien las tildes/ñ al abrir el csv
-  return guardarBlob(new Blob(['﻿'+contenido], {type:'text/csv;charset=utf-8;'}), nombreArchivo);
-}
-
-const INGRESADO_EXPORT_HEADERS=['ID','Fecha Proceso','Calibre','Categoria','Grado','Peso Neto','Lote','GF'];
-function exportExcelIngresado(){
-  const data=filteredIngresado();
-  if(!data.length){ alert('No hay inventario ingresado para la fecha seleccionada.'); return; }
-  const filas=data.slice().sort(function(a,b){
-    if(a.FechaProceso!==b.FechaProceso) return a.FechaProceso<b.FechaProceso?-1:1;
-    return String(a.ID).localeCompare(String(b.ID),'es',{numeric:true});
-  }).map(function(r){
-    return [r.ID, fmtFechaCompleta(r.FechaProceso), r.Calibre, r.Categoria, r.Grado, Math.round(r.PesoNeto),
-      r.Lote, r.Grupo];
-  });
-  descargarCSV('formulario proceso.csv', filasACSV(INGRESADO_EXPORT_HEADERS, filas));
-}
-
-const DESPACHO_DET_EXPORT_HEADERS=['Cliente','Fecha despacho','ID','Fecha Proceso','Calibre','Categoria','Grado','Kilos final','Grupo','Lote','Precio'];
-function exportExcelDespachoDetalle(){
-  const data=filteredDespachoDetalle();
-  if(!data.length){ alert('No hay despachos para la fecha seleccionada.'); return; }
-  const filas=data.slice().sort(function(a,b){
-    if(a.FechaDespacho!==b.FechaDespacho) return a.FechaDespacho<b.FechaDespacho?-1:1;
-    return String(a.ID).localeCompare(String(b.ID),'es',{numeric:true});
-  }).map(function(r){
-    return [r.Cliente, fmtFechaCompleta(r.FechaDespacho), r.ID, fmtFechaCompleta(r.FechaProceso), r.Calibre, r.Categoria,
-      r.Grado, Math.round(r.KilosFinal), r.Grupo, r.Lote, (r.Precio===null?'':r.Precio)];
-  });
-  descargarCSV('formulario despachos.csv', filasACSV(DESPACHO_DET_EXPORT_HEADERS, filas));
-}
-
-// -- Cumplimiento por grado de maduracion, por categoria: de "Inventario
-// ingresado" (Proceso), sujeto al filtro de fecha de Inventario procesado.
-// Una fila por Categoria, una columna por cada valor de Grado EXACTO tal como
-// viene en el archivo (sin agrupar en rangos -- si hay "0", "0.5", "1", "1.5",
-// "2", "2.5", etc. como valores distintos, cada uno es su propia columna),
-// con la SUMA del Peso Neto de los registros de esa categoria en ese grado. --
-function filteredIngresadoProcesado(){
-  // -- El boton "Cumplimiento por grado" vive en Inventario procesado, asi que
-  // usa el filtro de fecha PROPIO de esa vista (filtros.procFec), no el de
-  // Tarjetas por dia (filtros.fec). --
-  const f=filtros.procFec;
-  return INGRESADO.filter(r=>(!f.length||f.includes(r.FechaProceso)));
-}
-// -- Inventario procesado DIA A DIA: la misma informacion de la tabla de
-// Inventario procesado (Grupo / Calibre / Grado de maduracion), pero LINEAL en
-// una sola hoja y separada por cada dia elegido en el filtro de Fecha -- NO
-// acumulada. Una fila por Fecha + Grupo + Calibre (el Grupo va en su propia
-// celda en cada fila), una columna por cada Grado de maduracion, Total general
-// y % (el % es sobre el total de ESE dia). Respeta tambien los filtros de
-// Grado, Calibre y Grupo. Hay que elegir al menos una fecha. --
-function exportExcelProcesadoDiario(){
-  const data=filteredProcesado().filter(function(r){return r.Fecha && r.Fecha.trim()!=='' && r.Calidad && r.Calidad.trim()!=='';});
-  if(!filtros.procFec.length){ alert('Elige en el filtro de Fecha los dias que quieres descargar.'); return; }
-  if(!data.length){ alert('No hay inventario procesado para las fechas seleccionadas.'); return; }
-  const grados=[...new Set(data.map(function(r){return r.Calibre;}))].sort(function(a,b){
-    return parseFloat(String(a).replace(',','.'))-parseFloat(String(b).replace(',','.'));
-  });
-  const fechas=[...new Set(data.map(function(r){return r.Fecha;}))].sort();
-  const filas=[];
-  fechas.forEach(function(f){
-    const dia=data.filter(function(r){return r.Fecha===f;});
-    const agg={}, totalDia=dia.reduce(function(s,r){return s+(parseFloat(r.Neto)||0);},0);
-    dia.forEach(function(r){
-      const grp=r.Grupo||'(Sin grupo)', key=grp+'||'+r.Calidad;
-      if(!agg[key]) agg[key]={grp:grp,tam:r.Calidad,kg:{},total:0};
-      const n=parseFloat(r.Neto)||0;
-      agg[key].kg[r.Calibre]=(agg[key].kg[r.Calibre]||0)+n;
-      agg[key].total+=n;
-    });
-    const totalGrupo={};
-    Object.values(agg).forEach(function(x){totalGrupo[x.grp]=(totalGrupo[x.grp]||0)+x.total;});
-    Object.values(agg).sort(function(a,b){
-      if(a.grp!==b.grp) return totalGrupo[b.grp]-totalGrupo[a.grp];
-      return b.total-a.total;
-    }).forEach(function(x){
-      const fila=[fmtFechaCompleta(f), x.grp==='(Sin grupo)'?x.grp:'GF'+x.grp, TAM_NAMES[x.tam]||x.tam];
-      grados.forEach(function(g){const v=x.kg[g]||0; fila.push(v>0?Math.round(v):'');});
-      fila.push(Math.round(x.total), (totalDia>0?((x.total/totalDia)*100).toFixed(1).replace('.',','):'0,0')+'%');
-      filas.push(fila);
-    });
-  });
-  const headers=['Fecha','Grupo','Calibre'].concat(grados.map(function(g){return getMadClasses(getMadurez(g)).label+' '+calValLabel(g);})).concat(['Total general','%']);
-  const ws=XLSX.utils.aoa_to_sheet([headers].concat(filas));
-  const wb=XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb,ws,'Procesado dia a dia');
-  guardarXLSX(wb,'ProcesadoDiaADia.xlsx');
-}
-
-function exportExcelCumplimientoGrado(){
-  const data=filteredIngresadoProcesado();
-  if(!data.length){ alert('No hay inventario procesado para la fecha seleccionada.'); return; }
-  // -- Grados distintos que EXISTEN de verdad en los datos filtrados, en su
-  // forma original (solo se recorta espacio sobrante) -- no se agrupan. --
-  const gradosPresentes=[...new Set(data.map(function(r){return String(r.Grado||'').trim();}))]
-    .filter(function(g){return g!=='';})
-    .sort(function(a,b){
-      const na=parseFloat(a.replace(',','.'));
-      const nb=parseFloat(b.replace(',','.'));
-      if(isNaN(na)||isNaN(nb)) return a.localeCompare(b,'es');
-      if(na!==nb) return na-nb;
-      return a.localeCompare(b,'es');
-    });
-  const porCategoria={};
-  data.forEach(function(r){
-    const cat=r.Categoria||'(sin categoria)';
-    const g=String(r.Grado||'').trim();
-    if(!porCategoria[cat]){
-      porCategoria[cat]={};
-      gradosPresentes.forEach(function(gg){ porCategoria[cat][gg]=0; });
-    }
-    if(g!==''){
-      porCategoria[cat][g]=(porCategoria[cat][g]||0)+(r.PesoNeto||0);
-    }
-  });
-  const categorias=Object.keys(porCategoria).sort(function(a,b){return a.localeCompare(b,'es');});
-  const headers=['Categoria'].concat(gradosPresentes.map(function(g){return 'Real '+g.replace(/,/g,'.');}));
-  const filas=categorias.map(function(cat){
-    const fila=[cat];
-    gradosPresentes.forEach(function(g){ fila.push(Math.round(porCategoria[cat][g]||0)); });
-    return fila;
-  });
-  const ws=XLSX.utils.aoa_to_sheet([headers].concat(filas));
-  const wb=XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb,ws,'Cumplimiento grado');
-  guardarXLSX(wb,'CumplimientoGrado.xlsx');
-}
-
-function exportExcelFacturacion(){
-  const data=filteredFacturacion();
-  if(!data.length){ alert('No hay datos de facturacion para la fecha seleccionada.'); return; }
-  const filas=construirFilasExportFacturacion(data);
-  const ws=XLSX.utils.aoa_to_sheet([FACT_EXPORT_HEADERS].concat(filas));
-  const wb=XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb,ws,'Facturacion');
-  guardarXLSX(wb,'Facturacion.xlsx');
-}
-
-function exportPDFFacturacion(){
-  const data=filteredFacturacion();
-  if(!data.length){ alert('No hay datos de facturacion para la fecha seleccionada.'); return; }
-  const filas=construirFilasExportFacturacion(data);
-  const doc=new jspdf.jsPDF({orientation:'landscape'});
-  doc.setFontSize(14);
-  doc.text('Facturacion - '+factFechaEtiqueta(),14,16);
-  doc.autoTable({head:[FACT_EXPORT_HEADERS],body:filas,startY:22,styles:{fontSize:8},headStyles:{fillColor:[30,41,59]}});
-  guardarPDF(doc,'Facturacion.pdf');
-}
-
-// -- Exportar Descarte (Excel / PDF): mismo formato exacto de la tabla en
-// pantalla, para que se pueda pegar directo en otra hoja --
-const DESC_EXPORT_HEADERS=['Año','Semana','Mes','Fecha','Tipo de cosecha','Grupo de forza','Lote','Bin','Peso bruto','Tara','Peso neto','Motivo de descarte','Área','Lugar de descarte'];
-
-function ordenarDescarte(data){
-  return data.slice().sort(function(a,b){
-    if(a.Fecha!==b.Fecha) return a.Fecha<b.Fecha?-1:1;
-    if(a.Grupo!==b.Grupo) return String(a.Grupo).localeCompare(String(b.Grupo),'es',{numeric:true});
-    return String(a.Bin).localeCompare(String(b.Bin),'es');
-  });
-}
-
-function construirFilasExportDescarte(data){
-  const filas=ordenarDescarte(data).map(function(r){
-    return [r.Anio,r.Semana,r.Mes,fmtFechaCompleta(r.Fecha),getCosecha(r.Calidad),r.Grupo,r.Lote,r.Bin,
-      Math.round(r.Bruto),fmtNumOrBlank(r.Tara),Math.round(r.Neto),
-      r.Motivo,'POSTCOSECHA','DESPACHOS'];
-  });
-  let total=0; data.forEach(function(r){total+=r.DescarteKg||0;});
-  filas.push(['','','','','','','','','','',Math.round(total),'TOTAL GENERAL','','']);
-  return filas;
-}
-
-function exportExcelDescarte(){
-  const filas=construirFilasExportDescarte(filteredDescarte());
-  if(filas.length<=1){ alert('No hay descartes en el periodo seleccionado.'); return; }
-  const ws=XLSX.utils.aoa_to_sheet([DESC_EXPORT_HEADERS].concat(filas));
-  const wb=XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb,ws,'Descarte');
-  guardarXLSX(wb,'Descarte.xlsx');
-}
-function exportPDFDescarte(){
-  const filas=construirFilasExportDescarte(filteredDescarte());
-  if(filas.length<=1){ alert('No hay descartes en el periodo seleccionado.'); return; }
-  const doc=new jspdf.jsPDF({orientation:'landscape'});
-  doc.setFontSize(14);
-  doc.text('Descarte',14,16);
-  doc.autoTable({head:[DESC_EXPORT_HEADERS],body:filas,startY:22,styles:{fontSize:7},headStyles:{fillColor:[127,29,29]}});
-  guardarPDF(doc,'Descarte.pdf');
-}
-
-// -- DESCARTE: fruta descartada, tomada de la hoja Proceso (columna "Kilos de
-// descarte" y su "Motivo descarte"). Arriba: indicadores por motivo (cantidad,
-// kg y %). Abajo: tabla en el formato exacto pedido para copiar a otra hoja. --
-function renderDescarte(data){
-  const el=document.getElementById('v-descarte');
-  if(!data.length){el.innerHTML='<div class="empty">Sin descartes en el periodo seleccionado.</div>';return;}
-
-  // -- Indicadores por motivo --
-  const porMotivo={}; const ordenMotivo=[];
-  let totalKg=0;
-  data.forEach(function(r){
-    const kg=r.DescarteKg||0;
-    totalKg+=kg;
-    const m=r.Motivo||'(Sin motivo)';
-    if(!porMotivo[m]){ porMotivo[m]={motivo:m,kg:0,n:0}; ordenMotivo.push(m); }
-    porMotivo[m].kg+=kg;
-    porMotivo[m].n+=1;
-  });
-  const indicadores=ordenMotivo.map(function(m){return porMotivo[m];}).sort(function(a,b){return b.kg-a.kg;});
-
-  let html='<div class="desc-ind-grid">';
-  indicadores.forEach(function(ind,i){
-    const color=DESC_COLORES[i%DESC_COLORES.length];
-    const pct=totalKg>0?(ind.kg/totalKg*100):0;
-    html+='<div class="desc-ind-card" style="border-left-color:'+color+'">';
-    html+='<div class="desc-ind-title">'+ind.motivo+'</div>';
-    html+='<div class="desc-ind-num">'+Math.round(ind.kg).toLocaleString('es-CO')+' kg</div>';
-    html+='<div class="desc-ind-sub">'+ind.n+' registros &middot; <span class="desc-ind-pct">'+pct.toFixed(1).replace('.',',')+'%</span></div>';
-    html+='<div class="desc-ind-bar"><div class="desc-ind-fill" style="width:'+pct.toFixed(1)+'%;background:'+color+'"></div></div>';
-    html+='</div>';
-  });
-  html+='</div>';
-
-  // -- Tabla exacta para copiar a otra hoja --
-  const filas=ordenarDescarte(data);
-
-  html+='<div style="background:#7f1d1d;border-radius:12px 12px 0 0;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">';
-  html+='<span style="font-size:1.1rem;font-weight:800;color:#fff">DESCARTE</span>';
-  html+='<span style="background:#fff;color:#7f1d1d;padding:3px 12px;border-radius:20px;font-size:.85rem;font-weight:800">'+filas.length+' registros</span>';
-  html+='<span style="margin-left:auto;background:rgba(255,255,255,0.2);color:#fff;padding:3px 12px;border-radius:20px;font-size:.85rem;font-weight:800">'+Math.round(totalKg).toLocaleString('es-CO')+' kg descartados</span>';
-  html+='</div>';
-
-  html+='<table class="ftable"><thead><tr>'
-    +'<th class="left">Año</th><th class="left">Semana</th><th class="left">Mes</th><th class="left">Fecha</th>'
-    +'<th class="left">Tipo de cosecha</th><th class="left">Grupo de forza</th><th class="left">Lote</th><th class="left">Bin</th>'
-    +'<th>Peso bruto</th><th>Tara</th><th>Peso neto</th>'
-    +'<th class="left">Motivo de descarte</th><th class="left">Área</th><th class="left">Lugar de descarte</th>'
-    +'</tr></thead><tbody>';
-  filas.forEach(function(r){
-    const cosecha=getCosecha(r.Calidad);
-    const badgeClass=cosecha==='NATURAL'?'desc-cosecha-flor':'desc-cosecha-ind';
-    html+='<tr>'
-      +'<td class="left">'+r.Anio+'</td><td class="left">'+r.Semana+'</td><td class="left">'+r.Mes+'</td><td class="left">'+fmtFechaCompleta(r.Fecha)+'</td>'
-      +'<td class="left"><span class="desc-cosecha-badge '+badgeClass+'">'+cosecha+'</span></td>'
-      +'<td class="left">'+(r.Grupo||'')+'</td><td class="left">'+(r.Lote||'')+'</td><td class="left">'+(r.Bin||'')+'</td>'
-      +'<td>'+Math.round(r.Bruto).toLocaleString('es-CO')+'</td><td>'+fmtNumOrBlank(r.Tara)+'</td>'
-      +'<td>'+Math.round(r.Neto).toLocaleString('es-CO')+'</td>'
-      +'<td class="left">'+(r.Motivo||'')+'</td><td class="left">POSTCOSECHA</td><td class="left">DESPACHOS</td>'
-      +'</tr>';
-  });
-  html+='<tr class="ftotal-row"><td class="left" colspan="10">TOTAL GENERAL</td><td>'+Math.round(totalKg).toLocaleString('es-CO')+'</td><td class="left" colspan="3"></td></tr>';
-  html+='</tbody></table>';
-  el.innerHTML=html;
 }
 
 function demo(){return[
@@ -2213,14 +530,6 @@ function demo(){return[
 
 setInterval(load,300000);
 load();
-
-// -- Al volver a esta pestaña (por ejemplo tras bloquear el celular o cambiar de app),
-// el navegador puede haber pausado el temporizador de arriba para ahorrar bateria.
-// Esto fuerza una recarga inmediata de los datos apenas la pestaña vuelve a estar visible,
-// sin esperar a que se cumplan los 5 minutos ni tener que refrescar manualmente.
-document.addEventListener('visibilitychange', function(){
-  if(document.visibilityState==='visible') load();
-});
 </script>
 </body>
 </html>
