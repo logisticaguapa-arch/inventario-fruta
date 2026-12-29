@@ -12,7 +12,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214629,Canastas,2026-12-28,PEBAB,piña special baby,1.5 - 2.5,412
 214630,Canastas,2026-12-28,PE1,piña special 1ra,3.0 - 4.0,580
 214633,Canastas,2026-12-28,PIND,piña indstria,1.5 - 2.5,458
-214635,Canastas,2026-12-28,PE2,piña special 2da,1.5,413
 214636,Canastas,2026-12-28,PEGUA,piña special guapita,1.5 - 2.5,502
 214637,Canastas,2026-12-28,PE2,piña special 2da,3.0 - 4.0,501
 214641,Canastas,2026-12-28,PE3,piña special 3ra,3.0 - 4.0,487
@@ -24,8 +23,7 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214651,Canastas,2026-12-28,PEGUA,piña special guapita,1.5 - 2.5,474
 214653,Canastas,2026-12-28,PE1,piña special 1ra,2.5,554
 214660,Canastas,2026-12-28,PE1,piña special 1ra,2.5,541
-214662,Canastas,2026-12-28,PE2,piña special 2da,1.5,407
-214663,Canastas,2026-12-28,PE2,piña special 2da,1.5,400
+214662,Canastas,2026-12-28,PE2,piña special 2da,1.5,381
 214666,Canastas,2026-12-28,PE1,piña special 1ra,2.5,545
 214668,Canastas,2026-12-28,PE3,piña special 3ra,0.0 - 1.0,491
 214671,Canastas,2026-12-28,PEBAB,piña special baby,1.5 - 2.5,420
@@ -91,15 +89,15 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214762,Canastas,2026-12-28,PE1,piña special 1ra,1.5 - 2.5,626
 214763,Canastas,2026-12-28,AD1,Piña AD1,0.0 - 1.0,607
 214764,Canastas,2026-12-28,AD1,Piña AD1,0,548
-214765,Canastas,2026-12-28,,,,0
-214766,Canastas,2026-12-28,,,,0
-214767,Canastas,2026-12-28,,,,0
-214768,Canastas,2026-12-28,,,,0
-214769,Canastas,2026-12-28,,,,0
-214770,Canastas,2026-12-28,,,,0
-214771,Canastas,2026-12-28,,,,0
-214772,Canastas,2026-12-28,,,,0
-214773,Canastas,2026-12-28,,,,0
+214765,Canastas,2026-12-28,AD1,Piña AD1,0.0 - 1.0,564
+214766,Canastas,2026-12-28,PEBAB,piña special baby,1.5 - 2.5,433
+214767,Canastas,2026-12-28,PE1,piña special 1ra,4,252
+214768,Canastas,2026-12-28,PE2,piña special 2da,1.5 - 2.5,472
+214769,Canastas,2026-12-28,PE3,piña special 3ra,0.0 - 1.0,581
+214770,Canastas,2026-12-28,AD1,Piña AD1,0.0 - 1.0,573
+214771,Canastas,2026-12-28,AD1,Piña AD1,0,525
+214772,Canastas,2026-12-28,AD2,Piña AD2,0.0 - 1.0,551
+214773,Canastas,2026-12-28,AD-PJUG,AD-piña jugos,3.0 - 4.0,595
 214774,Canastas,2026-12-28,,,,0
 214775,Canastas,2026-12-28,,,,0
 214776,Canastas,2026-12-28,,,,0
