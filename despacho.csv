@@ -32059,6 +32059,7 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-29,48480,R-20373,jeronimo martins,piña special 2da,PE2,423,0,3800,0,214708,2026-12-28,1.5,3326,78
 2026-12-29,48480,R-20373,jeronimo martins,piña special 2da,PE2,370,0,3800,11,214662,2026-12-28,1.5,3226,32
 2026-12-29,48480,R-20373,jeronimo martins,piña special 2da,PE2,328,309,3800,0,214734,2026-12-28,1.5,3326,78
+2026-12-29,,R-20384,reposicion jeronimo,,PE2,0,113,,0,,,1.5,,
 2026-12-29,48481,R-20375,carmen susana hoyos,piña special guapita,PEGUA,489,0,1200,6,214636,2026-12-28,1.5 - 2.5,3226,32
 2026-12-29,48481,R-20375,carmen susana hoyos,piña special guapita,PEGUA,479,0,1200,0,214740,2026-12-28,1.5 - 2.5,3326,78
 2026-12-29,48481,R-20375,carmen susana hoyos,piña special guapita,PEGUA,475,0,1200,0,214729,2026-12-28,1.5 - 2.5,3226,32
@@ -32124,38 +32125,38 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-29,,R-20382,cartagena,piña special 1ra,PE1,553,0,3200,0,214806,2026-12-29,0.0 - 1.0,3326,78
 2026-12-29,,R-20382,cartagena,piña special 1ra,PE1,540,0,3200,0,214868,2026-12-29,1.5 - 2.5,3326,32
 2026-12-29,,R-20382,cartagena,piña special 1ra,PE1,569,257,3200,0,214936,2026-12-29,1.5 - 2.5,3326,78
-2026-12-29,,,local sincelejo,piña special 3ra,PE3,501,0,,0,214943,2026-12-29,0.0 - 1.0,3326,78
-2026-12-29,,,local sincelejo,piña special 3ra,PE3,499,0,,0,214838,2026-12-29,0.0 - 1.0,3326,78
-2026-12-29,,,local sincelejo,piña special guapita,PEGUA,475,0,,0,214894,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,local sincelejo,piña special guapita,PEGUA,485,40,,0,214895,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,local sincelejo,piña special baby,PEBAB,439,0,,0,214897,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,local sincelejo,piña special baby,PEBAB,439,0,,0,214941,2026-12-29,1.5 - 2.5,3326,78
-2026-12-29,,,local sincelejo,piña special baby,PEBAB,122,0,,0,214948,2026-12-29,1.5 - 2.5,3326,78
-2026-12-29,,,local sincelejo,piña special 2da,PE2,520,0,,0,214954,2026-12-29,0.0 - 1.0,3326,32
-2026-12-29,,,local sincelejo,piña special 2da,PE2,264,0,,0,214958,2026-12-29,0.0 - 1.0,3326,32
-2026-12-29,,,local sincelejo,Piña AD2,AD2,551,0,,0,214971,2026-12-29,0.0 - 1.0,3826,75
-2026-12-29,,,local sincelejo,piña special 2da,PE2,450,0,,0,214962,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,local sincelejo,piña special 2da,PE2,205,10,,0,214973,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,local sincelejo,piña special 3ra,PE3,500,0,,0,214893,2026-12-29,0.0 - 1.0,3326,32
-2026-12-29,,,local sincelejo,piña special 3ra,PE3,506,0,,0,214945,2026-12-29,0.0 - 1.0,3326,78
-2026-12-29,,,local sincelejo,piña special 3ra,PE3,508,0,,0,214898,2026-12-29,0.0 - 1.0,3326,32
-2026-12-29,,,local sincelejo,piña special 3ra,PE3,486,0,,0,214892,2026-12-29,0.0 - 1.0,3326,32
-2026-12-29,,,local sincelejo,piña special 1ra,PE1,568,0,,0,214937,2026-12-29,0.0 - 1.0,3326,78
-2026-12-29,,,local sincelejo,piña special 1ra,PE1,563,0,,0,214966,2026-12-29,0.0 - 1.0,3326,32
-2026-12-29,,,local sincelejo,piña special 1ra,PE1,104,0,,0,214963,2026-12-29,0.0 - 1.0,3326,32
-2026-12-29,,,local sincelejo,piña special 1ra,PE1,452,0,,0,214964,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,local sincelejo,piña special 1ra,PE1,313,0,,0,214929,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,local sincelejo,piña special guapita,PEGUA,524,0,,0,214947,2026-12-29,1.5 - 2.5,3326,78
-2026-12-29,,,local sincelejo,piña special guapita,PEGUA,476,0,,0,214869,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,248,0,,0,214956,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,10,0,,0,214986,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,10,0,,0,214987,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,28,0,,0,214988,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,28,0,,0,214989,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,28,0,,0,214990,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,4,0,,0,214991,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,15,0,,0,214992,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,10,0,,0,214993,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,26,0,,0,214994,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,10,0,,0,214995,2026-12-29,1.5 - 2.5,3326,32
-2026-12-29,,,venta empleados,piña special 1ra,PE1,10,0,,0,214996,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 3ra,PE3,501,0,2800,0,214943,2026-12-29,0.0 - 1.0,3326,78
+2026-12-29,,R-20383,local sincelejo,piña special 3ra,PE3,499,0,2800,0,214838,2026-12-29,0.0 - 1.0,3326,78
+2026-12-29,,R-20383,local sincelejo,piña special guapita,PEGUA,475,0,2400,0,214894,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special guapita,PEGUA,485,40,2400,0,214895,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special baby,PEBAB,439,0,1700,0,214897,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special baby,PEBAB,439,0,1700,0,214941,2026-12-29,1.5 - 2.5,3326,78
+2026-12-29,,R-20383,local sincelejo,piña special baby,PEBAB,122,0,1700,0,214948,2026-12-29,1.5 - 2.5,3326,78
+2026-12-29,,R-20383,local sincelejo,piña special 2da,PE2,520,0,2800,0,214954,2026-12-29,0.0 - 1.0,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 2da,PE2,264,0,2800,0,214958,2026-12-29,0.0 - 1.0,3326,32
+2026-12-29,,R-20383,local sincelejo,Piña AD2,AD2,551,0,2800,0,214971,2026-12-29,0.0 - 1.0,3826,75
+2026-12-29,,R-20383,local sincelejo,piña special 2da,PE2,450,0,2800,0,214962,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 2da,PE2,205,10,2800,0,214973,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 3ra,PE3,500,0,2400,0,214893,2026-12-29,0.0 - 1.0,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 3ra,PE3,506,0,2400,0,214945,2026-12-29,0.0 - 1.0,3326,78
+2026-12-29,,R-20383,local sincelejo,piña special 3ra,PE3,508,0,2400,0,214898,2026-12-29,0.0 - 1.0,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 3ra,PE3,486,0,2400,0,214892,2026-12-29,0.0 - 1.0,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 1ra,PE1,568,0,3000,0,214937,2026-12-29,0.0 - 1.0,3326,78
+2026-12-29,,R-20383,local sincelejo,piña special 1ra,PE1,563,0,3000,0,214966,2026-12-29,0.0 - 1.0,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 1ra,PE1,104,0,3000,0,214963,2026-12-29,0.0 - 1.0,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 1ra,PE1,452,0,3000,0,214964,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special 1ra,PE1,313,0,3000,0,214929,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,,R-20383,local sincelejo,piña special guapita,PEGUA,524,0,2000,0,214947,2026-12-29,1.5 - 2.5,3326,78
+2026-12-29,,R-20383,local sincelejo,piña special guapita,PEGUA,476,0,2000,0,214869,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48485,R-20385,venta empleados,piña special 1ra,PE1,248,0,2200,0,214956,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48486,R-20386,venta empleados,piña special 1ra,PE1,10,0,2200,0,214986,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48487,R-20387,venta empleados,piña special 1ra,PE1,10,0,2200,0,214987,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48488,R-20388,venta empleados,piña special 1ra,PE1,30,0,2200,0,214988,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48489,R-20389,venta empleados,piña special 1ra,PE1,30,0,2200,0,214989,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48490,R-20390,venta empleados,piña special 1ra,PE1,30,0,2200,0,214990,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48491,R-20391,venta empleados,piña special 1ra,PE1,4,0,2200,0,214991,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48492,R-20392,venta empleados,piña special 1ra,PE1,15,0,2200,0,214992,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48493,R-20393,venta empleados,piña special 1ra,PE1,10,0,2200,0,214993,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48494,R-20394,venta empleados,piña special 1ra,PE1,26,0,2200,0,214994,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48495,R-20395,venta empleados,piña special 1ra,PE1,10,0,2200,0,214995,2026-12-29,1.5 - 2.5,3326,32
+2026-12-29,48496,R-20396,venta empleados,piña special 1ra,PE1,10,0,2200,0,214996,2026-12-29,1.5 - 2.5,3326,32
