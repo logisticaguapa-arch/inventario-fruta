@@ -32049,13 +32049,13 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-29,,R-20374,local sincelejo,Piña AD2,AD2,16,0,2800,0,214781,2026-12-28,1.5 - 2.5,3526,78
 2026-12-29,,R-20374,local sincelejo,piña special 2da,PE2,447,0,2800,0,214818,2026-12-29,1.5 - 2.5,,
 2026-12-29,,R-20374,local sincelejo,piña special guapita,PEGUA,462,356,2000,0,214677,2026-12-28,1.5 - 2.5,3326,78
-2026-12-29,,R-20372,KARINA BORJA,piña special 3ra,PE3,543,0,1000,24,214769,2026-12-28,0.0 - 1.0,3326,78
-2026-12-29,,R-20372,KARINA BORJA,piña special 3ra,PE3,485,0,1000,0,214719,2026-12-28,0.0 - 1.0,3326,78
-2026-12-29,,R-20372,KARINA BORJA,piña special 3ra,PE3,472,0,1000,7,214744,2026-12-28,0.0 - 1.0,3326,78
-2026-12-29,,R-20372,KARINA BORJA,piña special 3ra,PE3,353,0,1000,0,214760,2026-12-28,1.5 - 2.5,3326,78
-2026-12-29,,R-20372,KARINA BORJA,piña special 3ra,PE3,27,186,1000,0,214808,2026-12-29,1.5 - 2.5,,
-2026-12-29,,R-20372,KARINA BORJA,piña special guapita,PEGUA,215,0,800,3,214628,2026-12-28,1.5 - 2.5,3226,32
-2026-12-29,,R-20372,KARINA BORJA,piña special guapita,PEGUA,441,278,800,0,214625,2026-12-28,1.5 - 2.5,3226,32
+2026-12-29,48479,R-20372,KARINA BORJA,piña special 3ra,PE3,543,0,1000,24,214769,2026-12-28,0.0 - 1.0,3326,78
+2026-12-29,48479,R-20372,KARINA BORJA,piña special 3ra,PE3,485,0,1000,0,214719,2026-12-28,0.0 - 1.0,3326,78
+2026-12-29,48479,R-20372,KARINA BORJA,piña special 3ra,PE3,472,0,1000,7,214744,2026-12-28,0.0 - 1.0,3326,78
+2026-12-29,48479,R-20372,KARINA BORJA,piña special 3ra,PE3,353,0,1000,0,214760,2026-12-28,1.5 - 2.5,3326,78
+2026-12-29,48479,R-20372,KARINA BORJA,piña special 3ra,PE3,27,186,1000,0,214808,2026-12-29,1.5 - 2.5,,
+2026-12-29,48479,R-20372,KARINA BORJA,piña special guapita,PEGUA,215,0,800,3,214628,2026-12-28,1.5 - 2.5,3226,32
+2026-12-29,48479,R-20372,KARINA BORJA,piña special guapita,PEGUA,441,278,800,0,214625,2026-12-28,1.5 - 2.5,3226,32
 2026-12-29,,R-20373,jeronimo martins,piña special 2da,PE2,423,0,3800,0,214708,2026-12-28,1.5,3326,78
 2026-12-29,,R-20373,jeronimo martins,piña special 2da,PE2,370,0,3800,11,214662,2026-12-28,1.5,3226,32
 2026-12-29,,R-20373,jeronimo martins,piña special 2da,PE2,328,309,3800,0,214734,2026-12-28,1.5,3326,78
@@ -32097,6 +32097,10 @@ FechaDespacho,Factura,Remision,Cliente,Categoria,Calibre,KilosFinal,ReposicionKi
 2026-12-29,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,556,0,,0,214883,2026-12-29,1,,
 2026-12-29,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,582,0,,13,214863,2026-12-29,1,,
 2026-12-29,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,573,0,,0,214903,2026-12-29,1,,
+2026-12-29,,,Almacenes Éxito S.A. - Barranquilla,Piña AD1,AD1,570,139,,0,214910,2026-12-29,1,,
+2026-12-29,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,554,0,,0,214886,2026-12-29,0,,
+2026-12-29,,,Almacenes Éxito S.A. - Barranquilla,piña special 1ra,PE1,522,0,,0,214878,2026-12-29,0,,
+2026-12-29,,,Almacenes Éxito S.A. - Barranquilla,Piña AD1,AD1,539,0,,0,214909,2026-12-29,0,,
 2026-12-29,,,local apartado,piña special 1ra,PE1,304,0,,0,214752,2026-12-28,1,3326,78
 2026-12-29,,,local apartado,Piña AD1,AD1,537,0,,0,214775,2026-12-28,0,3526,78
 2026-12-29,,,local apartado,Piña AD1,AD1,532,0,,0,214783,2026-12-28,0,3526,78
