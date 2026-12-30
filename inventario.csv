@@ -15,7 +15,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214802,Canastas,2026-12-29,PE1,piña special 1ra,2.5,592
 214804,Canastas,2026-12-29,PE1,piña special 1ra,2,573
 214805,Canastas,2026-12-29,PE2,piña special 2da,1.5,413
-214806,Canastas,2026-12-29,PE1,piña special 1ra,0.0 - 1.0,562
 214810,Canastas,2026-12-29,PIND,piña indstria,1.5 - 2.5,510
 214811,Canastas,2026-12-29,PE1,piña special 1ra,2,554
 214812,Canastas,2026-12-29,PE3,piña special 3ra,1.5 - 2.5,526
@@ -67,7 +66,6 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214864,Canastas,2026-12-29,PE2,piña special 2da,1.5,410
 214865,Canastas,2026-12-29,PE3,piña special 3ra,0.0 - 1.0,499
 214866,Canastas,2026-12-29,PEGUA,piña special guapita,1.5 - 2.5,80
-214868,Canastas,2026-12-29,PE1,piña special 1ra,1.5 - 2.5,540
 214869,Canastas,2026-12-29,PEGUA,piña special guapita,1.5 - 2.5,475
 214870,Canastas,2026-12-29,PE2,piña special 2da,1.5,405
 214872,Canastas,2026-12-29,PEGUA,piña special guapita,1.5 - 2.5,472
@@ -103,33 +101,29 @@ ID,Bin,Fecha,Calidad,Nombre,Calibre,KgDisponibles
 214911,Canastas,2026-12-29,AD2,Piña AD2,1.5,423
 214912,Canastas,2026-12-29,AD1,Piña AD1,1,274
 214913,Canastas,2026-12-29,PIND,piña indstria,1.5 - 2.5,495
-214914,Canastas,2026-12-29,AD1,Piña AD1,0.0 - 1.0,560
 214915,Canastas,2026-12-29,AD1,Piña AD1,0,175
 214916,118,2026-12-29,AD-PJUG,AD-piña jugos,3.0 - 4.0,0
 214917,Canastas,2026-12-29,AD1,Piña AD1,2,585
 214918,Canastas,2026-12-29,AD2,Piña AD2,1.5,420
 214919,Canastas,2026-12-29,AD1,Piña AD1,2,588
-214920,Canastas,2026-12-29,AD1,Piña AD1,0.0 - 1.0,575
 214921,Canastas,2026-12-29,AD1,Piña AD1,1.5,424
 214922,Canastas,2026-12-29,AD1,Piña AD1,2,624
 214923,Canastas,2026-12-29,AD2,Piña AD2,1.5,419
 214924,Canastas,2026-12-29,AD1,Piña AD1,2,595
-214925,Canastas,2026-12-29,AD1,Piña AD1,0.0 - 1.0,531
 214926,Canastas,2026-12-29,AD2,Piña AD2,1.5,326
 214927,Canastas,2026-12-29,PE1,piña special 1ra,1.5,400
 214928,Canastas,2026-12-29,PE1,piña special 1ra,2,640
-214929,Canastas,2026-12-29,PE1,piña special 1ra,1.5 - 2.5,579
+214929,Canastas,2026-12-29,PE1,piña special 1ra,1.5 - 2.5,319
 214930,Canastas,2026-12-29,PE1,piña special 1ra,2,627
-214931,Canastas,2026-12-29,,,,0
-214932,Canastas,2026-12-29,,,,0
-214933,Canastas,2026-12-29,,,,0
-214934,Canastas,2026-12-29,,,,0
-214935,Canastas,2026-12-29,,,,0
-214936,Canastas,2026-12-29,,,,0
-214937,Canastas,2026-12-29,,,,0
-214938,Canastas,2026-12-29,,,,0
-214939,Canastas,2026-12-29,,,,0
-214940,Canastas,2026-12-29,,,,0
+214931,Canastas,2026-12-29,PE1,piña special 1ra,2,613
+214932,Canastas,2026-12-29,PE2,piña special 2da,1.5,104
+214933,Canastas,2026-12-29,PE1,piña special 1ra,2,633
+214934,Canastas,2026-12-29,PE2,piña special 2da,1.5,419
+214935,Canastas,2026-12-29,PE3,piña special 3ra,3.0 - 4.0,506
+214937,Canastas,2026-12-29,PE1,piña special 1ra,0.0 - 1.0,571
+214938,Canastas,2026-12-29,AD1,Piña AD1,1.5,391
+214939,Canastas,2026-12-29,PEGUA,piña special guapita,1.5 - 2.5,490
+214940,Canastas,2026-12-29,PEGUA,piña special guapita,1.5 - 2.5,471
 214941,Canastas,2026-12-29,,,,0
 214942,Canastas,2026-12-29,,,,0
 214943,Canastas,2026-12-29,,,,0
